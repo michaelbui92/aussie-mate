@@ -30,8 +30,8 @@ const categories = [
     zhTitle: "\u623f\u79df\u4e0e\u4f4f\u623f",
     koTitle: "\uc9d1\uc138\uc640 \uc8fc\uac70",
     items: [
-      { en: "Shared house (room, inner Sydney)", ja: "シェアハウス（1部屋、シドニー市内）", zh: "合租房（单间，悉尼内城）", ko: "쉐어하우스 (방 1개, 시드니 시내 근접)", cost: "$300–$500/week" },
-      { en: "Studio / 1-bedroom apartment (inner Sydney)", ja: "ワンルーム / 1ベッドルームのアパート（シドニー市内）", zh: "单间公寓 / 一居室公寓（悉尼内城）", ko: "원룸 / 1베드룸 아파트 (시드니 시내)", cost: "$600–$900/week" },
+      { en: "Shared house (room, inner Sydney)", ja: "シェアハウス（1部屋、シドニー市内）", zh: "合租房（单间，悉尼内城）", ko: "쉐어하우스 (방 1개, 시드니 시내 근접)", cost: "$350–$550/week" },
+      { en: "Studio / 1-bedroom apartment (inner Sydney)", ja: "ワンルーム / 1ベッドルームのアパート（シドニー市内）", zh: "单间公寓 / 一居室公寓（悉尼内城）", ko: "원룸 / 1베드룸 아파트 (시드니 시내)", cost: "$700–$1,000/week" },
       { en: "2-bedroom apartment (inner Sydney)", ja: "2ベッドルームのアパート（シドニー市内）", zh: "两居室公寓（悉尼内城）", ko: "2베드룸 아파트 (시드니 시내)", cost: "$900–$1,300/week" },
       { en: "2-bedroom apartment (outer suburbs)", ja: "2ベッドルームのアパート（郊外）", zh: "两居室公寓（远郊）", ko: "2베드룸 아파트 (외곽)", cost: "$450–$700/week" },
       { en: "Bond (4 weeks rent)", ja: "保証金（家賃4週間分）", zh: "押金（4周租金）", ko: "보증금 (월세의 4주)", cost: "4 weeks rent" },
@@ -115,6 +115,12 @@ export default function CostOfLivingPage() {
           <Zh>悉尼生活成本——2026</Zh>
           <Ko>시드니 생활비 — 2026</Ko>
         </h1>
+        <p className="text-sm text-stone-600 dark:text-stone-400 max-w-2xl mx-auto">
+          <En translated>Median asking rent in Sydney is $780 a week for a unit and $835 for a house (Domain, September 2026 quarter). For anything inner-city or near a station, budget the top of the range.</En>
+          <Ja>シドニーの週家賃中央値はユニット$780、一軒家$835です（Domain、2026年9月四半期）。市内中心部や駅前に近い物件は、レンジの上限で見積もってください。</Ja>
+          <Zh>悉尼的公寓周租中位数为$780，独立屋为$835（Domain，2026年9月季度）。市中心或靠近车站的房源，请按区间上限预算。</Zh>
+          <Ko>시드니의 주간 임대료 중위값은 아파트 $780, 단독주택 $835입니다 (Domain, 2026년 9월 분기). 도심이나 역 근처는 범위의 상한으로 예산을 잡으세요.</Ko>
+        </p>
       </div>
 
       {/* Category tables */}
