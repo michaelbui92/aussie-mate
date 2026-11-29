@@ -201,20 +201,22 @@
     "$16",
     "$18",
     "$180",
+    "$2.31",
     "$2.50",
     "$20",
     "$200",
     "$25",
+    "$3.14",
+    "$3.30",
     "$30",
     "$300",
     "$35",
-    "$4.03",
     "$4.34",
+    "$4.49",
     "$4.50",
     "$40",
     "$45",
     "$450",
-    "$5.77",
     "$50",
     "$500",
     "$6",
@@ -225,6 +227,7 @@
     "$70",
     "$700",
     "$80",
+    "$9.65",
     "$90",
     "$900",
     "2026",
@@ -234,11 +237,13 @@
     "~$60",
     "~$600"
    ],
-   "last_verified": null,
+   "last_verified": "2026-11-29",
    "partial": true
   },
   "app/destinations/[slug]/page.tsx": {
-   "claims": [],
+   "claims": [
+    "2026"
+   ],
    "last_verified": null
   },
   "app/destinations/data.ts": {
@@ -556,6 +561,16 @@
    "claims": [],
    "last_verified": null
   },
+  "app/lib/route-slugs.generated.ts": {
+   "claims": [],
+   "last_verified": null
+  },
+  "app/lib/route-slugs.ts": {
+   "claims": [
+    "2026"
+   ],
+   "last_verified": null
+  },
   "app/lib/searchIndex.ts": {
    "claims": [],
    "last_verified": null
@@ -701,7 +716,9 @@
    "last_verified": null
   },
   "app/visa/[slug]/page.tsx": {
-   "claims": [],
+   "claims": [
+    "2026"
+   ],
    "last_verified": null
   },
   "app/visa/data.ts": {
