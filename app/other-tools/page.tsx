@@ -1,3 +1,4 @@
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -232,19 +233,12 @@ export default async function OtherToolsPage() {
 
             {/* JSON-LD: Article schema for this tool — named-author
                 attribution now comes from lib/seo.ts authorSchema. */}
-            <script
-              type="application/ld+json"
-              dangerouslySetInnerHTML={{
-                __html: JSON.stringify(
-                  articleLdJson({
+            <JsonLd data={articleLdJson({
                     path: toolsForSchema[i].path,
                     headline: toolsForSchema[i].headline,
                     description: toolsForSchema[i].description,
                     locale,
-                  })
-                ),
-              }}
-            />
+                  })} />
           </article>
         ))}
 

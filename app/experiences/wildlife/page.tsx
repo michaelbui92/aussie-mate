@@ -1,8 +1,8 @@
 // Server component — practical guide to seeing Australian wildlife.
 // Bilingual EN/KO, editorial style.
 
+import PageHero from "@/components/PageHero";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
 import LocaleLink from "@/components/LocaleLink";
@@ -328,18 +328,7 @@ export default async function WildlifePage() {
   const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
-      {/* Hero */}
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image
-          src="/kangaroo.jpg"
-          alt={pageMeta("/experiences/wildlife", locale).title}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-stone-900/20" />
-        <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
+      <PageHero image="/kangaroo.jpg" alt={pageMeta("/experiences/wildlife", locale).title}>
           <LocaleLink
             href="/destinations"
             className="inline-flex items-center gap-2 text-white/70 hover:text-white text-xs uppercase tracking-[0.3em] mb-6 transition-colors"
@@ -377,8 +366,7 @@ export default async function WildlifePage() {
               소개합니다.
             </Ko>
           </p>
-        </div>
-      </section>
+      </PageHero>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
         {/* Intro */}

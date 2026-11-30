@@ -3,8 +3,8 @@
 // Content intentionally brief so the team can flesh it out with the
 // real data per-adventure (Blue Mountains, Snowies, coastal walks etc).
 
+import PageHero from "@/components/PageHero";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
 import {En, Ja, Ko, Zh} from "@/components/LangBlocks";
@@ -203,18 +203,7 @@ export default async function AdventurePage() {
   const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
-      {/* Hero */}
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image
-          src="/adventure.jpg"
-          alt={pageMeta("/experiences/adventure", locale).title}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-stone-900/20" />
-        <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
+      <PageHero image="/adventure.jpg" alt={pageMeta("/experiences/adventure", locale).title}>
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-3">
             <En translated>Adventure</En>
             <Ja>アドベンチャー</Ja>
@@ -231,8 +220,7 @@ export default async function AdventurePage() {
             <Zh>从距悉尼两小时的海岸悬崖步道，到雪山地区澳大利亚的最高峰。徒步、山地骑行、海中畅泳，还有那种让这座海港城市显得比它的桥梁更辽阔的户外天地。</Zh>
             <Ko>시드니에서 2시간 거리의 해안 절벽 산책부터 스노위 마운틴의 호주 최고봉까지. 하이킹, 산악자전거, 바다 수영, 항구 도시를 다리보다 더 크게 만드는 야외 활동들.</Ko>
           </p>
-        </div>
-      </section>
+      </PageHero>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
         {/* Adventure sections */}

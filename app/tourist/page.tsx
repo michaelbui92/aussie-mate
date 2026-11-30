@@ -1,6 +1,7 @@
 // Server component — bilingual Sydney tourist guide.
 // Redesigned in editorial style.
 
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -337,25 +338,14 @@ export default async function TouristPage() {
         </section>
       </div>
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            articleLdJson({
+      <JsonLd data={articleLdJson({
               path: "tourist",
               headline: "Sydney tourist guide — top sights, safety, apps and first-timer essentials",
               description:
                 "시드니 관광 가이드 — 블루마운틴, 본다이, 오페라 하우스, 페리, 와이프, 식당, 교통패스, 숙소, 예산까지 한국인이 시드니를 처음 방문할 때 알아야 할 모든 것.",
               locale,
-            })
-          ),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            faqLdJson(
+            })} />
+      <JsonLd data={faqLdJson(
               [
                 {
                   q: { en: "Do I need a visa to visit Australia?", ja: "オーストラリアを訪れるのにビザは必要ですか？", zh: "去澳大利亚旅游需要签证吗？", ko: "호주 방문에 비자가 필요한가요?" },
@@ -385,10 +375,7 @@ export default async function TouristPage() {
               ],
               "tourist",
               locale
-            )
-          ),
-        }}
-      />
+            )} />
 
 
       <RelatedContent

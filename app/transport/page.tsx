@@ -3,6 +3,7 @@
 // (matches the homepage vocabulary), persona chips, then a vertical
 // sequence of EditorialSection cards (some with image banners).
 
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -200,20 +201,13 @@ export default async function TransportPage() {
       </div>
 
       {/* Structured data for Google. Article + BreadcrumbList rich results. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            articleLdJson({
+      <JsonLd data={articleLdJson({
               path: "transport",
               headline: "Getting around Sydney — transport, Opal, and driving in NSW",
               description:
                 "시드니 교통 가이드 — 오팔 카드, 기차/버스/페리, 우버, 시드니에서 운전하기, 지방 여행 교통편까지 한국어로 정리.",
               locale,
-            })
-          ),
-        }}
-      />
+            })} />
 
 
       <RelatedContent

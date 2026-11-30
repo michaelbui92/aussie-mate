@@ -1,3 +1,4 @@
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -33,12 +34,7 @@ export default async function FAQPage() {
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-20">
       {/* FAQPage JSON-LD — surfaces Q&A in Google search as rich results.
           Emitted once: the page previously carried two identical blocks. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqLdJson(faqs, "/faq", locale)),
-        }}
-      />
+      <JsonLd data={faqLdJson(faqs, "/faq", locale)} />
       <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-3">
         <En translated>Common questions</En>
         <Ja>よくある質問</Ja>

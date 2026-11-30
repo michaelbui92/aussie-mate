@@ -14,9 +14,6 @@
 
 import type { Lang } from "./locale";
 
-/** Languages that carry a URL prefix. English is the default and is never prefixed. */
-export const PREFIXED_LOCALES: readonly Lang[] = ["ko", "zh", "ja"];
-
 const PREFIX_RE = /^\/(ko|zh|ja)(?=\/|$)/;
 
 /**
@@ -63,8 +60,3 @@ export function stripLocale(path: string): string {
   return bare === "" ? "/" : bare;
 }
 
-/** The locale a public path carries, or null when it carries none (English). */
-export function localeOf(path: string): Lang | null {
-  const m = path.match(PREFIX_RE);
-  return (m?.[1] as Lang) ?? null;
-}

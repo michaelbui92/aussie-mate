@@ -1,3 +1,4 @@
+import PageHero from "@/components/PageHero";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { headers } from "next/headers";
@@ -140,18 +141,7 @@ export default async function SydneyFoodGuide() {
   const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
-      {/* Hero */}
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image
-          src="/images/pexels-1855214.jpg"
-          alt={pageMeta("/experiences/food", locale).title}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/60 to-stone-900/30" />
-        <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
+      <PageHero image="/images/pexels-1855214.jpg" alt={pageMeta("/experiences/food", locale).title}>
           <LocaleLink
             href="/destinations"
             className="inline-flex items-center gap-2 text-white/70 hover:text-white text-xs uppercase tracking-[0.3em] mb-6 transition-colors"
@@ -176,8 +166,7 @@ export default async function SydneyFoodGuide() {
             <Zh>从纽敦的泰式小馆到歌剧院的精致餐饮——一份带你吃遍澳大利亚最美味城市的实用指南。</Zh>
             <Ko>뉴타운의 태국 음식점부터 오페라 하우스 파인 다이닝까지 — 호주에서 가장 매력적인 미식 도시를 즐기는 실전 가이드.</Ko>
           </p>
-        </div>
-      </section>
+      </PageHero>
 
       {/* Content */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-16">

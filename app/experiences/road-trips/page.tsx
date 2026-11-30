@@ -1,8 +1,8 @@
 // Server component — bilingual Australian road trips guide.
 // Editorial style with route cards and trip-planning tips.
 
+import PageHero from "@/components/PageHero";
 import { headers } from "next/headers";
-import Image from "next/image";
 import { pageMeta } from "@/lib/page-meta";
 import type { Metadata } from "next";
 import { En, Ja, Ko, Zh } from "@/components/LangBlocks";
@@ -149,58 +149,25 @@ const sections: RoadTripSection[] = [
 export default function RoadTripsPage() {
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-
-        <Image
-
-          src="/roadtrip.jpg"
-
-          alt="Person driving on an Australian road trip"
-
-          fill
-
-          priority
-
-          sizes="100vw"
-
-          className="object-cover"
-
-        />
-
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-stone-900/20" />
-
-        <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
-
+      <PageHero image="/roadtrip.jpg" alt="Person driving on an Australian road trip">
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-3">
-
             <En translated>Road Trips</En>
             <Ja>ロードトリップ</Ja>
             <Zh>公路旅行</Zh><Ko>로드트립</Ko>
-
           </p>
-
           <h1 className="font-serif text-5xl md:text-7xl text-white leading-[0.95] mb-4">
-
             <En translated>Hit the road</En>
             <Ja>さあ、旅に出よう</Ja>
             <Zh>上路吧</Zh>
-
             <Ko>길을 떠나자</Ko>
-
           </h1>
-
           <p className="text-white/80 text-lg max-w-2xl leading-relaxed">
-
             <En translated>The best weekend getaways and day trips from Sydney — south to Kiama, north to Port Stephens, west to the Blue Mountains, and everything in between.</En>
             <Ja>シドニー発の最高の週末旅行と日帰り旅行 — 南はカイアマ、北はポート・スティーブンス、西はブルー・マウンテンズ、そしてその間のすべて。</Ja>
             <Zh>从悉尼出发的最佳周末度假和一日游 — 南到凯马，北到史蒂芬斯港，西到蓝山，以及其间的一切。</Zh>
             <Ko>시드니에서 떠나는 최고의 주말 여행과 당일 여행 — 남쪽 카이아마, 북쪽 포트스테판, 서쪽 블루마운틴까지.</Ko>
-
           </p>
-
-        </div>
-
-      </section>
+      </PageHero>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
         <div className="space-y-12">

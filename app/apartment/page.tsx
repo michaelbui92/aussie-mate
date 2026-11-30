@@ -3,6 +3,7 @@
 // (matches the homepage vocabulary), persona chips, then a vertical
 // sequence of EditorialSection cards (some with image banners).
 
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -351,20 +352,13 @@ export default async function ApartmentPage() {
       </div>
 
       {/* Structured data for Google. Article + BreadcrumbList rich results. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            articleLdJson({
+      <JsonLd data={articleLdJson({
               path: "apartment",
               headline: "Renting an apartment in Sydney — a bilingual newcomer's guide",
               description:
                 "시드니에서 부동산 구하기 — 입주 가능한 지역, 부동산 사이트, 보증금(bond), 집주인 협상, 입주 시 주의사항까지 한국어로 정리.",
               locale,
-            })
-          ),
-        }}
-      />
+            })} />
 
 
       <RelatedContent

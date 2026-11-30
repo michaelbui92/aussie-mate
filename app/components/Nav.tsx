@@ -530,7 +530,7 @@ export default function Nav() {
           <NavPill
             onClick={toggleTheme}
             ariaLabel={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
-            className="!w-9 !px-0"
+            className="!w-11 !px-0"
           >
             <span
               className="w-4 h-4 flex items-center justify-center text-base leading-none transition-transform duration-500 ease-out hover:rotate-45"

@@ -1,8 +1,8 @@
 // Server component — bilingual Sydney beaches guide.
 // Practical info, safety, and editorial style.
 
+import PageHero from "@/components/PageHero";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
 import {En, Ja, Ko, Zh} from "@/components/LangBlocks";
@@ -245,18 +245,7 @@ export default async function BeachesPage() {
   const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
-      {/* Hero */}
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        <Image
-          src="/images/bondi_aerial.jpg"
-          alt={pageMeta("/experiences/beaches", locale).title}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-900 via-stone-900/50 to-stone-900/20" />
-        <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
+      <PageHero image="/images/bondi_aerial.jpg" alt={pageMeta("/experiences/beaches", locale).title}>
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-3">
             <En translated>Beaches</En>
             <Ja>ビーチ</Ja>
@@ -273,8 +262,7 @@ export default async function BeachesPage() {
             <Zh>从邦迪的标志性海浪到棕榈滩僻静的海岸——一份悉尼海岸线的实用指南，涵盖安全畅玩所需的一切。</Zh>
             <Ko>본다이의 상징적인 파도부터 팜 비치의 한적한 해안까지 — 안전하고 즐겁게 보낼 수 있는 시드니 해변 실용 가이드.</Ko>
           </p>
-        </div>
-      </section>
+      </PageHero>
 
       {/* Content */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">

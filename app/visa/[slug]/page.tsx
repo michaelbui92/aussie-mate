@@ -1,3 +1,4 @@
+import JsonLd from "@/components/JsonLd";
 import LocaleLink from "@/components/LocaleLink";
 import { pickLocale, type Lang } from "@/lib/locale";
 import { headers } from "next/headers";
@@ -380,11 +381,7 @@ export default async function VisaPage({
             new content needed; rich-result eligible immediately.
           - BreadcrumbList: shows "Home › Visa Guide › Working Holiday (417)"
             path under the page title in SERP. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            faqLdJson(
+      <JsonLd data={faqLdJson(
               [
                 {
                   q: { en: `How long is the ${v.name.en} valid?`, ja: `${v.name.ja ?? v.name.en}の有効期間は？`, zh: `${v.name.zh ?? v.name.en}的有效期是多久？`, ko: `${v.name.ko ?? v.name.en}의 유효 기간은 얼마나 되나요?` },
@@ -413,10 +410,7 @@ export default async function VisaPage({
               ],
               `visa/${slug}`,
               locale
-            )
-          ),
-        }}
-      />
+            )} />
 
     </div>
   );

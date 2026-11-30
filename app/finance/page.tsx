@@ -3,6 +3,7 @@
 // (matches the homepage vocabulary), persona chips, then a vertical
 // sequence of EditorialSection cards (some with image banners).
 
+import JsonLd from "@/components/JsonLd";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
@@ -229,26 +230,15 @@ export default async function FinancePage() {
 
       {/* Structured data for Google. Article = eligible for top-story /
           article rich results. BreadcrumbList = "Home › Finance" in SERP. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            articleLdJson({
+      <JsonLd data={articleLdJson({
               path: "finance",
               headline: "Finance & banking in Australia for newcomers",
               description:
                 "Open a bank account, apply for a TFN, claim superannuation, lodge a tax return — practical money and banking essentials in Australia.",
               locale,
-            })
-          ),
-        }}
-      />
+            })} />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            faqLdJson(
+      <JsonLd data={faqLdJson(
               [
                 {
                   q: { en: "How do I open an Australian bank account as a newcomer?", ko: "현지인 아닌 사람이 호주 은행 계좌를 개설하려면 어떻게 해야 하나요?", ja: "新規来訪者がオーストラリアの銀行口座を開設するにはどうすればよいですか？", zh: "作为新人如何在澳洲开户？" },
@@ -273,10 +263,7 @@ export default async function FinancePage() {
               ],
               "finance",
               locale
-            )
-          ),
-        }}
-      />
+            )} />
 
 
 
