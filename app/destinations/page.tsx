@@ -106,7 +106,7 @@ export default async function DestinationsPage() {
                   <LocaleLink
                     key={d.slug}
                     href={`/destinations/${d.slug}`}
-                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[3/2] sm:aspect-[3/4] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
+                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[16/10] sm:aspect-[3/4] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
                   >
                     <Image
                       src={d.cardImg}
