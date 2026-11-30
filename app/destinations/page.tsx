@@ -55,9 +55,9 @@ export default async function DestinationsPage() {
           fill
           priority
           sizes="100vw"
-          className="object-cover opacity-60"
+          className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/55 to-stone-900/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/35 to-stone-900/5" />
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-5 md:py-12">
           
           <h1 className="font-serif text-3xl md:text-5xl text-white leading-[0.95] mb-4">
