@@ -10,22 +10,35 @@ const React = require("react");
 const root = path.resolve(__dirname, "..");
 
 // Load the actual private renderer and its helpers without changing Next's page exports.
+// Relative specifiers (e.g. the data barrel's ./data/*.ts imports) are loaded from disk the
+// same way; anything else goes to the caller's dependency map or Node's require.
+const tsCache = new Map();
 function loadTs(source, filename, dependencies = {}) {
+  const module = { exports: {} };
+  const loadFrom = (name, fromFile) => {
+    const base = path.resolve(root, path.dirname(fromFile), name);
+    const file = path.extname(base) ? base : `${base}.ts`;
+    if (tsCache.has(file)) return tsCache.get(file).exports;
+    const loaded = loadTs(fs.readFileSync(file, "utf8"), file, dependencies);
+    tsCache.set(file, { exports: loaded });
+    return loaded;
+  };
+  if (filename && !tsCache.has(path.resolve(filename))) tsCache.set(path.resolve(filename), module);
   const compiled = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2022 },
     fileName: filename,
   }).outputText;
-  const module = { exports: {} };
   vm.runInNewContext(compiled, {
     module, exports: module.exports,
-    require: (name) => dependencies[name] ?? require(name),
+    require: (name) => (name.startsWith(".") ? loadFrom(name, filename) : dependencies[name] ?? require(name)),
   }, { filename });
+  tsCache.set(path.resolve(filename), module);
   return module.exports;
 }
 
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
-const shape = loadTs(read("app/lib/text-shape.ts"), "text-shape.ts");
-const data = loadTs(read("app/destinations/data.ts"), "data.ts");
+const shape = loadTs(read("app/lib/text-shape.ts"), "app/lib/text-shape.ts");
+const data = loadTs(read("app/destinations/data.ts"), "app/destinations/data.ts");
 const pageSource = read("app/destinations/[slug]/page.tsx");
 const pageAst = ts.createSourceFile("page.tsx", pageSource, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
 const names = new Set(["withEmphasis", "bodyParagraphs", "BodyParagraphs"]);
