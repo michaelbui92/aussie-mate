@@ -20,7 +20,7 @@ export default function PageHero({
   children: ReactNode;
 }) {
   return (
-    <section className="relative h-[52vh] min-h-[300px] max-h-[520px] overflow-hidden">
+    <section className="relative h-[42vh] min-h-[230px] max-h-[520px] overflow-hidden sm:h-[52vh] sm:min-h-[300px]">
       <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />
       <div className={`absolute inset-0 ${gradient}`} />
       <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">

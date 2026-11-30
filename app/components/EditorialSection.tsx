@@ -47,6 +47,8 @@ export type EditorialSectionData = {
    *  overlay on top of this image (editorial style). A gradient sits
    *  underneath as a fallback if the image fails to load. */
   img?: string;
+  /** Optional alt text; falls back to the section title. */
+  imgAlt?: string;
 };
 
 const ACCENT_MAP: Record<NonNullable<EditorialSectionData["accent"]>, {
@@ -137,7 +139,7 @@ export default function EditorialSection({
           />
           <Image
             src={data.img}
-            alt=""
+            alt={data.imgAlt ?? data.title}
             fill
             /* The first section on a page is usually the largest thing painted on a phone, so it must
                not be lazy - measured on /study, the lazy banner was the LCP element at 6.0s. */
