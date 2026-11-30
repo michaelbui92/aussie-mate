@@ -68,7 +68,7 @@ export default async function DestinationsPage() {
             <Ko>시드니에서 떠날 다음 여행을 찾으세요</Ko>
           </h1>
           <p className="text-stone-200 max-w-lg leading-snug text-sm md:text-base">
-            <En translated>Beaches, wine country and mountains, all within reach of Sydney. Filter by how long you have.</En>
+            <En translated>Beaches, wine country, mountains — all within reach. Filter by how long you have.</En>
             <Ja>南へ2時間の白砂のビーチから、世界級のワイン産地、古き山々まで。ここにあるすべての目的地はシドニーから行けます — 旅程に合う場所を選びましょう。</Ja>
             <Zh>从南边两小时车程的白沙滩，到世界级葡萄酒产区和古老山脉。这里的每个目的地都能从悉尼到达——挑一个适合你行程的吧。</Zh>
             <Ko>남쪽 2시간 거리의 하얀 모래 해변부터 세계적 와인 산지와 고산맥까지. 이곳의 모든 여행지는 시드니에서 갈 수 있습니다 — 일정에 맞는 곳을 골라보세요.</Ko>
@@ -105,7 +105,7 @@ export default async function DestinationsPage() {
                   <LocaleLink
                     key={d.slug}
                     href={`/destinations/${d.slug}`}
-                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[3/2] sm:aspect-[4/5] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
+                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[3/2] sm:aspect-[3/4] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
                   >
                     <Image
                       src={d.cardImg}
