@@ -9,6 +9,7 @@ import { visas } from "./data";
 import { seoFor, withSeo } from "@/lib/seo";
 import AdSlot from "@/components/AdSlot";
 import RelatedContent from "@/components/RelatedContent";
+import FactCheckNote from "@/components/FactCheckNote";
 
 export async function generateMetadata(): Promise<Metadata> {
   // Per request, so the tab title and the search-result headline are in the reader's
@@ -63,6 +64,7 @@ export default function VisaHub() {
             <Zh>澳大利亚签证，简明解读</Zh>
             <Ko>호주 비자, 쉽게 설명해 드립니다</Ko>
           </h1>
+        <FactCheckNote checked="30 November 2026" />
           <p className="font-serif text-lg md:text-xl text-stone-700 dark:text-stone-300 max-w-2xl leading-relaxed mb-8">
             <En translated>
               The five visa subclasses most visitors, students, workers, and

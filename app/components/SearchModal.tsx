@@ -60,7 +60,8 @@ export function SearchModal() {
     if (!query.trim() || !index) return { flat: [] as SearchResult[], grouped: {} as Record<string, SearchResult[]> };
     const q = query.toLowerCase();
     const flat = index.filter((item) => {
-      return item.matches.en.toLowerCase().includes(q) || item.matches.ko.toLowerCase().includes(q);
+      const m = item.matches;
+      return [m.en, m.ja, m.zh, m.ko].some((s) => s && s.toLowerCase().includes(q));
     });
     const grouped: Record<string, SearchResult[]> = {};
     for (const r of flat) (grouped[r.page] ??= []).push(r);
@@ -107,6 +108,10 @@ export function SearchModal() {
     if (!open) return;
     const input = modalRef.current?.querySelector<HTMLInputElement>('input[type="text"]');
     input?.focus();
+    // Lock the page behind the modal and give focus back to whatever opened it.
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    const priorOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     const handleTab = (e: KeyboardEvent) => {
       if (e.key !== "Tab" || !modalRef.current) return;
       const focusable = modalRef.current.querySelectorAll<HTMLElement>(
@@ -124,7 +129,11 @@ export function SearchModal() {
       }
     };
     document.addEventListener("keydown", handleTab);
-    return () => document.removeEventListener("keydown", handleTab);
+    return () => {
+      document.removeEventListener("keydown", handleTab);
+      document.body.style.overflow = priorOverflow;
+      previouslyFocused?.focus();
+    };
   }, [open]);
 
   const allResults = Object.entries(grouped);

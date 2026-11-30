@@ -199,14 +199,15 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 
-export default function AdventurePage() {
+export default async function AdventurePage() {
+  const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
         <Image
           src="/adventure.jpg"
-          alt="Adventure in an Australian national park"
+          alt={pageMeta("/experiences/adventure", locale).title}
           fill
           priority
           sizes="100vw"

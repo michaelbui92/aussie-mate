@@ -241,14 +241,15 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 
-export default function BeachesPage() {
+export default async function BeachesPage() {
+  const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
         <Image
           src="/images/bondi_aerial.jpg"
-          alt="Bondi Beach, Sydney's most iconic coastline"
+          alt={pageMeta("/experiences/beaches", locale).title}
           fill
           priority
           sizes="100vw"

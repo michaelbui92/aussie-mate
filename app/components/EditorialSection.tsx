@@ -154,12 +154,12 @@ export default function EditorialSection({
               <span className="shrink-0 w-8 h-8 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center">
                 <IconComp className="w-4 h-4" />
               </span>
-              <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-white/80">
+              <h3 className="text-[11px] font-medium uppercase tracking-[0.3em] text-white/80">
                 <En translated>{data.title}</En>
                 <Ja>{data.jaTitle || data.title}</Ja>
                 <Zh>{data.zhTitle || data.title}</Zh>
                 <Ko>{data.koTitle || data.title}</Ko>
-              </p>
+              </h3>
             </div>
             <p className="text-sm text-white/85 max-w-2xl leading-relaxed">
               <En translated>{data.desc}</En>

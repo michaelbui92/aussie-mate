@@ -10,6 +10,7 @@ import { En, Ja, Ko, Zh } from "@/components/LangBlocks";
 import EditorialSection, {
   type EditorialSectionData,
 } from "@/components/EditorialSection";
+import FactCheckNote from "@/components/FactCheckNote";
 import { articleLdJson, seoFor, withSeo } from "@/lib/seo";
 import RelatedContent from "@/components/RelatedContent";
 
@@ -131,11 +132,11 @@ const sections: ApartmentSectionData[] = [
       { label: "Eviction",
       jaLabel: "\u7acb\u3061\u9000\u304d",
       zhLabel: "\u9a71\u9010",
-      koLabel: "\ud1f4\uac70", en: "Landlord must give 90 days notice if ending a periodic lease without cause. 30 days if you're behind on rent.", ja: "大家が正当な理由なく定期賃貸契約を終了する場合は90日前の通知が必要です。家賃を滞納している場合は30日です。", zh: "如果房东无正当理由终止周期性租约，必须提前90天通知。若你拖欠租金，则为30天。", ko: "임대인이 정당한 사유 없이 월세를 종료하려면 90일 전에 고지해야 함. 임대료 연체 시 30일." },
+      koLabel: "\ud1f4\uac70", en: "Landlords must now give a stated ground to end a tenancy (no-grounds notices ended in May 2025). Typical notice is 90 days, 60 days for leases under 6 months, and 14 days if you are more than 14 days behind on rent.", ja: "2025年5月以降、大家は立ち退きに「理由」を示す必要があります（理由なしの解約は廃止）。通常は90日前、6か月未満の契約は60日前、家賃滞納が14日を超える場合は14日前です。", zh: "自2025年5月起，房东终止租约必须说明理由（无理由解约已取消）。通常需90天通知，不足6个月的租约为60天，欠租超过14天为14天。", ko: "2025년 5월부터 임대인은 계약 종료 시 사유를 제시해야 합니다(무사유 해지는 폐지). 통상 90일, 6개월 미만 계약은 60일, 14일 초과 연체 시 14일입니다." },
       { label: "No cause termination",
       jaLabel: "\u7406\u7531\u306a\u3057\u306e\u5951\u7d04\u7d42\u4e86",
       zhLabel: "\u65e0\u7406\u7531\u7ec8\u6b62",
-      koLabel: "\uc0ac\uc720 \uc5c6\ub294 \uacc4\uc57d \uc885\ub8cc", en: "Even without a reason, landlord must give 90 days (periodic) or 30 days (fixed-term) notice to move out", ja: "理由がなくても、大家は退去を求める際に90日（定期契約）または30日（定期借家契約）の通知をしなければなりません", zh: "即使没有理由，房东要求你搬出也必须提前90天（周期性租约）或30天（固定期限租约）通知", ko: "이유 없이도 임대인은 퇴거를 통보할 때, 정기 계약(periodic)은 90일, 기간 정한 계약(fixed-term)은 30일 전에 고지해야 합니다." },
+      koLabel: "\uc0ac\uc720 \uc5c6\ub294 \uacc4\uc57d \uc885\ub8cc", en: "No-grounds notices are gone: the landlord gives a ground plus 90 days (60 if the lease is under 6 months), or 14 days for rent more than 14 days overdue", ja: "理由なしの解約通知は廃止。大家は理由と90日前（6か月未満は60日前）の通知、または14日超の滞納なら14日前の通知を行います", zh: "无理由解约通知已取消：房东须给出理由并提前90天（不足6个月为60天），欠租超14天则为14天", ko: "무사유 해지 통지는 폐지되었습니다. 임대인은 사유와 90일(6개월 미만 60일) 전 통지, 또는 14일 초과 연체 시 14일 전 통지를 합니다" },
     ],
   },
   {
@@ -176,7 +177,7 @@ const sections: ApartmentSectionData[] = [
       { label: "No formal lease",
       jaLabel: "\u6b63\u5f0f\u306a\u5951\u7d04\u66f8\u304c\u306a\u3044",
       zhLabel: "\u6ca1\u6709\u6b63\u5f0f\u79df\u7ea6",
-      koLabel: "\uc815\uc2dd \uc784\ub300\ucc28\uacc4\uc57d \uc5c6\uc74c", en: "Always get a written Residential Tenancy Agreement — verbal agreements are not enforceable", ja: "必ず書面の居住賃貸契約書（Residential Tenancy Agreement）を取得してください — 口頭の合意は法的強制力がありません", zh: "务必取得书面住宅租赁协议（Residential Tenancy Agreement）— 口头协议不具法律效力", ko: "반드시 서면 임대차계약서를 받아야 함 — 구두 합의는 법적 효력이 없습니다" },
+      koLabel: "\uc815\uc2dd \uc784\ub300\ucc28\uacc4\uc57d \uc5c6\uc74c", en: "Always get a written Residential Tenancy Agreement — an oral lease is still legally enforceable, but a written one is what proves your terms", ja: "必ず書面の Residential Tenancy Agreement を交わしてください — 口頭の賃貸契約も法的には有効ですが、条件を証明できるのは書面です", zh: "务必签订书面住宅租赁协议——口头租约在法律上仍有效，但只有书面协议才能证明你的条件", ko: "반드시 서면 주거 임대차 계약을 작성하세요 — 구두 계약도 법적 효력은 있지만 조건을 입증하는 것은 서면입니다" },
       { label: "Landlord won't do repairs",
       jaLabel: "\u5927\u5bb6\u304c\u4fee\u7406\u3092\u3057\u306a\u3044",
       zhLabel: "\u623f\u4e1c\u4e0d\u7ef4\u4fee",
@@ -184,7 +185,7 @@ const sections: ApartmentSectionData[] = [
       { label: "Pressure to pay cash",
       jaLabel: "\u73fe\u91d1\u6255\u3044\u3092\u8feb\u308b",
       zhLabel: "\u50ac\u4fc3\u4ed8\u73b0\u91d1",
-      koLabel: "\ud604\uae08 \uacb0\uc81c \uc694\uad6c", en: "Never pay bond or rent in cash without a receipt. All payments should be traceable.", ja: "領収書なしで保証金や家賃を現金で支払わないでください。すべての支払いは追跡可能であるべきです。", zh: "切勿在没有收据的情况下用现金支付押金或租金。所有付款都应可追溯。", ko: "영수증 없이 현금으로 보증금이나 임대료를 지불하지 마세요. 모든 결제내역은 추적 가능해야 합니다." },
+koLabel: "\ud604\uae08 \uacb0\uc81c \uc694\uad6c", en: "Never pay bond or rent in cash without a receipt. Bond must be lodged with Rental Bonds Online within 10 working days, rent in advance is capped at 2 weeks, and a holding fee at 1 week.", ja: "領収書なしで現金で保証金や家賃を支払わないでください。保証金は10営業日以内に Rental Bonds Online へ預託され、前払い家賃は2週間分、確保料は1週間分が上限です。", zh: "切勿在没有收据的情况下用现金支付押金或租金。押金须在10个工作日内交存 Rental Bonds Online，预付租金上限为2周，保留费上限为1周。", ko: "영수증 없이 현금으로 보증금이나 임대료를 지불하지 마세요. 보증금은 10영업일 내 Rental Bonds Online에 예치되어야 하며, 선납 임대료는 2주, 홀드비는 1주가 상한입니다." },
       { label: "Rent too cheap",
       jaLabel: "\u5bb6\u8cc3\u304c\u5b89\u3059\u304e\u308b",
       zhLabel: "\u79df\u91d1\u8fc7\u4f4e",
@@ -290,6 +291,7 @@ export default async function ApartmentPage() {
             <Zh>租房指南</Zh>
             <Ko>임대 가이드</Ko>
           </h1>
+        <FactCheckNote checked="30 November 2026" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>Renting in NSW — your rights, your money, your home. A practical guide from search to signature.</En>
             <Ja>NSWでの賃貸 — あなたの権利、あなたのお金、あなたの家。物件探しから契約署名までの実践ガイド。</Ja>
@@ -322,7 +324,7 @@ export default async function ApartmentPage() {
             <Ko>서면으로 권리를 확인하세요.</Ko>
           </h2>
           <p className="text-stone-300 text-sm leading-relaxed mb-5 max-w-2xl">
-            <En translated>NSW Fair Trading is the government body that handles tenancy disputes. If something goes wrong, they&apos;re your first call. Always get a written lease — verbal agreements aren&apos;t enforceable.</En>
+            <En translated>NSW Fair Trading is the government body that handles tenancy disputes. If something goes wrong, they&apos;re your first call. Always get a written lease — an oral one is still enforceable, but only the written one proves your terms.</En>
             <Ja>NSW Fair Tradingは賃貸トラブルを扱う政府機関です。何か問題が起きたら、まずここに相談しましょう。必ず書面の賃貸契約書を受け取りましょう — 口頭の合意は法的効力を持ちません。</Ja>
             <Zh>NSW Fair Trading是处理租赁纠纷的政府机构。如果出了问题，他们是你首先应该联系的对象。务必取得书面租约 — 口头协议不具法律效力。</Zh>
             <Ko>NSW Fair Trading는 임대차 분쟁을 처리하는 정부 기관입니다. 문제가 생기면 첫 번째로 연락할 곳입니다. 반드시 서면 임대차 계약서를 받으세요 — 구두 합의는 법적 효력이 없습니다.</Ko>

@@ -54,8 +54,8 @@ export const visas: Visa[] = [
       ko: "비자 기간 중 최대 4개월까지 수학 가능.",
     },
     cost: {
-      en: "Main applicant: AUD 650 (as of 2024).", ja: "本人申請者：650 AUD（2024年時点）。", zh: "主申请人：650 AUD（截至2024年）。",
-      ko: "본인 신청비: 650 AUD (2024년 기준).",
+      en: "Main applicant: AUD 840 (as at July 2026).", ja: "本人申請者：840 AUD（2026年7月時点）。", zh: "主申请人：840 AUD（截至2026年7月）。",
+      ko: "본인 신청비: 650 AUD (2026년 7월 기준).",
     },
     processingTime: {
       en: "Often days to a few weeks if all documents are in order. Apply online via ImmiAccount.", ja: "書類がすべて整っていれば、多くの場合数日から数週間です。ImmiAccountでオンライン申請します。", zh: "如果所有文件齐备，通常需要几天到几周。通过ImmiAccount在线申请。",
@@ -175,12 +175,12 @@ export const visas: Visa[] = [
       ko: "호주의 정규 교육기관(대학교, VET, 학교, 어학연수 등)에서 전일제 과정을 수강하는 유학생을 위한 비자입니다.",
     },
     audience: {
-      en: "Holders of an offer of full-time study from a CRICOS-registered course in Australia. All applicants must satisfy GTE (Genuine Temporary Entrant) requirements — that is true regardless of passport.", ja: "オーストラリアのCRICOS登録課程から全日制課程の入学許可を得ている人。すべての申請者はGTE（真の一時入国者）要件を満たす必要があります — これはパスポートに関係なく当てはまります。", zh: "持有澳大利亚CRICOS注册课程全日制学习录取通知的人。所有申请人都必须满足GTE（真实临时入境者）要求——无论持哪国护照都如此。",
-      ko: "호주의 등록된 교육과정에 합격한 유학생. 한국 신청자는 GTE(진정 일시 입국자) 요건을 충족해야 함.",
+      en: "Holders of an offer of full-time study from a CRICOS-registered course in Australia. All applicants must satisfy the Genuine Student (GS) requirement — that is true regardless of passport.", ja: "オーストラリアのCRICOS登録課程から全日制課程の入学許可を得ている人。すべての申請者はGS（真の一時入国者）要件を満たす必要があります — これはパスポートに関係なく当てはまります。", zh: "持有澳大利亚CRICOS注册课程全日制学习录取通知的人。所有申请人都必须满足GS（真实临时入境者）要求——无论持哪国护照都如此。",
+      ko: "호주의 등록된 교육과정에 합격한 유학생. 한국 신청자는 GS(진정 학생) 요건을 충족해야 함.",
     },
     duration: {
-      en: "Matches course duration, typically 1–4 years plus a few weeks before/after.", ja: "課程の期間に合わせて付与され、通常1〜4年、前後に数週間が加わります。", zh: "与课程时长一致，通常为1–4年，另加开学前后数周。",
-      ko: "과정 기간에 맞춰 부여되며 통상 1–4년, 개강 전·후 수 주 추가.",
+      en: "Matches course duration, up to 6 years plus a few weeks before/after.", ja: "課程の期間に合わせて付与され、通常1〜4年、前後に数週間が加わります。", zh: "与课程时长一致，通常为1–4年，另加开学前后数周。",
+      ko: "과정 기간에 맞춰 부여되며 최대 6년, 개강 전·후 수 주 추가.",
     },
     workRights: {
       en: "Up to 48 hours per fortnight while course is in session; unlimited hours during official breaks.", ja: "授業期間中は2週間あたり最大48時間。公式な休暇期間中は時間無制限。", zh: "课程进行期间每两周最多48小时；官方假期期间工时不受限制。",
@@ -191,8 +191,8 @@ export const visas: Visa[] = [
       ko: "등록된 교육기관에서 전일제 수강 필수. 타 기관 추가 수강에는 제한이 있음.",
     },
     cost: {
-      en: "Main applicant: AUD 1,600 (as of 2024). Plus OSHC (health cover) — typically AUD 500+/year.", ja: "本人申請者：1,600 AUD（2024年時点）。さらにOSHC（医療保険）—通常年間500 AUD以上。", zh: "主申请人：1,600 AUD（截至2024年）。另加OSHC（医疗保险）——通常每年500 AUD以上。",
-      ko: "본인 신청비: 1,600 AUD (2024년 기준). OSHC(학생 의료보험) 별도 — 통상 500 AUD/년 이상.",
+      en: "Main applicant: AUD 2,500 (as at July 2026). Plus OSHC (health cover) — typically AUD about AUD 840 a year.", ja: "本人申請者：2,500 AUD（2026年7月時点）。さらにOSHC（医療保険）—通常年間500 AUD以上。", zh: "主申请人：2,500 AUD（截至2026年7月）。另加OSHC（医疗保险）——通常每年500 AUD以上。",
+      ko: "본인 신청비: 2,500 AUD (2026년 7월 기준). OSHC(학생 의료보험) 별도 — 통상 약 840 AUD/년.",
     },
     processingTime: {
       en: "Varies by sector and volume. Many student applications process in 4–6 weeks; plan ahead during peak months (Dec–Feb).", ja: "セクターと申請量により異なります。多くの学生申請は4〜6週間で処理されます。繁忙期（12月〜2月）は余裕をもって準備しましょう。", zh: "因行业和申请量而异。许多学生申请在4至6周内处理完毕；在高峰期（12月至2月）请提前规划。",
@@ -208,8 +208,8 @@ export const visas: Visa[] = [
         ko: "영어 성적 (IELTS/TOEFL/PTE 등 — 과정별 최소 기준 상이).",
       },
       {
-        en: "Genuine Temporary Entrant (GTE) statement explaining intent.", ja: "意図を説明する真正一時滞在者（GTE）ステートメント。", zh: "解释意图的真实临时入境者（GTE）声明。",
-        ko: "GTE(진정 일시 입국자) 진술서 제출.",
+        en: "Genuine Student statement explaining intent.", ja: "意図を説明する真正学生（GS）ステートメント。", zh: "解释意图的真实临时入境者（GS）声明。",
+        ko: "GS(진정 학생) 진술서 제출.",
       },
       {
         en: "Overseas Student Health Cover (OSHC) for the visa period.", ja: "ビザ期間中の海外学生健康保険（OSHC）。", zh: "签证期间的海外学生健康保险（OSHC）。",
@@ -248,8 +248,8 @@ export const visas: Visa[] = [
         ko: "가능한 한 일찍 신청 — 12~2월에 학생 비자 신청이 폭증.",
       },
       {
-        en: "GTE is a real filter, not a formality. Be specific about why this course, this provider, this career path.", ja: "GTEは形式的なものではなく、実際の選別基準です。なぜこの課程、この教育機関、このキャリアパスなのかを具体的に説明しましょう。", zh: "GTE是真正的筛选，而非形式。请具体说明为什么选择这个课程、这个机构、这条职业道路。",
-        ko: "GTE는 형식이 아닌 실질 심사. 왜 이 과정, 이 기관, 이 진로인지 구체적으로.",
+        en: "The Genuine Student test is a real filter, not a formality. Be specific about why this course, this provider, this career path.", ja: "GS審査は形式的なものではなく、実際の選別基準です。なぜこの課程、この教育機関、このキャリアパスなのかを具体的に説明しましょう。", zh: "GS是真正的筛选，而非形式。请具体说明为什么选择这个课程、这个机构、这条职业道路。",
+        ko: "GS 심사는 형식이 아닌 실질 심사. 왜 이 과정, 이 기관, 이 진로인지 구체적으로.",
       },
       {
         en: "If you plan to work part-time, the 48-hours-per-fortnight cap resets every two weeks, not monthly.", ja: "アルバイトを予定している場合、2週間あたり48時間の上限は毎月ではなく2週間ごとにリセットされます。", zh: "如果你打算做兼职，每两周48小时的上限每两周重置一次，而不是每月重置。",
@@ -332,7 +332,7 @@ export const visas: Visa[] = [
       ko: "수학 제한 없음.",
     },
     cost: {
-      en: "Main applicant: AUD 4,640. Plus skills assessment, English test, and (for 190) state nomination fees.", ja: "本人申請者：4,640 AUD。加えて技能評価、英語試験、（190の場合は）州指名手数料がかかります。", zh: "主申请人：4,640 AUD。另加技能评估、英语考试，以及（190的）州提名费用。",
+      en: "Main applicant: AUD 6,135 (189) or 6,140 (190, 494). Plus skills assessment, English test, and (for 190) state nomination fees.", ja: "本人申請者：6,135 (189) or 6,140 (190, 494) AUD。加えて技能評価、英語試験、（190の場合は）州指名手数料がかかります。", zh: "主申请人：6,135 (189) or 6,140 (190, 494) AUD。另加技能评估、英语考试，以及（190的）州提名费用。",
       ko: "본인 신청비: 4,640 AUD. 기술 평가, 영어 시험, (190의 경우) 주정부 nomination 수수료 별도.",
     },
     processingTime: {
@@ -481,7 +481,7 @@ export const visas: Visa[] = [
       ko: "수학 제한 없음.",
     },
     cost: {
-      en: "From AUD 8,850 (applicant only, as of 2024). Higher fees apply if applying from outside Australia.", ja: "8,850 AUDから（本人のみ、2024年時点）。オーストラリア国外から申請する場合は手数料が高くなります。", zh: "8,850 AUD起（仅申请人，截至2024年）。从澳大利亚境外申请需支付更高费用。",
+      en: "AUD 11,710 (applicant only, same onshore and offshore, as at July 2026).", ja: "8,850 AUDから（本人のみ、2024年時点）。オーストラリア国外から申請する場合は手数料が高くなります。", zh: "8,850 AUD起（仅申请人，截至2024年）。从澳大利亚境外申请需支付更高费用。",
         ko: "본인 신청 기준 8,850 AUD부터 (2024년 기준). 호주境外 신청 시 수수료 더 높음.",
     },
     processingTime: {
@@ -606,7 +606,7 @@ export const visas: Visa[] = [
       ko: "600은 조건부로 최대 3개월 수학 가능.",
     },
     cost: {
-      en: "651: free. 600: AUD 200+ depending on stream and length.", ja: "651：無料。600：区分と期間に応じて200オーストラリアドル以上。", zh: "651：免费。600：根据类别和时长，200澳元以上。",
+      en: "651: free. 600: AUD 250 offshore, AUD 630 onshore.", ja: "651：無料。600：区分と期間に応じて200オーストラリアドル以上。", zh: "651：免费。600：根据类别和时长，200澳元以上。",
       ko: "651: 무료. 600: 종류·기간에 따라 200 AUD 이상.",
     },
     processingTime: {

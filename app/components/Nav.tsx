@@ -191,6 +191,23 @@ export default function Nav() {
     setOpenDropdown(null);
   };
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // Mobile menu behaves like a dialog: Escape closes it, focus moves into it
+  // and returns to the hamburger on close.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const panel = document.getElementById("mobile-menu");
+    const opener = document.getElementById("menu-toggle");
+    panel?.querySelector<HTMLElement>("a, button")?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMenuOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      opener?.focus();
+    };
+  }, [menuOpen]);
   // Single source of truth for which dropdown is open. null = none.
   // Set by hover or click; cleared by leave-with-grace, ESC, route change, outside click.
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -526,10 +543,12 @@ export default function Nav() {
           {/* Hamburger (mobile only) */}
           <button
             type="button"
+            id="menu-toggle"
             onClick={() => setMenuOpen(!menuOpen)}
             className="md:hidden h-11 w-11 inline-flex items-center justify-center rounded-full bg-stone-100 dark:bg-dark-surface text-stone-700 dark:text-stone-200 hover:bg-sunset hover:text-white transition-all duration-200 active:scale-90"
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
           >
             <div className="relative w-4 h-4">
               <span
@@ -554,7 +573,13 @@ export default function Nav() {
 
       {/* Mobile menu — grouped (no Home link; logo serves that) */}
       {menuOpen && (
-        <div className="md:hidden border-t border-stone-200/60 dark:border-dark-border/60 bg-white dark:bg-darkbg animate-in slide-in-from-top-2 duration-200">
+        <div
+          id="mobile-menu"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Menu"
+          className="md:hidden border-t border-stone-200/60 dark:border-dark-border/60 bg-white dark:bg-darkbg animate-in slide-in-from-top-2 duration-200"
+        >
           <nav className="max-w-6xl mx-auto px-4 py-4 space-y-4">
             {navGroups.map((group, gi) => (
               <div

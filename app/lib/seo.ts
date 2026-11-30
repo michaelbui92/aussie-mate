@@ -167,9 +167,7 @@ export function fitDescription(text: string): string {
   return clip(text, DESC_MAX);
 }
 
-export function withSeo<T extends Metadata>(base: T, path: string): Metadata {
-  const url = absoluteUrl(path);
-  void url;
+export function withSeo<T extends Metadata>(base: T, _path: string): Metadata {
   // `alternates` is deliberately NOT set here: a static metadata export cannot know whether it is
   // serving /destinations or /ko/destinations, and three hreflang tags pointing at one URL -- which is
   // what this used to emit -- express nothing. The root layout's generateMetadata supplies them per

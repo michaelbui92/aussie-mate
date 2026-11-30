@@ -7,6 +7,7 @@ import {En, Ja, Ko, Zh} from "@/components/LangBlocks";
 import { withSeo } from "@/lib/seo";
 import RelatedContent from "@/components/RelatedContent";
 import { relatedFromMeta } from "@/lib/related";
+import FactCheckNote from "@/components/FactCheckNote";
 
 export async function generateMetadata(): Promise<Metadata> {
   // Per request, so the tab title and the search-result headline are in the reader's
@@ -97,7 +98,7 @@ const categories = [
     zhTitle: "\u5065\u5eb7\u4fdd\u9669",
     koTitle: "\uac74\uac15\ubcf4\ud5d8",
     items: [
-      { en: "OSHC (student, single, per year)", ja: "OSHC（学生、単身、年間）", zh: "OSHC（学生，单人，每年）", ko: "OSHC (유학생, 1인, 연간)", cost: "~$600/year" },
+      { en: "OSHC (student, single, per year)", ja: "OSHC（学生、単身、年間）", zh: "OSHC（学生，单人，每年）", ko: "OSHC (유학생, 1인, 연간)", cost: "~$840/year" },
       { en: "OVHC (working holiday, per year)", ja: "OVHC（ワーホリ、年間）", zh: "OVHC（打工度假，每年）", ko: "OVHC (워홀, 연간)", cost: "~$500–$900/year" },
       { en: "GP visit (only if bulk billed)", ja: "GP受診（バルクビリング）", zh: "全科医生就诊（统一报销）", ko: "GP 방문 (벌크 빌)", cost: "Free" },
       { en: "Ambulance cover (NSW residents pay 51% of a call-out)", ja: "救急車カバー（年間）", zh: "救护车保险（每年）", ko: "구급차 보험 (연간)", cost: "~$60/year" },
@@ -115,6 +116,7 @@ export default function CostOfLivingPage() {
           <Zh>悉尼生活成本——2026</Zh>
           <Ko>시드니 생활비 — 2026</Ko>
         </h1>
+        <FactCheckNote checked="30 November 2026" />
         <p className="text-sm text-stone-600 dark:text-stone-400 max-w-2xl mx-auto">
           <En translated>Median asking rent in Sydney is $780 a week for a unit and $835 for a house (Domain, September 2026 quarter). For anything inner-city or near a station, budget the top of the range.</En>
           <Ja>シドニーの週家賃中央値はユニット$780、一軒家$835です（Domain、2026年9月四半期）。市内中心部や駅前に近い物件は、レンジの上限で見積もってください。</Ja>

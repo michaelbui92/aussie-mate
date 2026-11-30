@@ -136,14 +136,15 @@ const tips = [
   { en: "Water is free — ask for tap water, it's perfectly safe and drinkable", ja: "水は無料 — 水道水を頼みましょう、完全に安全で飲めます", zh: "水是免费的 — 要自来水就行，完全安全，可以直接饮用", ko: "물은 무료 — 수돗물 요청 가능, 완전히 안전하고 마시기에 좋음" },
 ];
 
-export default function SydneyFoodGuide() {
+export default async function SydneyFoodGuide() {
+  const locale = (((await headers()).get("x-am-locale") ?? "en") as Parameters<typeof pageMeta>[1]);
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
         <Image
           src="/images/pexels-1855214.jpg"
-          alt="Sydney cafe culture"
+          alt={pageMeta("/experiences/food", locale).title}
           fill
           priority
           sizes="100vw"

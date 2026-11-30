@@ -258,8 +258,8 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                 {d && d.lastUpdated && (
                   <p className="text-[10px] text-stone-500 dark:text-stone-400">
                     <En translated>Last updated: {new Date(d.lastUpdated).toLocaleDateString('en-AU')}</En>
-                    <Ja>最終更新日：{new Date(d.lastUpdated).toLocaleDateString('en-AU')}</Ja>
-                    <Zh>最后更新：{new Date(d.lastUpdated).toLocaleDateString('en-AU')}</Zh>
+                    <Ja>最終更新日：{new Date(d.lastUpdated).toLocaleDateString('ja-JP')}</Ja>
+                    <Zh>最后更新：{new Date(d.lastUpdated).toLocaleDateString('zh-CN')}</Zh>
                     <Ko>최종 업데이트: {new Date(d.lastUpdated).toLocaleDateString('ko-KR')}</Ko>
                   </p>
                 )}

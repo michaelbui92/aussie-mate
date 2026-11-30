@@ -10,6 +10,7 @@ import { En, Ja, Ko, Zh } from "@/components/LangBlocks";
 import EditorialSection, {
   type EditorialSectionData,
 } from "@/components/EditorialSection";
+import FactCheckNote from "@/components/FactCheckNote";
 import { Book, Clipboard, Edit, Graduation, PersonBoard, PersonGroup, Target } from "@/components/Icons";
 import { seoFor, withSeo } from "@/lib/seo";
 import RelatedContent from "@/components/RelatedContent";
@@ -61,7 +62,7 @@ const sections: StudySection[] = [
       { label: "Which should I take?",
       jaLabel: "\u3069\u3061\u3089\u3092\u53d7\u3051\u308b\u3079\u304d\uff1f",
       zhLabel: "\u8be5\u8003\u54ea\u4e00\u4e2a\uff1f",
-      koLabel: "\uc5b4\ub290 \uac83\uc744 \ubd10\uc57c \ud560\uae4c?", en: "For Australian student visas: both are accepted and equally weighted by DHA. PTE is faster and cheaper (~$340 AUD vs ~$385 AUD for IELTS). PTE is fully computerised — good if you're confident typing. IELTS may feel more familiar if you prefer paper.", ja: "オーストラリアの学生ビザの場合、どちらも認められ、DHAでは同等に扱われます。PTEのほうが速く、安価です（約$340 AUD、IELTSは約$385 AUD）。PTEは完全にコンピューター方式なので、タイピングに自信がある人に向いています。IELTSは紙の試験になじみがある人には、より安心して受けられるでしょう。", zh: "对于澳大利亚学生签证：两者都被认可，DHA 给予同等权重。PTE 更快、更便宜（约 $340 AUD，而 IELTS 约 $385 AUD）。PTE 完全采用电脑化考试——如果你打字有把握，会很适合。如果你更习惯纸笔考试，IELTS 可能让你感觉更熟悉。", ko: "호주 학생 비자용: 두 시험 모두 DHA에 의해 인정되며 동일한 비중을 갖습니다. PTE가 더 빠르고 저렴합니다(약 $340 AUD vs IELTS 약 $385 AUD). PTE는 전적으로 컴퓨터로 진행되므로 타자 실력이 자신 있으면 좋습니다. IELTS는 지필 시험에 익숙하다면 더 편하게 느낄 수 있습니다." },
+      koLabel: "\uc5b4\ub290 \uac83\uc744 \ubd10\uc57c \ud560\uae4c?", en: "For Australian student visas: both are accepted and equally weighted by DHA. PTE is faster and cheaper (~$499 AUD vs ~$505 for IELTS). PTE is fully computerised — good if you're confident typing. IELTS may feel more familiar if you prefer paper.", ja: "オーストラリアの学生ビザの場合、どちらも認められ、DHAでは同等に扱われます。PTEのほうが速く、安価です（約$499 AUD、IELTSは約$505）。PTEは完全にコンピューター方式なので、タイピングに自信がある人に向いています。IELTSは紙の試験になじみがある人には、より安心して受けられるでしょう。", zh: "对于澳大利亚学生签证：两者都被认可，DHA 给予同等权重。PTE 更快、更便宜（约 $499 AUD，而 IELTS 约 $505）。PTE 完全采用电脑化考试——如果你打字有把握，会很适合。如果你更习惯纸笔考试，IELTS 可能让你感觉更熟悉。", ko: "호주 학생 비자용: 두 시험 모두 DHA에 의해 인정되며 동일한 비중을 갖습니다. PTE가 더 빠르고 저렴합니다(약 $499 AUD vs IELTS 약 $505 AUD). PTE는 전적으로 컴퓨터로 진행되므로 타자 실력이 자신 있으면 좋습니다. IELTS는 지필 시험에 익숙하다면 더 편하게 느낄 수 있습니다." },
       { label: "PTE scoring",
       jaLabel: "PTE\u306e\u63a1\u70b9",
       zhLabel: "PTE\u8bc4\u5206",
@@ -73,7 +74,7 @@ const sections: StudySection[] = [
       { label: "PTE format",
       jaLabel: "PTE\u306e\u5f62\u5f0f",
       zhLabel: "PTE\u8003\u8bd5\u5f62\u5f0f",
-      koLabel: "PTE \uc2dc\ud5d8 \uad6c\uc131", en: "3 hours total, four sections in one sitting: Speaking & Writing (77-93 min), Reading (32-41 min), Listening (45-57 min). Questions are machine-adaptive — harder questions appear if you're doing well.", ja: "合計3時間、4つのセクションを一度に受けます：スピーキング＆ライティング（77～93分）、リーディング（32～41分）、リスニング（45～57分）。問題はコンピューターによって適応的に出題され、調子が良いとより難しい問題が出ます。", zh: "总计 3 小时，四个部分一次性完成：口语与写作（77～93 分钟）、阅读（32～41 分钟）、听力（45～57 分钟）。题目由机器自适应出题——如果你答得好，会出现更难的题目。", ko: "총 3시간, 네 섹션이 한 세션으로: 말하기 & 쓰기(77-93분), 읽기(32-41분), 듣기(45-57분). 문항이 시스템에 의해 자동으로 조절됩니다 — 잘하면 더 어려운 문항이 나옵니다." },
+      koLabel: "PTE \uc2dc\ud5d8 \uad6c\uc131", en: "About 2 hours, four sections in one sitting: Speaking & Writing (76-84 min), Reading (23-30 min), Listening (31-39 min). PTE is linear, not adaptive — question difficulty does not change with your answers.", ja: "約2時間、4つのセクションを一度に受けます：スピーキング＆ライティング（76～84分）、リーディング（23～30分）、リスニング（31～39分）。PTEは線形（非適応型）で、解答によって難易度は変わりません。", zh: "约2小时，四个部分一次性完成：口语与写作（76-84分钟）、阅读（23-30分钟）、听力（31-39分钟）。PTE为线性考试（非自适应），难度不随答题表现变化。", ko: "약 2시간, 4개 섹션을 한 번에 봅니다: 말하기·쓰기(76-84분), 읽기(23-30분), 듣기(31-39분). PTE는 선형 시험이며(비적응형) 답안에 따라 난이도가 바뀌지 않습니다." },
       { label: "IELTS format",
       jaLabel: "IELTS\u306e\u5f62\u5f0f",
       zhLabel: "IELTS\u8003\u8bd5\u5f62\u5f0f",
@@ -89,7 +90,7 @@ const sections: StudySection[] = [
       { label: "When to book",
       jaLabel: "\u4e88\u7d04\u306e\u6642\u671f",
       zhLabel: "\u4f55\u65f6\u62a5\u540d",
-      koLabel: "\uc608\uc57d \uc2dc\uae30", en: "Don't wait until the last minute. Most universities accept results up to 2 years old for admissions. DHA typically requires results within 1 year for visa applications. Book 2-3 months before your deadline to allow for a re-sit if needed.", ja: "ぎりぎりまで待たないでください。多くの大学は入学審査で最大2年前の結果まで認めます。DHAは通常、ビザ申請では1年以内の結果を求めます。必要なら再受験できるよう、締め切りの2～3か月前に申し込みましょう。", zh: "不要拖到最后一刻。大多数大学在录取时接受最多 2 年内的成绩。DHA 通常要求签证申请时的成绩在 1 年以内。在截止日期前 2～3 个月报名，以便必要时可以重考。", ko: "마감일에 쫓기지 말고 여유 있게 미리 보세요. 대부분의 대학은 입학 심사 시 최대 2년 된 성적도 인정합니다. DHA는 비자 신청 시 보통 1년 이내의 성적을 요구합니다. 재응시를 고려해 마감일 2-3개월 전에 예약하세요." },
+      koLabel: "\uc608\uc57d \uc2dc\uae30", en: "Don't wait until the last minute. Most universities accept results up to 2 years old for admissions. DHA requires the test to be taken within 2 years before you apply, so time a re-sit inside that window. Book 2-3 months before your deadline to allow for a re-sit if needed.", ja: "ぎりぎりまで待たないでください。多くの大学は入学審査で最大2年前の結果まで認めます。DHAは申請前2年以内の受験を求めますので、再受験はその期間内で計画してください。必要なら再受験できるよう、締め切りの2～3か月前に申し込みましょう。", zh: "不要拖到最后一刻。大多数大学在录取时接受最多 2 年内的成绩。DHA 要求考试须在申请前 2 年内完成，如需重考请安排在该期限内。在截止日期前 2～3 个月报名，以便必要时可以重考。", ko: "마감일에 쫓기지 말고 여유 있게 미리 보세요. 대부분의 대학은 입학 심사 시 최대 2년 된 성적도 인정합니다. DHA는 비자 신청 시 보통 1년 이내의 성적을 요구합니다. 재응시를 고려해 마감일 2-3개월 전에 예약하세요." },
     ],
   },
   {
@@ -327,6 +328,7 @@ export default function StudyPage() {
             <Zh>在澳大利亚留学</Zh>
             <Ko>호주에서 공부하기</Ko>
           </h1>
+        <FactCheckNote checked="30 November 2026" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>University life, academic culture, and grades in Australia.</En>
             <Ja>オーストラリアの大学生活、学問文化、成績。</Ja>

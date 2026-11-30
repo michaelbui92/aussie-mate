@@ -66,6 +66,7 @@ export default function Checklist({ storageKey, title, items }: ChecklistProps) 
       {/* progress bar */}
       <div
         role="progressbar"
+        aria-label={typeof title === "string" ? title : title?.en}
         aria-valuenow={pct}
         aria-valuemin={0}
         aria-valuemax={100}
