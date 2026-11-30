@@ -48,6 +48,7 @@ export default async function DestinationsPage() {
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Header */}
+      <div className="bg-white dark:bg-darkbg pt-2" />
       <header className="relative overflow-hidden bg-stone-900 dark:bg-stone-950">
         <Image
           src="/images/centralcoast_terrigal.jpg"
@@ -59,7 +60,7 @@ export default async function DestinationsPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/45 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent" />
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-5 md:py-12">
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-4 md:py-12">
           
           <h1 className="font-serif text-3xl md:text-5xl text-white leading-[0.95] mb-4">
             <En translated>Find your next trip out of Sydney</En>
@@ -68,7 +69,7 @@ export default async function DestinationsPage() {
             <Ko>시드니에서 떠날 다음 여행을 찾으세요</Ko>
           </h1>
           <p className="text-stone-200 max-w-lg leading-snug text-sm md:text-base">
-            <En translated>Beaches, wine country, mountains — all within reach. Filter by how long you have.</En>
+            <En translated>Beaches, wine country and mountains, all within reach of Sydney.</En>
             <Ja>南へ2時間の白砂のビーチから、世界級のワイン産地、古き山々まで。ここにあるすべての目的地はシドニーから行けます — 旅程に合う場所を選びましょう。</Ja>
             <Zh>从南边两小时车程的白沙滩，到世界级葡萄酒产区和古老山脉。这里的每个目的地都能从悉尼到达——挑一个适合你行程的吧。</Zh>
             <Ko>남쪽 2시간 거리의 하얀 모래 해변부터 세계적 와인 산지와 고산맥까지. 이곳의 모든 여행지는 시드니에서 갈 수 있습니다 — 일정에 맞는 곳을 골라보세요.</Ko>
