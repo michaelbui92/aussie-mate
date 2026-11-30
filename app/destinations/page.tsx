@@ -48,8 +48,17 @@ export default async function DestinationsPage() {
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Header */}
-      <header className="bg-stone-900 dark:bg-stone-950">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-14 md:py-20">
+      <header className="relative overflow-hidden bg-stone-900 dark:bg-stone-950">
+        <Image
+          src="/images/bondi_coogee_coastal_walk.jpg"
+          alt={pageMeta("/destinations", locale).title}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-60"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/70 to-stone-900/40" />
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-14 md:py-20">
           <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset mb-3">
             <En translated>Destinations</En>
             <Ja>目的地</Ja>
@@ -75,7 +84,7 @@ export default async function DestinationsPage() {
           scroll time ahead. */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-2">
         <p className="text-xs text-stone-500 dark:text-stone-400">
-          <En translated>{destinations.length} places to explore — scroll or use the filter above.</En>
+          <En translated>{destinations.length} places to explore — use the filters below.</En>
           <Ja>{destinations.length} か所の見どころ — スクロールするか、上のフィルターをご利用ください。</Ja>
           <Zh>{destinations.length} 个目的地 — 滚动浏览或使用上方的筛选器。</Zh>
           <Ko>{destinations.length}곳의 여행지 — 스크롤하거나 위 필터를 사용하세요.</Ko>

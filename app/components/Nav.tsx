@@ -296,7 +296,7 @@ export default function Nav() {
 
         {/* Desktop nav — hover-to-open grouped dropdowns */}
         <div
-          className="hidden md:flex items-center gap-1 grow flex-wrap"
+          className="hidden md:flex items-center gap-0.5 grow flex-nowrap"
           onMouseLeave={scheduleClose}
         >
           {navGroups.map((group) => {
@@ -317,7 +317,7 @@ export default function Nav() {
                   aria-expanded={isOpen}
                   aria-haspopup="true"
                   aria-label={`${t(group.label)} menu`}
-                  className={`group relative px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap inline-flex items-center gap-1 transition-colors duration-200 ${
+                  className={`group relative px-2.5 py-1.5 rounded-full text-sm font-medium whitespace-nowrap inline-flex items-center gap-1 transition-colors duration-200 ${
                     isOpen || isActive
                       ? "text-sunset-ink"
                       : "text-stone-600 dark:text-stone-300 hover:text-sunset"
@@ -331,7 +331,7 @@ export default function Nav() {
                   />
                   {/* Active/hover underline */}
                   <span
-                    className={`pointer-events-none absolute left-3 right-3 -bottom-0.5 h-[2px] bg-sunset rounded-full origin-center transition-transform duration-300 ease-out ${
+                    className={`pointer-events-none absolute left-2.5 right-2.5 -bottom-0.5 h-[2px] bg-sunset rounded-full origin-center transition-transform duration-300 ease-out ${
                       isOpen || isActive
                         ? "scale-x-100"
                         : "scale-x-0 group-hover:scale-x-100"
