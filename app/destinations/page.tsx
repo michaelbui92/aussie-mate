@@ -60,7 +60,7 @@ export default async function DestinationsPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/45 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent" />
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-4 md:py-12">
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-3 md:py-12">
           
           <h1 className="font-serif text-3xl md:text-5xl text-white leading-[0.95] mb-4">
             <En translated>Find your next trip out of Sydney</En>
@@ -87,7 +87,7 @@ export default async function DestinationsPage() {
       </nav>
 
       {/* Destination grid — grouped by trip length */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-8">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-6">
         {TRIP_ORDER.map((len) => {
           const items = destinations.filter((d) => d.tripLength === len);
           if (!items.length) return null;
