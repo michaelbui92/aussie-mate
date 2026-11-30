@@ -48,7 +48,6 @@ export const CRUMB_LABELS: Record<string, Localized> = {
   "/beyond":          { en: "Beyond Sydney",   ko: "시드니 밖으로", ja: "シドニー以外", zh: "悉尼以外" },
   "/privacy":         { en: "Privacy Policy",  ko: "개인정보 처리방침", ja: "プライバシーポリシー", zh: "隐私政策" },
   "/terms":           { en: "Terms of Service", ko: "이용약관", ja: "利用規約",       zh: "服务条款" },
-  "/editorial":       { en: "Editorial Standards", ko: "편집 기준", ja: "編集方針",   zh: "编辑标准" },
   "/visa":            { en: "Visas",           ko: "비자",      ja: "ビザ",           zh: "签证" },
 };
 

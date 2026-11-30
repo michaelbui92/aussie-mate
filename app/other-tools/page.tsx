@@ -36,31 +36,31 @@ const tools = [
     title: "Drive with Bui",
     jaTitle: "Drive with Bui",
     zhTitle: "Drive with Bui",
-    headline: "An Australian driving school that doesn't pretend to be more than it is",
+    headline: "A Sydney driving school for people starting from zero — in build",
     jaHeadline: "\u80cc\u4f38\u3073\u3092\u3057\u306a\u3044\u3001\u30aa\u30fc\u30b9\u30c8\u30e9\u30ea\u30a2\u306e\u904b\u8ee2\u6559\u7fd2\u6240",
     zhHeadline: "\u4e00\u5bb6\u4e0d\u88c5\u8154\u4f5c\u52bf\u7684\u6fb3\u5927\u5229\u4e9a\u9a7e\u6821",
-    koHeadline: "있는 그대로를 말하는 호주 운전 학원",
-    desc: "Sydney's friendliest driving school. Learn to pass your driving test with patient, experienced instruction covering all Sydney test routes and requirements.",
-    jaDesc: "\u30b7\u30c9\u30cb\u30fc\u3067\u6700\u3082\u89aa\u3057\u307f\u3084\u3059\u3044\u904b\u8ee2\u6559\u7fd2\u6240\u3002\u30b7\u30c9\u30cb\u30fc\u306e\u3059\u3079\u3066\u306e\u8a66\u9a13\u30eb\u30fc\u30c8\u3068\u8981\u4ef6\u3092\u30ab\u30d0\u30fc\u3059\u308b\u3001\u5fcd\u8010\u5f37\u304f\u7d4c\u9a13\u8c4a\u304b\u306a\u6307\u5c0e\u3067\u3001\u904b\u8ee2\u8a66\u9a13\u306e\u5408\u683c\u3092\u76ee\u6307\u305b\u307e\u3059\u3002",
-    zhDesc: "\u6089\u5c3c\u6700\u53cb\u5584\u7684\u9a7e\u6821\u3002\u8010\u5fc3\u3001\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6559\u7ec3\u5e26\u4f60\u901a\u8fc7\u9a7e\u7167\u8003\u8bd5\uff0c\u8986\u76d6\u6089\u5c3c\u6240\u6709\u8003\u8bd5\u8def\u7ebf\u548c\u8981\u6c42\u3002",
+    koHeadline: "운전이 처음인 사람을 위한 시드니 운전 학원 — 준비 중",
+    desc: "Sydney driving lessons aimed at learners who have never driven, including Korean newcomers. Accreditation is in progress — the site is up, bookings open once licensed.",
+    jaDesc: "\u521d\u3081\u3066\u904b\u8ee2\u3059\u308b\u4eba\u3001\u97d3\u56fd\u304b\u3089\u306e\u65b0\u898f\u79fb\u4f4f\u8005\u5411\u3051\u306e\u30b7\u30c9\u30cb\u30fc\u306e\u904b\u8ee2\u30ec\u30c3\u30b9\u30f3\u3002\u8cc7\u683c\u53d6\u5f97\u4e2d\u3067\u3001\u514d\u8a31\u53d6\u5f97\u5f8c\u306b\u4e88\u7d04\u3092\u53d7\u3051\u4ed8\u3051\u307e\u3059\u3002",
+    zhDesc: "\u9762\u5411\u4ece\u672a\u5f00\u8fc7\u8f66\u7684\u5b66\u5458\u548c\u97e9\u56fd\u65b0\u79fb\u6c11\u7684\u6089\u5c3c\u9a7e\u9a76\u8bfe\u3002\u8d44\u683c\u6b63\u5728\u7533\u8bf7\u4e2d\uff0c\u53d6\u5f97\u6267\u7167\u540e\u5f00\u653e\u9884\u7ea6\u3002",
     url: "https://drivewithbui.com",
-    koDesc: "Sydney에서 가장 친근한 운전학원. 인내심 있고 경험 많은 강사의 지도로 Sydney 전역의 시험 경로와 요구사항을 배우고 운전면허 시험을 통과하세요.",
-    jaHighlight: "Sydney拠点 — 初回レッスンを予約する",
-    zhHighlight: "位于Sydney — 立即预约您的首次课程",
-    koHighlight: "Sydney 기반 — 첫 레슨 예약하기",
-    badge: "Driving School",
+    koDesc: "운전이 처음인 학습자와 한국에서 온 이주자를 위한 시드니 운전 레슨. 현재 자격 취득 중이며, 면허를 받으면 예약을 받습니다.",
+    jaHighlight: "Sydney拠点 — 予約は免許取得後",
+    zhHighlight: "位于Sydney — 取得资格后开放预约",
+    koHighlight: "Sydney 기반 — 자격 취득 후 예약",
+    badge: "In build",
     accent: "bg-sunset/10 border-sunset/30",
-    highlight: "Based in Sydney — book your first lesson today",
+    highlight: "Accreditation in progress — not taking bookings yet",
     origins: {
       en: "Drive with Bui started because Korean newcomers kept asking the same question: who teaches driving in Sydney without making assumptions about whether you've ever sat in a car? Existing schools assumed everyone had prior experience and skipped the basics. Drive with Bui was built the other way around — assume nothing, teach from first principles, and let the student's questions set the pace.", ja: "Drive with Buiは、韓国からの新規移住者が同じ質問を繰り返し尋ねたことから始まりました。シドニーで、車に乗ったことがあるかどうかを前提とせずに運転を教えてくれるのはどこか、という質問です。既存の教習所は、誰もが運転経験があると決めてかかり、基礎を飛ばしていました。Drive with Buiはその逆に作られました — 何も前提とせず、基本原理から教え、生徒の質問が進度を決めるようにしています。", zh: "Drive with Bui 的起点是，来自韩国的新移民不断提出同一个问题：在悉尼，有哪家驾校教你开车时，不会先假定你是否坐过驾驶座？现有驾校都假定人人都有驾驶经验，因而跳过了基础。Drive with Bui 则反其道而行 — 不预设任何前提，从基本原理教起，让学生的问题决定节奏。",
       ko: "Drive with Bui는 한국인 신입자들이 같은 질문을 반복해서 받은 데서 시작했습니다. '운전석에 앉아 본 적이 있는지'를 가정하지 않고 가르치는 시드니 운전 학원이 어디냐는 질문이었습니다. 기존 학원들은 모두 운전자 경험이 있다고 가정하고 기초를 건너뛰었습니다. Drive with Bui는 반대로 만들었습니다 — 아무것도 가정하지 않고, 기본부터 가르치며, 학생의 질문이 진도를 정하게 합니다.",
     },
     features: [
-      "All Sydney test routes covered",
+      "Lessons from first principles — no assumed experience",
       "Dual-controlled car for your safety",
-      "Flexible scheduling — early mornings to evenings",
-      "Patient, experienced instructor",
-      "Pass your P-plate test with confidence",
+      "Sydney test routes and requirements",
+      "Run in Korean and English",
+      "Bookings open once accredited",
     ],
     featuresJa: [
       "\u30b7\u30c9\u30cb\u30fc\u306e\u3059\u3079\u3066\u306e\u8a66\u9a13\u30eb\u30fc\u30c8\u3092\u30ab\u30d0\u30fc",
@@ -87,7 +87,7 @@ const tools = [
     jaHeadline: "\u7559\u5b66\u751f\u306e\u4e00\u4eba\u304c\u4f5c\u3063\u305f\u3001\u7559\u5b66\u751f\u306e\u305f\u3081\u306e\u5358\u8a9e\u30ab\u30fc\u30c9\u30a2\u30d7\u30ea",
     zhHeadline: "\u4e00\u6b3e\u4e3a\u7559\u5b66\u751f\u6253\u9020\u7684\u5355\u8bcd\u5361\u5e94\u7528\uff0c\u7531\u7559\u5b66\u751f\u81ea\u5df1\u5f00\u53d1",
     koHeadline: "국제 학생이 만든, 국제 학생을 위한 플래시카드 앱",
-    desc: "A smart study companion app — flashcard decks, spaced repetition, progress tracking. Coming soon — built to help international students study smarter, not harder.",
+    desc: "A flashcard app for international students — AI-built decks, spaced repetition and progress tracking, in Korean and English. Live now at stdybddy.app.",
     jaDesc: "\u8ce2\u3044\u5b66\u7fd2\u30d1\u30fc\u30c8\u30ca\u30fc\u30a2\u30d7\u30ea \u2014 \u5358\u8a9e\u30ab\u30fc\u30c9\u306e\u30c7\u30c3\u30ad\u3001\u9593\u9694\u53cd\u5fa9\u3001\u9032\u6357\u306e\u8a18\u9332\u3002\u8fd1\u65e5\u516c\u958b \u2014 \u7559\u5b66\u751f\u304c\u3088\u308a\u8ce2\u304f\u3001\u7121\u7406\u306a\u304f\u5b66\u3079\u308b\u3088\u3046\u306b\u4f5c\u3089\u308c\u3066\u3044\u307e\u3059\u3002",
     zhDesc: "\u4e00\u6b3e\u667a\u80fd\u5b66\u4e60\u4f34\u4fa3\u5e94\u7528\u2014\u2014\u5355\u8bcd\u5361\u724c\u7ec4\u3001\u95f4\u9694\u91cd\u590d\u3001\u8fdb\u5ea6\u8ffd\u8e2a\u3002\u5373\u5c06\u63a8\u51fa\u2014\u2014\u4e13\u4e3a\u5e2e\u52a9\u7559\u5b66\u751f\u66f4\u806a\u660e\u5730\u5b66\u4e60\uff0c\u800c\u4e0d\u662f\u66f4\u8f9b\u82e6\u3002",
     url: "https://stdybddy.app",
@@ -160,27 +160,6 @@ export default async function OtherToolsPage() {
           <Ja>オーストラリアでの生活をよりよく送るために私が作った他のもの。</Ja>
           <Zh>我为了帮助人们在澳大利亚生活而做的其他东西。</Zh>
           <Ko>호주 생활에 도움이 되는 다른 프로젝트들.</Ko>
-        </p>
-        <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-base max-w-2xl">
-          <En translated>
-            Each tool below started with a specific frustration of mine or
-            someone I know. They&apos;re personal projects, not businesses —
-            I&apos;m sharing them because they overlap with the audience
-            here, not because they&apos;re products I want to sell you on.
-          </En>
-          <Ja>以下の各ツールは、私自身、あるいは知り合いの具体的な
-            もどかしさから始まりました。ビジネスではなく個人プロジェクトです —
-            ここに集まる読者と重なるから共有しているのであって、
-            あなたに売り込みたい製品だからではありません。</Ja>
-          <Zh>下面每个工具都源于我自己或我认识的人
-            的一个具体困扰。它们是个人项目，不是生意 —
-            我分享它们，是因为它们与这里的读者群体有重合，
-            而不是因为我想向你推销这些产品。</Zh>
-          <Ko>
-            아래 도구들은 모두 제 자신의 혹은 제가 아는 사람의 구체적인
-            답답함에서 시작되었습니다. 사업이 아닌 개인 프로젝트입니다 — 판매
-            목적이 아니라 청중과 겹치기 때문에 공유합니다.
-          </Ko>
         </p>
       </header>
 

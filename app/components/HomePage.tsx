@@ -432,13 +432,6 @@ export default function HomePage() {
             <Zh>最近审核：2026年9月11日</Zh>
             <Ko>최종 검토: 2026년 9월 11일</Ko>
           </span>
-          <span aria-hidden="true">·</span>
-          <LocaleLink href="/editorial" className="text-sunset-ink hover:underline font-medium">
-            <En translated>Editorial standards</En>
-            <Ja>編集方針</Ja>
-            <Zh>编辑标准</Zh>
-            <Ko>편집 기준</Ko>
-          </LocaleLink>
         </div>
       </section>
 

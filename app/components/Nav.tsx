@@ -96,7 +96,6 @@ const navGroups: NavGroup[] = [
     label: "More",
     items: [
       { href: "/other-tools", label: "My Projects" },
-      { href: "/editorial", label: "Editorial standards" },
       { href: "/about", label: "About AussieGuides" },
     ],
   },

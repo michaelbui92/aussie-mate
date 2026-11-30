@@ -74,9 +74,7 @@ export default function Footer() {
             </p>
             <ul className="space-y-2 text-sm">
               <li><LocaleLink href="/other-tools" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>My Projects</En><Ja>私のプロジェクト</Ja><Zh>我的项目</Zh><Ko>내 프로젝트</Ko></LocaleLink></li>
-              <li><LocaleLink href="/editorial" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Editorial standards</En><Ja>編集方針</Ja><Zh>编辑标准</Zh><Ko>편집 기준</Ko></LocaleLink></li>
               <li><LocaleLink href="/about" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>About AussieGuides</En><Ja>AussieGuidesについて</Ja><Zh>关于AussieGuides</Zh><Ko>AussieGuides 소개</Ko></LocaleLink></li>
-              <li><a href="https://drivewithbui.com" target="_blank" rel="noopener noreferrer" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors">Drive with Bui →</a></li>
               <li><LocaleLink href="/privacy" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Privacy</En><Ja>プライバシー</Ja><Zh>隐私</Zh><Ko>개인정보</Ko></LocaleLink></li>
               <li><LocaleLink href="/terms" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Terms</En><Ja>利用規約</Ja><Zh>条款</Zh><Ko>이용약관</Ko></LocaleLink></li>
             </ul>
@@ -116,12 +114,6 @@ export default function Footer() {
             <Zh>— 谢谢。</Zh>
             <Ko> — 감사합니다.</Ko>
           </p>
-          <LocaleLink href="/editorial" className="text-sunset-ink hover:underline font-medium">
-            <En translated>Read our editorial standards →</En>
-            <Ja>編集基準を読む →</Ja>
-            <Zh>阅读我们的编辑标准 →</Zh>
-            <Ko>편집 기준 보기 →</Ko>
-          </LocaleLink>
         </div>
 
         <div className="flex items-center justify-between flex-wrap gap-2">

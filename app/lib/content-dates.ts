@@ -28,7 +28,6 @@ export const CONTENT_DATES: Record<string, string> = {
   "/destinations/south-coast": "2026-10-05",
   "/destinations/sydney-harbour": "2026-10-05",
   "/destinations/wollongong": "2026-10-05",
-  "/editorial": "2026-10-04",
   "/experiences": "2026-10-04",
   "/experiences/adventure": "2026-10-04",
   "/experiences/beaches": "2026-10-04",
