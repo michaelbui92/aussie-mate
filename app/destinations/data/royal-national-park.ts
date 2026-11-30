@@ -186,6 +186,39 @@ export const royalNationalPark: Destination = {
         ko: "\ucc28\ub7c9 \uc785\uc7a5\ub8cc $12; \ubcf4\ud2b8 \ub300\uc5ec\ub294 \ubcc4\ub3c4\uc785\ub2c8\ub2e4"
       },
     },
+    {
+      name: { en: "Jibbon Beach engravings", ja: "ジボン・ビーチの岩刻画", zh: "吉本站滩岩刻", ko: "지본 비치 암각화" },
+      blurb: {
+        en: "Walk north along Jibbon Beach from Bundeena for 1.5km to the Dharawal engraving platform above the rocks, where whale and shield figures are cut into the sandstone. Go on a low tide and keep to the marked platform.",
+        ja: "バンディーナからジボン・ビーチを北へ1.5km、岩の上のダラワル岩刻画台へ。クジラや盾の図が砂岩に刻まれています。干潮時に、標識の台から離れずに。",
+        zh: "从班迪纳沿吉本海滩北行1.5公里，到岩石上方的达拉瓦尔岩刻平台，鲸与盾的图案刻在砂岩上。请退潮时去，并留在标出的平台上。",
+        ko: "번디나에서 지본 비치를 따라 북쪽으로 1.5km, 바위 위 다라왈 암각화 플랫폼. 고래와 방패 그림이 사암에 새겨져 있음. 간조에, 표시된 플랫폼을 벗어나지 말 것.",
+      },
+      time: { en: "1.5 hrs", ja: "1.5時間", zh: "1.5小时", ko: "1.5시간" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Karloo Pool", ja: "カールー・プール", zh: "卡卢水潭", ko: "칼루 풀" },
+      blurb: {
+        en: "A deep, clear swimming hole on Kangaroo Creek, 2.5km down from Heathcote station through the ridge forest. The track is steep and slippery in the last section, so wear real shoes and allow two hours return.",
+        ja: "ヒースコート駅から稜線の森を2.5km下ったカンガルー・クリークの深く澄んだ水泳穴。終盤は急で滑りやすいので、しっかりした靴で往復2時間。",
+        zh: "袋鼠溪上一处深而清的水潭，从希思科特站穿过山脊森林下行2.5公里。末段陡且滑，请穿正经鞋并留两小时往返。",
+        ko: "히스코트역에서 능선 숲을 2.5km 내려간 캥거루 크릭의 깊고 맑은 수영장. 마지막 구간이 가파르고 미끄러우니 제대로 된 신발로 왕복 두 시간.",
+      },
+      time: { en: "2–2.5 hrs return", ja: "往復2〜2.5時間", zh: "往返2–2.5小时", ko: "왕복 2~2.5시간" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Bundeena village", ja: "バンディーナ村", zh: "班迪纳村", ko: "번디나 마을" },
+      blurb: {
+        en: "The village at the park's northern edge has cafés, a gallery trail and a wharf with the Cronulla ferry, which is the easiest way in without a car. Swim at Hordens Beach and catch the afternoon ferry back.",
+        ja: "公園北端の村にはカフェ、ギャラリー巡り、クロヌラ行きフェリーの桟橋があり、車なしで一番入りやすい入口です。ホーデンズ・ビーチで泳ぎ、午後のフェリーで戻ってください。",
+        zh: "公园北缘的村庄有咖啡馆、画廊小径和通往克罗纳拉的渡轮码头，是不开车最方便的入口。在霍登斯海滩游泳，再搭下午的渡轮回去。",
+        ko: "공원 북쪽 끝 마을로 카페, 갤러리 트레일, 크로눌라 페리 부두가 있어 차 없이 가장 쉬운 입구. 호든스 비치에서 수영하고 오후 페리로 돌아오세요.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "Free; ferry fare", ja: "無料、フェリー運賃", zh: "免费；渡轮票价", ko: "무료; 페리 요금" },
+    },
   ],
   howToGetThere: {
     en: "**By train, and which station you want.** The T4 gets you to the northern edge of the park. Loftus is the station for Audley, and from there the entrance is a short bus or taxi ride - the bus service is thin, especially at weekends, so check the trip planner rather than assuming a connection. For the southern end of the Coast Track the station is Otford, out past Waterfall, which the planner will route for you; it is a few minutes on foot from the platform to the trailhead. Cronulla, also on the T4, is the station for the ferry to Bundeena. Those three stations between them cover Audley, the whole Coast Track and the ferry, which is why a car is optional in this park.\n\n**The Bundeena ferry from Cronulla is the prettiest way in.** From Cronulla station it is a short walk to the wharf, then a 30-minute passenger crossing across Port Hacking to Bundeena — mangroves, a sand spit, then the low cliffs of the park's northern boundary. You land in a village where the Coast Track starts about ten minutes' walk away at the end of the street. The ferry takes foot passengers only, is a private service, does not take Opal, and its last crossing is in the late afternoon or early evening depending on the season, so check the timetable on the day and do not leave the last boat to chance. Most visitors drive to Wattamolla and never consider this route, which is a shame: the crossing is half the day.\n\n**By car, the entry fee and the park road.** There are two approaches - Audley from the Princes Highway at Loftus, and the coast road through the park from the highway near Otford. Park entry is $12 per vehicle per day, paid at the Audley visitor centre, at vehicle entry stations, at pay machines or through the Park'nPay app. Seasonal ticket booths at Wattamolla and Garie take cash and card, and correct change helps in summer. Arriving by train means you never pass a fee station. Inside the park, one road links Audley to Wattamolla and on to Garie: it is narrow, winding and partly unsealed, it has no fuel, no shops and no mobile coverage in places, and the park gates are locked at night, with the park open 7am to 8.30pm in normal conditions.\n\n**The Coast Track, and the booking it needs.** Twenty-six kilometres from Bundeena to Otford, normally walked in two days with a night at North Era campground, which must be booked in advance with NSW National Parks and sells out on summer weekends. There is no drinking water anywhere on the track, the climbs are real, the cliff tops have no shade, and parts of the route are loose rock and soft sand. A fit walker covers it in 10 to 12 hours of walking. The day-walk versions - Bundeena to Wedding Cake Rock, or Bundeena to Marley Beach - are one to two hours each way and need no booking at all. At the Otford end there is a station and a pub; at the Bundeena end, shops and cafes.\n\n**Figure Eight Pools: read this, then check it again on the day.** There is no road access - you park at Garawarra Farm and walk about 3km each way, with no water, no toilets and no shade. The pools are only safe at low tide and when the sea is calm and flat. Waves sweep the entire rock shelf, there is no lifeguard, and people have been swept off this shelf and killed. NSW National Parks' own advice is to check the tide and the wave forecast before you leave, never to turn your back on the ocean, and to accept that on many days it is simply not safe to visit. Access arrangements here have also changed more than once, with a booked timeslot required in recent years, so check the Figure Eight Pools page and the park's local alerts before you commit to the walk instead of trusting a rule quoted anywhere else.\n\n**What closes, and why you check the alerts page.** This park closes things often: total fire bans shut walking tracks, storms take out sections of the Coast Track, and pest-control programs close areas from sunset to sunrise. A current example running into December 2026 is the deer-control closure of Garawarra Farm, the Wattamolla and Garie picnic areas, the Audley precinct and the coast between Garie Beach and Figure Eight Pools, between sunset and sunrise from Monday to Thursday. Penalties apply, and the closures are signposted and dated rather than permanent. Read the Royal National Park local alerts page the day before you go, not the week before.\n\n**And what the park does not have.** No public transport runs inside it, so the train stations on the edge are your start and end points rather than a way to move around. There is one road through the middle - Audley to Wattamolla to Garie - and nothing along the coast except the Coast Track itself, so a car day that tries to see both ends of the park spends a lot of it driving. If you are on foot, pick one end and commit: Bundeena in by ferry for the coast, or Audley from Loftus for the river, the boatshed and Lady Carrington Drive.",

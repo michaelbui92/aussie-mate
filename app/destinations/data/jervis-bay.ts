@@ -124,6 +124,39 @@ export const jervisBay: Destination = {
       time: { en: "Half day", ja: "半日", zh: "半天", ko: "반나절" },
       cost: { en: "~ $13 AUD per vehicle (check current pass)", ja: "車1台あたり約$13 AUD（最新のパスを確認）", zh: "每辆车约 $13 AUD（请确认当前通行证）", ko: "차량당 약 $13 AUD (현행 패스 확인)" },
     },
+    {
+      name: { en: "Cape St George Lighthouse ruins", ja: "セント・ジョージ岬灯台跡", zh: "圣乔治角灯塔废墟", ko: "케이프 세인트 조지 등대 폐허" },
+      blurb: {
+        en: "The roofless ruins of an 1860 lighthouse on the cliff top in Booderee, reached by 3km of unsealed road. It is the best whale-watching platform in the park from June to November; park entry is $13 a vehicle.",
+        ja: "ブーデリーの崖上にある1860年灯台の屋根のない廃墟で、未舗装路3kmの先。6月〜11月は公園で最高のホエールウォッチング台、公園入場は車1台$13。",
+        zh: "布德里悬崖上一座1860年灯塔的无顶废墟，需走3公里土路。6月至11月是园内最好的观鲸平台；公园门票每车 $13。",
+        ko: "부디리의 절벽 위 1860년 등대의 지붕 없는 폐허, 비포장 3km. 6~11월은 공원 최고의 고래 관측대, 공원 입장 차량당 $13.",
+      },
+      time: { en: "45 mins", ja: "45分", zh: "45分钟", ko: "45분" },
+      cost: { en: "$13 vehicle park entry", ja: "公園入場 車1台$13", zh: "公园门票每车 $13", ko: "공원 입장 차량당 $13" },
+    },
+    {
+      name: { en: "Honeymoon Bay", ja: "ハネムーン・ベイ", zh: "蜜月湾", ko: "허니문 베이" },
+      blurb: {
+        en: "A sheltered cove inside Booderee with flat rocks, clear water and a day-use picnic area, good for snorkelling when the swell is down. The gate closes in the evening and the same park entry covers it.",
+        ja: "ブーデリー内の入り江で、平らな岩、澄んだ水、日帰り用ピクニック場があり、うねりが低いときはシュノーケルに良い。門は夕方に閉まり、同じ公園入場料で入れます。",
+        zh: "布德里园内的避风小湾，有平岩、清水和日间野餐区，浪小时适合浮潜。闸门傍晚关闭，同一张公园门票即可进入。",
+        ko: "부디리 안쪽의 아늑한 작은 만으로 평평한 바위, 맑은 물, 당일 피크닉 구역이 있고 스웰이 낮을 때 스노클링에 좋음. 문은 저녁에 닫고 같은 공원 입장료로 들어감.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "$13 vehicle park entry", ja: "公園入場 車1台$13", zh: "公园门票每车 $13", ko: "공원 입장 차량당 $13" },
+    },
+    {
+      name: { en: "Huskisson Maritime Museum", ja: "ハスキソン海事博物館", zh: "赫斯基森海事博物馆", ko: "허스키슨 해양박물관" },
+      blurb: {
+        en: "The Jervis Bay Maritime Museum tells the bay's fishing, shipbuilding and Koori history around the restored Lady Denman ferry. Adult entry is about $10 and an hour covers it properly.",
+        ja: "復元されたレディ・デンマン号のフェリーを中心に、湾の漁業、造船、先住民の歴史を伝える博物館。大人約$10、1時間で十分に見て回れます。",
+        zh: "以修复的Lady Denman号渡轮为中心，讲述海湾的渔业、造船与原住民历史。成人约 $10，一小时可看得充分。",
+        ko: "복원된 레이디 덴먼 페리를 중심으로 만의 어업, 조선, 원주민 역사를 전하는 박물관. 성인 약 $10, 한 시간이면 충분히 봄.",
+      },
+      time: { en: "1 hr", ja: "1時間", zh: "1小时", ko: "1시간" },
+      cost: { en: "$10 adult, $5 child", ja: "大人$10、子供$5", zh: "成人 $10、儿童 $5", ko: "성인 $10, 어린이 $5" },
+    },
   ],
 };
 

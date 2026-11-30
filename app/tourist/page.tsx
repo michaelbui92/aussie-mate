@@ -7,6 +7,7 @@ import { headers } from "next/headers";
 import { pageMeta } from "@/lib/page-meta";
 import LocaleLink from "@/components/LocaleLink";
 import { En, Ja, Ko, Zh } from "@/components/LangBlocks";
+import SeasonalEvents from "@/components/SeasonalEvents";
 import EditorialSection, {
   type EditorialSectionData,
 } from "@/components/EditorialSection";
@@ -237,6 +238,74 @@ export default async function TouristPage() {
           {sections.map((section, i) => (
             <EditorialSection key={section.id} data={section} index={i} />
           ))}
+        </div>
+
+        <div className="mt-14">
+          <SeasonalEvents
+            title={{ en: "When things happen", ja: "催しの時期", zh: "活動時間表", ko: "행사 시기" }}
+            items={[
+              {
+                when: "Mid January",
+                title: { en: "Sydney Festival", ja: "シドニー・フェスティバル", zh: "悉尼藝術節", ko: "시드니 페스티벌" },
+                blurb: {
+                  en: "Three weeks of theatre, music and free outdoor events across the city. Many shows are free; the Domain concerts are the big free nights.",
+                  ja: "市内各所で3週間にわたり演劇・音楽・無料の屋外イベントが行われます。無料公演も多く、ザ・ドメインのコンサートが最大の無料イベントです。",
+                  zh: "為期三週的戲劇、音樂與免費戶外活動遍布全市。許多演出免費，The Domain 的音樂會是最大的免費之夜。",
+                  ko: "3주간 도시 전역에서 공연·음악·무료 야외 행사가 열립니다. 무료 공연이 많고, 더 도메인 콘서트가 가장 큰 무료 행사입니다.",
+                },
+              },
+              {
+                when: "Late January",
+                title: { en: "Australia Day, 26 January", ja: "オーストラリア・デー（1月26日）", zh: "澳洲國慶日（1月26日）", ko: "호주 데이(1월 26일)" },
+                blurb: {
+                  en: "Harbour foreshore crowds, ferry races on the harbour, and evening fireworks. Arrive early around Circular Quay and the Rocks; transport is packed.",
+                  ja: "港の前浜は人で埋まり、フェリー競漕や夜の花火があります。サーキュラー・キーやロックス周辺は早めに。交通機関は混雑します。",
+                  zh: "港邊擠滿人潮，有渡輪競賽與夜間煙火。環形碼頭與岩石區需早到；交通非常擁擠。",
+                  ko: "항구 앞은 인파로 가득하고 페리 경주와 저녁 불꽃놀이가 있습니다. 서큘러 키와 더 록스 주변은 일찍 도착하세요. 대중교통이 매우 붐빕니다.",
+                },
+              },
+              {
+                when: "February to early March",
+                title: { en: "Sydney Mardi Gras", ja: "シドニー・マルディグラ", zh: "悉尼同志狂歡節", ko: "시드니 마디그라" },
+                blurb: {
+                  en: "A month of parties and events ending in the Oxford Street parade on a Saturday night. Free to watch from the street; grandstand tickets sell out early.",
+                  ja: "1か月のパーティーとイベントの最後に、土曜夜のオックスフォード・ストリート・パレード。沿道観覧は無料、スタンド席は早々に完売します。",
+                  zh: "為期一個月的派對與活動，以週六夜晚的牛津街遊行為高潮。沿街觀看免費，看台票很早就售罄。",
+                  ko: "한 달간 이어지는 파티와 행사의 마지막은 토요일 밤 옥스퍼드 스트리트 퍼레이드입니다. 길에서 관람은 무료이며 관람석 티켓은 일찍 매진됩니다.",
+                },
+              },
+              {
+                when: "Late May to mid June",
+                title: { en: "Vivid Sydney", ja: "ビビッド・シドニー", zh: "繽紛悉尼燈光節", ko: "비비드 시드니" },
+                blurb: {
+                  en: "The harbour, Opera House sails and CBD buildings become a light show for three weeks. Free to walk; the crowds are heavy after dark and the light walk is one-way in places.",
+                  ja: "港、オペラハウスの帆、CBDのビルが3週間にわたり光のショーになります。歩いて見るのは無料ですが夜は大混雑し、ライトウォークは一方通行の区間もあります。",
+                  zh: "港灣、歌劇院帆頂與市區建築成為三週的燈光秀。步行免費，入夜後人潮洶湧，部分燈光步道為單向通行。",
+                  ko: "항구와 오페라 하우스 지붕, 도심 빌딩이 3주간 라이트 쇼가 됩니다. 걷기 무료이지만 해가 진 뒤에는 매우 붐비고 일부 구간은 일방통행입니다.",
+                },
+              },
+              {
+                when: "October to November",
+                title: { en: "Sculpture by the Sea", ja: "ソフト・バイ・ザ・シー", zh: "海邊雕塑展", ko: "바이 더 씨 조각전" },
+                blurb: {
+                  en: "Free outdoor sculpture exhibition along the Bondi to Tamarama clifftop. The coastal walk gets busy and narrow — go on a weekday morning.",
+                  ja: "ボンダイ〜タマラマの崖沿いで開かれる無料の野外彫刻展。海岸歩道は混み合って狭くなるため、平日の朝がおすすめです。",
+                  zh: "沿邦迪至塔瑪拉瑪崖頂的免費戶外雕塑展。海岸步道擁擠狹窄，建議平日早上前往。",
+                  ko: "본다이에서 타마라마 절벽 길을 따라 열리는 무료 야외 조각전. 해안 산책로가 붐비고 좁아지니 평일 아침에 가세요.",
+                },
+              },
+              {
+                when: "31 December",
+                title: { en: "New Year's Eve", ja: "大晦日", zh: "跨年夜", ko: "새해 전야" },
+                blurb: {
+                  en: "Two fireworks displays — 9pm family show and midnight — over the harbour. Vantage points fill by mid-afternoon and many are ticketed; the free ones are gone early.",
+                  ja: "港で21時のファミリー向けと深夜の2回、花火が上がります。展望スポットは午後半ばに埋まり、多くは有料。無料スポットは早くに満員になります。",
+                  zh: "港灣上空有兩場煙火 — 晚上9點家庭場與午夜場。觀賞點下午中段即滿，多數需購票，免費點位很早就被佔滿。",
+                  ko: "항구 위로 오후 9시 가족용과 자정, 두 차례 불꽃놀이가 열립니다. 전망 지점은 오후 중반이면 차고 유료인 곳이 많으며 무료 지점은 일찍 마감됩니다.",
+                },
+              },
+            ]}
+          />
         </div>
 
         {/* FAQ — short visitor questions, mirrored as JSON-LD below for Google rich results */}

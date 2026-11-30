@@ -127,6 +127,39 @@ export const southCoast: Destination = {
       time: { en: "2–3 hrs", ja: "2〜3時間", zh: "2–3小时", ko: "2~3시간" },
       cost: { en: "Free to walk; tastings $5–$10 AUD", ja: "散策無料、テイスティング $5〜$10 AUD", zh: "散步免费；品鉴 $5–$10 AUD", ko: "산책 무료; 테이스팅 $5~$10 AUD" },
     },
+    {
+      name: { en: "Central Tilba", ja: "セントラル・ティルバ", zh: "中央蒂尔巴", ko: "센트럴 틸바" },
+      blurb: {
+        en: "A heritage-listed village of timber cottages at the foot of Gulaga, with the ABC Cheese Factory, a leatherwood honey shop and a couple of good cafés. It is 15 minutes south of Narooma and rewards a slow hour rather than a drive-through.",
+        ja: "グラガ山のふもと、木造のコテージが並ぶ遺産登録集落で、ABCチーズ工場、レザーウッド蜂蜜の店、良いカフェが数軒。ナルーマの南15分、通り過ぎずにゆっくり1時間。",
+        zh: "古拉加山脚下一座列入遗产名录的木屋村落，有ABC奶酪厂、革木蜂蜜店和几家不错的咖啡馆。在纳鲁马以南15分钟，值得慢待一小时而不是开车路过。",
+        ko: "굴라가 산기슭의 목조 코티지가 늘어선 유산 등록 마을로 ABC 치즈 공장, 레더우드 꿀 가게, 괜찮은 카페 몇 곳이 있음. 나루마 남쪽 15분, 지나치지 말고 천천히 한 시간.",
+      },
+      time: { en: "1–2 hrs", ja: "1〜2時間", zh: "1–2小时", ko: "1~2시간" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Mogo Wildlife Park", ja: "モーゴ野生動物公園", zh: "莫戈野生动物园", ko: "모고 야생동물원" },
+      blurb: {
+        en: "A small zoo with big animals done properly — white lions, giraffes, red pandas and meerkats, with keeper talks through the day. Tickets are timed; allow a couple of hours and go early when the animals are active.",
+        ja: "白ライオン、キリン、レッサーパンダ、ミーアキャットがいる小さな動物園。キーパートークが一日中あり、入場は時間指定。動物が動く午前中に、2時間ほど見てください。",
+        zh: "一座认真经营的小型动物园，养着白狮、长颈鹿、小熊猫和狐獴，全天有饲养员讲解。门票分时段，请留两小时并趁动物活跃的上午去。",
+        ko: "흰사자, 기린, 레서판다, 미어캣이 있는 작은 동물원. 사육사 설명이 하루 종일 있고 입장은 시간제. 동물이 활동하는 오전에 두 시간 정도.",
+      },
+      time: { en: "2–3 hrs", ja: "2〜3時間", zh: "2–3小时", ko: "2~3시간" },
+      cost: { en: "From about $48 adult, $30 child", ja: "大人約$48、子供約$30から", zh: "成人约 $48、儿童约 $30 起", ko: "성인 약 $48, 어린이 약 $30부터" },
+    },
+    {
+      name: { en: "Milton & Mollymook", ja: "ミルトンとモリームック", zh: "米尔顿与莫利穆克", ko: "밀턴 & 몰리무크" },
+      blurb: {
+        en: "Milton is the 19th-century village on the highway — cafés, antiques, the old theatre — and Mollymook is its beach, two minutes down the hill, patrolled in summer. Do the village in the morning and swim before lunch.",
+        ja: "ミルトンは幹線道路沿いの19世紀の村 — カフェ、骨董品、古い劇場。モリームックは坂を2分下ったところのビーチで、夏は監視員が入ります。午前に村、昼前に泳ぐのがちょうどいい。",
+        zh: "米尔顿是公路边的19世纪村落——咖啡馆、古董店、老剧院；莫利穆克是下坡两分钟的它的海滩，夏季有救生员。上午逛村、午饭前游泳正好。",
+        ko: "밀턴은 고속도로변의 19세기 마을 — 카페, 골동품, 옛 극장. 몰리무크는 언덕 아래 2분 거리의 해변으로 여름엔 순찰함. 오전에 마을, 점심 전에 수영이 딱 좋음.",
+      },
+      time: { en: "Half day", ja: "半日", zh: "半天", ko: "반나절" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
   ],
 };
 

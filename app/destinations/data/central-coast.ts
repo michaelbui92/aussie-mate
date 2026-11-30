@@ -123,6 +123,39 @@ export const centralCoast: Destination = {
       time: { en: "1 hr (crossing only)", ja: "1時間（乗船時間のみ）", zh: "1小时（仅渡轮航程）", ko: "1시간 (페리 구간만)" },
       cost: { en: "From $22 AUD return", ja: "往復$22 AUDから", zh: "往返$22 AUD起", ko: "왕복 $22 AUD부터" },
     },
+    {
+      name: { en: "Norah Head Lighthouse", ja: "ノラ・ヘッド灯台", zh: "诺拉角灯塔", ko: "노라 헤드 등대" },
+      blurb: {
+        en: "A 1903 lighthouse on the headland, with guided tower tours on weekend mornings and a cliff walk either side of it. Tour tickets are about $10 and the rock platforms below are best at low tide.",
+        ja: "岬の1903年灯台で、週末午前に塔内ガイドツアー、両側に崖の遊歩道があります。ツアーは約$10、下の岩場は干潮時が最適。",
+        zh: "海岬上1903年的灯塔，周末上午有登塔导览，两侧有崖边步道。导览约 $10，下方岩台退潮时最好。",
+        ko: "곶의 1903년 등대로 주말 오전 탑 가이드 투어가 있고 양옆에 절벽 산책로가 있음. 투어 약 $10, 아래 암반은 간조 때 최적.",
+      },
+      time: { en: "1 hr", ja: "1時間", zh: "1小时", ko: "1시간" },
+      cost: { en: "Tower tours $10; grounds free", ja: "ツアー$10、敷地無料", zh: "登塔 $10；园区免费", ko: "투어 $10; 부지 무료" },
+    },
+    {
+      name: { en: "Somersby Falls", ja: "サマーズビー滝", zh: "萨默斯比瀑布", ko: "서머스비 폭포" },
+      blurb: {
+        en: "A short, steep stepped track from the picnic area down to the upper and lower falls, in wet eucalypt forest off the Pacific Motorway. The rocks are slippery; sandals are a bad idea and the picnic tables fill at lunch.",
+        ja: "パシフィック・モーターウェイを外れた湿ったユーカリ林で、ピクニック場から上下の滝へ短く急な階段が続きます。岩は滑りやすく、サンダルは不向き。昼にはピクニックテーブルが埋まります。",
+        zh: "在太平洋高速旁湿润的桉树林里，从野餐区有短而陡的台阶通往上、下瀑布。岩石湿滑，穿凉鞋不合适；午餐时野餐桌会满。",
+        ko: "퍼시픽 모터웨이에서 벗어난 습한 유칼립투스 숲, 피크닉 구역에서 위·아래 폭포로 짧고 가파른 계단이 이어짐. 바위가 미끄러워 샌들은 부적합. 점심때 피크닉 테이블이 참.",
+      },
+      time: { en: "45 mins", ja: "45分", zh: "45分钟", ko: "45분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Killcare & Hardys Bay", ja: "キルケアとハーディーズ・ベイ", zh: "基尔凯尔与哈迪湾", ko: "킬케어 & 하디스 베이" },
+      blurb: {
+        en: "Two quiet villages on Brisbane Water with cafés at Hardys Bay and the sand of Putty Beach a few minutes on. The Wagstaffe ferry runs across to Palm Beach, which makes a good half-day loop without the drive.",
+        ja: "ブリスベン・ウォーター沿いの静かな二つの村で、ハーディーズ・ベイにカフェ、数分先にパティ・ビーチの砂があります。ワグスタッフからパーム・ビーチ行きフェリーが出て、車なしの半日周回になります。",
+        zh: "布里斯班水畔两座安静村庄，哈迪湾有咖啡馆，几分钟外就是帕蒂海滩的沙。从瓦格斯塔夫有渡轮去棕榈滩，不开车也能凑成半天环线。",
+        ko: "브리즈번 워터변의 조용한 두 마을로 하디스 베이에 카페, 몇 분 거리에 퍼티 비치 모래가 있음. 와그스태프에서 팜 비치행 페리가 있어 차 없이 반나절 순환이 됨.",
+      },
+      time: { en: "Half day", ja: "半日", zh: "半天", ko: "반나절" },
+      cost: { en: "Free; ferry fare", ja: "無料、フェリー運賃", zh: "免费；渡轮票价", ko: "무료; 페리 요금" },
+    },
   ],
 };
 

@@ -156,6 +156,39 @@ export const sydneyHarbour: Destination = {
       time: { en: "3–4 hrs", ja: "3\u301c4\u6642\u9593", zh: "3\u20134\u5c0f\u65f6", ko: "3~4\uc2dc\uac04" },
       cost: { en: "From $51.30 AUD adult (online)", ja: "$51.30 AUD\uff08\u5927\u4eba\u30fb\u30aa\u30f3\u30e9\u30a4\u30f3\uff09\u304b\u3089", zh: "$51.30 AUD\u8d77\uff08\u6210\u4eba\u00b7\u5728\u7ebf\uff09", ko: "\uc131\uc778 \uc628\ub77c\uc778 $51.30 AUD\ubd80\ud130" },
     },
+    {
+      name: { en: "Luna Park", ja: "ルナ・パーク", zh: "月亮公园", ko: "루나 파크" },
+      blurb: {
+        en: "The 1935 face at Milsons Point still opens its mouth for visitors, and behind it are the Ferris wheel, the Wild Mouse and the dodgems. Entry is free and you pay per ride or for an unlimited pass; it opens Thursday to Sunday and daily in school holidays.",
+        ja: "ミルソンズ・ポイントの1935年の顔は今も口を開けて客を迎え、奥に観覧車、ワイルド・マウス、ドッジェムがあります。入場無料で乗り物ごとまたは乗り放題パスを購入。木〜日営業、学校休暇中は毎日。",
+        zh: "米尔森角1935年的巨脸至今仍张嘴迎客，后面是摩天轮、野鼠过山车和碰碰车。入场免费，按项目付费或买通票；周四至周日开放，学校假期每天开放。",
+        ko: "밀슨스 포인트의 1935년 얼굴이 여전히 입을 벌려 손님을 맞고, 뒤엔 관람차, 와일드 마우스, 범퍼카가 있음. 입장 무료, 탑승권은 개별 또는 자유이용권. 목~일 운영, 방학엔 매일.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "Free entry; unlimited ride pass about $60", ja: "入場無料、乗り放題約$60", zh: "入场免费；通票约 $60", ko: "입장 무료; 자유이용권 약 $60" },
+    },
+    {
+      name: { en: "Wendy's Secret Garden & Lavender Bay", ja: "ウェンディの秘密の庭とラベンダー・ベイ", zh: "温迪秘密花园与薰衣草湾", ko: "웬디의 비밀 정원 & 라벤더 베이" },
+      blurb: {
+        en: "Wendy Whiteley turned a disused rail yard below her house into a dense, free public garden that runs down to the Lavender Bay foreshore. Walk in from the end of Lavender Street and follow the paths to the wharf and the ferry.",
+        ja: "ウェンディ・ホワイトリーが自宅下の使われなくなった線路用地を、ラベンダー・ベイの海岸へ下る無料の公共庭園に変えました。ラベンダー通りの突き当たりから入り、小道をたどって桟橋とフェリーへ。",
+        zh: "温迪·怀特利把自家下方废弃的铁路用地变成了向薰衣草湾海滨延伸的免费公共花园。从拉文德街尽头进入，沿小径走到码头和渡轮。",
+        ko: "웬디 화이트리가 집 아래 폐선로 부지를 라벤더 베이 해안까지 이어지는 무료 공공 정원으로 바꿈. 라벤더 스트리트 끝에서 들어가 길을 따라 부두와 페리로.",
+      },
+      time: { en: "45 mins", ja: "45分", zh: "45分钟", ko: "45분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Nielsen Park & Shark Beach", ja: "ニールセン公園とシャーク・ビーチ", zh: "尼尔森公园与鲨鱼海滩", ko: "닐슨 파크 & 샤크 비치" },
+      blurb: {
+        en: "A shark-netted harbour beach in Vaucluse with grass terraces, a kiosk and Greycliffe House behind it. The net goes in from October to April and the water is flat; metered parking fills early on hot days.",
+        ja: "ボークルーズにあるサメ除け網の張られた湾内ビーチで、芝生の段丘、キオスク、背後のグレイクリフ・ハウスがあります。網は10月〜4月、水面は穏やか。暑い日はメーター式駐車場が早く埋まります。",
+        zh: "沃克吕兹一处设防鲨网的海湾海滩，有草坪台地、小卖部和背后的格雷克利夫宅。防鲨网10月至4月设置，水面平静；炎热天气计时停车位很早就满。",
+        ko: "보클루즈의 상어 그물이 쳐진 항만 해변으로 잔디 단, 키오스크, 뒤편 그레이클리프 하우스가 있음. 그물은 10월~4월, 물은 잔잔함. 더운 날엔 미터기 주차가 일찍 참.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "Free entry; metered parking", ja: "入場無料、メーター駐車", zh: "入场免费；计时停车", ko: "입장 무료; 유료 주차" },
+    },
   ],
 };
 

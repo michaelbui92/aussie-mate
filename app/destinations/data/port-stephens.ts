@@ -124,6 +124,39 @@ export const portStephens: Destination = {
       time: { en: "1–2 hrs", ja: "1〜2時間", zh: "1–2小时", ko: "1~2시간" },
       cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
     },
+    {
+      name: { en: "Fingal Bay Spit", ja: "フィンガル湾の砂嘴", zh: "芬戈尔湾沙嘴", ko: "핑갈 만 사주" },
+      blurb: {
+        en: "A 2km sand spit that uncovers at low tide and lets you walk across to Fingal Island and the Point Stephens lighthouse ruins. Check a tide chart and start on the falling tide; the sand goes under quickly on the turn.",
+        ja: "干潮時に現れる2kmの砂嘴で、フィンガル島とポイント・スティーブンス灯台跡まで渡れます。潮見表を見て引き潮で出発を — 潮が変わると砂はすぐ水に沈みます。",
+        zh: "退潮时露出的2公里沙嘴，可走到芬戈尔岛和Point Stephens灯塔废墟。看潮汐表、趁退潮出发；一转向沙子很快就被淹。",
+        ko: "간조에 드러나는 2km 모래부리로 핑갈 섬과 포인트 스티븐스 등대 폐허까지 걸어갈 수 있음. 조석표를 보고 물이 빠질 때 출발 — 물때가 바뀌면 모래가 금방 잠김.",
+      },
+      time: { en: "2.5 hrs (low tide)", ja: "2.5時間（干潮時）", zh: "2.5小时（退潮时）", ko: "2.5시간 (간조)" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Birubi Beach & the Tin City drive", ja: "ビルビ・ビーチとティン・シティ・ドライブ", zh: "比鲁比海滩与铁皮城四驱线", ko: "비루비 비치 & 틴 시티 드라이브" },
+      blurb: {
+        en: "The surf beach at the end of the bay is the launch point for 4WD runs along Stockton Bight to Tin City, a cluster of 1930s shacks in the dunes. Tours take about two hours; self-drivers need a Worimi beach permit.",
+        ja: "湾の突き当たりのサーフビーチは、ストックトン・バイト沿いの4WDで砂丘の1930年代の掘っ立て小屋群ティン・シティへ向かう出発点。ツアーは約2時間、自力ならウォリミのビーチ許可証が必要。",
+        zh: "湾尽头的冲浪海滩是沿斯托克顿湾四驱前往沙丘中1930年代棚屋群“铁皮城”的出发点。团队游约两小时；自驾需沃里米海滩通行证。",
+        ko: "만 끝의 서핑 해변은 스톡턴 바이트를 따라 사구 속 1930년대 판잣집 군락 틴 시티로 가는 4WD 출발점. 투어는 약 2시간, 자가 운전은 워리미 비치 허가증 필요.",
+      },
+      time: { en: "2–3 hrs", ja: "2〜3時間", zh: "2–3小时", ko: "2~3시간" },
+      cost: { en: "4WD tours from about $110", ja: "4WDツアー約$110から", zh: "四驱团约 $110 起", ko: "4WD 투어 약 $110부터" },
+    },
+    {
+      name: { en: "Murray's Brewery", ja: "マレーズ醸造所", zh: "默里酿酒厂", ko: "머레이 브루어리" },
+      blurb: {
+        en: "A craft brewery at Bobs Farm with a tasting room, wood-fired pizzas and live music on Sundays. Tasting paddles are about $15 and the beer garden looks over the paddocks.",
+        ja: "ボブス・ファームのクラフト醸造所で、テイスティングルーム、薪窯ピザ、日曜のライブがあります。試飲パドルは約$15、ビアガーデンは牧草地を見渡します。",
+        zh: "鲍布斯农场的精酿酒厂，有品鉴室、柴火披萨和周日现场音乐。品鉴拼盘约 $15，啤酒花园望出去是牧场。",
+        ko: "밥스 팜의 크래프트 양조장으로 시음실, 장작 피자, 일요일 라이브가 있음. 시음 패들 약 $15, 비어 가든은 목초지를 내려다봄.",
+      },
+      time: { en: "1.5 hrs", ja: "1.5時間", zh: "1.5小时", ko: "1.5시간" },
+      cost: { en: "Tasting paddle $15", ja: "試飲パドル$15", zh: "品鉴拼盘 $15", ko: "시음 패들 $15" },
+    },
   ],
 };
 

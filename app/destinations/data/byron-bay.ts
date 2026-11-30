@@ -124,6 +124,39 @@ export const byronBay: Destination = {
       time: { en: "3–4 hrs", ja: "3–4時間", zh: "3–4 小时", ko: "3~4시간" },
       cost: { en: "From $58 AUD (check website for current pricing)", ja: "$58 AUDから（最新価格はウェブサイトでご確認ください）", zh: "$58 AUD 起（请查看网站了解最新价格）", ko: "$58 AUD부터 (사이트에서 최신 가격 확인)" },
     },
+    {
+      name: { en: "Tallow Beach & Broken Head", ja: "タロウ・ビーチ＆ブロークン・ヘッド", zh: "塔洛海滩与断头角", ko: "탤로 비치 & 브로큰 헤드" },
+      blurb: {
+        en: "Six kilometres of unpatrolled sand south of town, then the rainforest of Broken Head reserve and the 20-minute Three Sisters track down to Kings Beach. Bring your own shade and water; the car park at Broken Head takes a park-use fee.",
+        ja: "町の南6kmの監視員なしの砂浜、その先にブロークン・ヘッド保護区の雨林とキングス・ビーチへ下る20分のスリー・シスターズ・トラック。日陰と水は持参。ブロークン・ヘッドの駐車場は公園利用料がかかります。",
+        zh: "镇南6公里无人巡逻的沙滩，再往外是断头角保护区的雨林，以及下行至国王海滩的20分钟三姐妹步道。自备遮阳和水；断头角停车场收取公园使用费。",
+        ko: "마을 남쪽 6km의 무인 순찰 모래사장, 그 너머 브로큰 헤드 보호구역 우림과 킹스 비치로 내려가는 20분 삼자매 트랙. 그늘과 물 지참. 브로큰 헤드 주차장은 공원 이용료 있음.",
+      },
+      time: { en: "2–3 hrs", ja: "2〜3時間", zh: "2–3小时", ko: "2~3시간" },
+      cost: { en: "$8 vehicle entry at Broken Head", ja: "ブロークン・ヘッドで車1台$8", zh: "断头角每车 $8", ko: "브로큰 헤드 차량당 $8" },
+    },
+    {
+      name: { en: "The Farm Byron Bay", ja: "ザ・ファーム・バイロン・ベイ", zh: "拜伦湾农场（The Farm）", ko: "더 팜 바이런 베이" },
+      blurb: {
+        en: "A working farm on Ewingsdale Road with pigs, chickens and a market garden, plus the Three Blue Ducks restaurant and a sourdough bakery. Free to walk the kids' trail; parking is $10 and weekend tables need booking.",
+        ja: "ユーイングスデール路の現役農場で、豚、鶏、市場菜園があり、スリー・ブルー・ダックスとサワードウのパン屋も入っています。キッズ・トレイルは無料、駐車は$10、週末の席は予約を。",
+        zh: "埃文斯代尔路上的真农庄，有猪、鸡和菜园，还有Three Blue Ducks餐厅与酸面团面包房。儿童步道免费，停车$10，周末餐位需预订。",
+        ko: "유잉스데일 로드의 현역 농장으로 돼지, 닭, 텃밭이 있고 스리 블루 덕스와 사워도우 빵집도 있음. 키즈 트레일은 무료, 주차 $10, 주말 테이블은 예약 필요.",
+      },
+      time: { en: "1.5–2 hrs", ja: "1.5〜2時間", zh: "1.5–2小时", ko: "1.5~2시간" },
+      cost: { en: "Free entry; $10 parking", ja: "入場無料、駐車$10", zh: "入场免费；停车 $10", ko: "입장 무료; 주차 $10" },
+    },
+    {
+      name: { en: "Stone & Wood brewery", ja: "ストーン・アンド・ウッド醸造所", zh: "Stone & Wood 酿酒厂", ko: "스톤 & 우드 브루어리" },
+      blurb: {
+        en: "The brewery that made Byron synonymous with Pacific Ale, with a tasting room and booked tours through the brewhouse. Tours run on set days and include tastings; the bar pours everything on tap.",
+        ja: "バイロンをペールエールの代名詞にした醸造所で、テイスティングルームと予約制の醸造所ツアーがあります。ツアーは決まった曜日で試飲付き、バーは全ビールを樽から注ぎます。",
+        zh: "让拜伦湾与Pacific Ale画上等号的酒厂，设有品鉴室和需预约的酒厂参观。参观只在固定日期开放并含品鉴；酒吧所有啤酒均从酒头现打。",
+        ko: "바이런을 페일 에일의 대명사로 만든 양조장. 시음실과 예약제 브루하우스 투어가 있음. 투어는 정해진 요일에 시음 포함, 바는 모든 맥주를 생탭으로 따름.",
+      },
+      time: { en: "1–1.5 hrs", ja: "1〜1.5時間", zh: "1–1.5小时", ko: "1~1.5시간" },
+      cost: { en: "Tours from $30; bar free entry", ja: "ツアー$30から、バー入場無料", zh: "参观 $30 起；酒吧入场免费", ko: "투어 $30부터; 바 입장 무료" },
+    },
   ],
 };
 

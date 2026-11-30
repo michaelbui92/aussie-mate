@@ -120,6 +120,39 @@ export const kiama: Destination = {
       time: { en: "1–1.5 hrs", ja: "1〜1.5時間", zh: "1〜1.5小时", ko: "1~1.5시간" },
       cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
     },
+    {
+      name: { en: "Jamberoo Action Park", ja: "ジャンブルー・アクション・パーク", zh: "詹伯鲁水上乐园", ko: "잼브루 액션 파크" },
+      blurb: {
+        en: "The big family water park 10 minutes inland, with the Funnel Web and Perfect Storm slides, a wave pool and a chairlift over the hill. Open September to April; book online and be at the gate for opening, because the car park and the big slides fill first.",
+        ja: "車で内陸へ10分、ファミリー向けの大型ウォーターパーク。ファンネル・ウェブやパーフェクト・ストームのスライダー、波のプール、丘を越えるチェアリフトがあります。9月〜4月営業。オンラインで予約し、開園と同時に入場を — 駐車場と人気スライダーが先に埋まります。",
+        zh: "内陆10分钟车程的大型家庭水上乐园，有Funnel Web和Perfect Storm滑道、造浪池和越山缆椅。9月至4月开放；请网上购票并开门就到，停车场和热门滑道最先满。",
+        ko: "내륙으로 10분, 대형 가족 워터파크. 퍼널 웹과 퍼펙트 스톰 슬라이드, 파도풀, 언덕 위 체어리프트가 있음. 9월~4월 운영. 온라인 예약 후 개장 시간에 맞춰 입장 — 주차장과 인기 슬라이드가 먼저 참.",
+      },
+      time: { en: "Full day", ja: "丸1日", zh: "一整天", ko: "종일" },
+      cost: { en: "From about $70 adult, $60 child (book online)", ja: "大人約$70、子供約$60から（オンライン予約）", zh: "成人约 $70、儿童约 $60 起（网上购票）", ko: "성인 약 $70, 어린이 약 $60부터 (온라인 예약)" },
+    },
+    {
+      name: { en: "Saddleback Mountain lookout", ja: "サドルバック山展望台", zh: "萨德尔巴克山观景台", ko: "새들백 마운틴 전망대" },
+      blurb: {
+        en: "A short drive up Saddleback Mountain Road ends at a lookout over Kiama, the Bombo headland and the Jamberoo valley. The last stretch is gravel, the gates close at dusk, and there is nothing up there but the view — which is the point.",
+        ja: "サドルバック・マウンテン・ロードを少し上がると、キアマ、ボンボ岬、ジャンブルーの谷を見渡す展望台に出ます。最後は砂利道、門は夕暮れに閉まり、上には眺め以外何もありません — それがいいのです。",
+        zh: "沿Saddleback Mountain Road 开一小段就到，俯瞰基亚马、邦博海岬和詹伯鲁谷。最后一段是碎石路，闸门黄昏关闭，山上除了风景什么都没有——这正是重点。",
+        ko: "새들백 마운틴 로드로 잠깐 올라가면 키아마, 봄보 헤드랜드, 잼브루 계곡이 내려다보이는 전망대. 마지막 구간은 비포장이고 해질 무렵 문을 닫으며, 위에는 전망 말고 아무것도 없음 — 그게 핵심.",
+      },
+      time: { en: "30–45 mins", ja: "30〜45分", zh: "30–45分钟", ko: "30~45분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Gerringong & Werri Beach", ja: "ゲリンゴン＆ウェリ・ビーチ", zh: "杰林贡与韦里海滩", ko: "게린공 & 웨리 비치" },
+      blurb: {
+        en: "Werri Beach is the south coast's proper surf beach, patrolled in summer, with the Gerringong headland walk running north from the boat harbour rock pool to the lagoon. The village has cafés and a bakery a block back from the sand.",
+        ja: "ウェリ・ビーチはサウス・コーストらしい本格的なサーフビーチで、夏は監視員が入ります。ボートハーバーの潮だまりから潟へ北へ続くゲリンゴン岬の遊歩道があります。村には砂浜から1ブロック奥にカフェとパン屋があります。",
+        zh: "韦里海滩是南海岸正经的冲浪海滩，夏季有救生员；杰林贡海岬步道从船港岩石泳池向北通往潟湖。村里离沙滩一个街区就有咖啡馆和面包店。",
+        ko: "웨리 비치는 사우스 코스트다운 제대로 된 서핑 해변이며 여름엔 순찰함. 보트 하버 바위 풀에서 석호까지 북쪽으로 이어지는 게린공 헤드랜드 산책로가 있음. 마을엔 모래사장에서 한 블록 뒤에 카페와 빵집이 있음.",
+      },
+      time: { en: "Half day", ja: "半日", zh: "半天", ko: "반나절" },
+      cost: { en: "Free; patrolled in summer", ja: "無料（夏は監視員あり）", zh: "免费；夏季有救生员", ko: "무료 (여름 순찰)" },
+    },
   ],
 };
 

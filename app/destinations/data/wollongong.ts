@@ -128,6 +128,39 @@ export const wollongong: Destination = {
       time: { en: "Half day", ja: "半日", zh: "半天", ko: "반나절" },
       cost: { en: "Free if you have a board", ja: "ボード持参なら無料", zh: "自带冲浪板则免费", ko: "보드 지참 시 무료" },
     },
+    {
+      name: { en: "Symbio Wildlife Park", ja: "シンビオ野生動物公園", zh: "Symbio 野生动物园", ko: "심비오 야생동물원" },
+      blurb: {
+        en: "A family wildlife park at Helensburgh with kangaroo feeding, koala viewing, meerkats and a splash park for hot days. Entry is timed online; keeper talks run through the morning.",
+        ja: "ヘレンズバラのファミリー向け動物公園で、カンガルーの餌やり、コアラ観覧、ミーアキャット、暑い日のスプラッシュパークがあります。入場はオンラインで時間指定、午前中にキーパートーク。",
+        zh: "赫伦斯堡的家庭动物园，可喂袋鼠、看考拉、看狐獴，热天还有戏水区。门票网上分时段，上午有饲养员讲解。",
+        ko: "헬렌스버그의 가족 동물원으로 캥거루 먹이주기, 코알라 관람, 미어캣, 더운 날 스플래시 파크가 있음. 입장은 온라인 시간제, 오전에 사육사 설명.",
+      },
+      time: { en: "3 hrs", ja: "3時間", zh: "3小时", ko: "3시간" },
+      cost: { en: "From about $45 adult, $35 child", ja: "大人約$45、子供約$35から", zh: "成人约 $45、儿童约 $35 起", ko: "성인 약 $45, 어린이 약 $35부터" },
+    },
+    {
+      name: { en: "Mount Keira lookout", ja: "マウント・キーラ展望台", zh: "基拉山观景台", ko: "마운트 키라 전망대" },
+      blurb: {
+        en: "Twenty minutes from the CBD, the escarpment lookout gives you the whole city, the port and the coast in one sweep, with paragliders launching off the edge. There is a kiosk and a short rainforest walk behind it.",
+        ja: "中心街から20分、崖の展望台から市街、港、海岸を一度に見渡せ、縁からパラグライダーが飛び立ちます。キオスクと背後の短い雨林散策路があります。",
+        zh: "距市中心20分钟，崖边观景台一眼看尽全城、港口和海岸，滑翔伞从崖边起飞。有售货亭和身后的短雨林步道。",
+        ko: "시내에서 20분, 절벽 전망대에서 도시, 항구, 해안을 한 번에 내려다보고 가장자리에서 패러글라이더가 이륙함. 키오스크와 뒤편 짧은 우림 산책로가 있음.",
+      },
+      time: { en: "30–45 mins", ja: "30〜45分", zh: "30–45分钟", ko: "30~45분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Science Space", ja: "サイエンス・スペース", zh: "科学空间", ko: "사이언스 스페이스" },
+      blurb: {
+        en: "Hands-on science centre at North Wollongong with a planetarium, a lightning generator and exhibits built for kids to touch. Planetarium sessions cost extra and sell out in school holidays.",
+        ja: "ノース・ウォロンゴンの体験型科学館で、プラネタリウム、放電装置、子供が触れる展示があります。プラネタリウムは別料金で、学校休暇中は売り切れます。",
+        zh: "北卧龙岗的动手科学馆，有天文馆、放电装置和专为孩子触摸设计的展品。天文馆场次另收费，学校假期会售罄。",
+        ko: "노스 울런공의 체험형 과학관으로 플라네타리움, 방전 장치, 아이들이 만질 수 있는 전시가 있음. 플라네타리움은 별도 요금이고 방학엔 매진.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "About $22 adult, $18 child", ja: "大人約$22、子供約$18", zh: "成人约 $22、儿童约 $18", ko: "성인 약 $22, 어린이 약 $18" },
+    },
   ],
 };
 

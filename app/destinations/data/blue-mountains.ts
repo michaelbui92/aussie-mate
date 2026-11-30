@@ -137,6 +137,28 @@ export const blueMountains: Destination = {
       time: { en: "Reopens early 2027 (planned)", ja: "2027\u5e74\u521d\u3081\u518d\u958b\u4e88\u5b9a", zh: "\u9884\u8ba12027\u5e74\u521d\u91cd\u65b0\u5f00\u653e", ko: "2027\ub144 \ucd08 \uc7ac\uac1c \uc608\uc815" },
       cost: { en: "Closed \u2014 no tours running", ja: "\u9589\u9396\u4e2d \u2014 \u30c4\u30a2\u30fc\u306f\u50ac\u884c\u306a\u3057", zh: "\u5173\u95ed\u4e2d \u2014 \u6682\u65e0\u6e38\u89c8", ko: "\ud3d0\uc1c4 \uc911 \u2014 \ud22c\uc5b4 \uc5c6\uc74c" },
     },
+    {
+      name: { en: "Leura Cascades & Everglades garden", ja: "ルーラ・カスケードとエバーグレイズ庭園", zh: "卢拉瀑布与埃弗格莱兹花园", ko: "루라 캐스케이드 & 에버글레이즈 정원" },
+      blurb: {
+        en: "The cascades are a 15-minute walk from the picnic area at the end of Chelmsford Drive, and Everglades, a 1930s art deco garden, is five minutes away on Everglades Avenue. Garden entry is about $15 and the house does a good devonshire tea.",
+        ja: "カスケードはチェルムズフォード・ドライブの突き当たりのピクニック場から徒歩15分、1930年代アールデコのエバーグレイズ庭園はエバーグレイズ通りの5分先。庭園入場は約$15、邸宅のデボンシャー・ティーも良いです。",
+        zh: "瀑布从切尔姆斯福德路尽头的野餐区步行15分钟即到；1930年代装饰艺术风格的埃弗格莱兹花园在埃弗格莱兹大道五分钟外。花园门票约 $15，宅内的德文郡下午茶不错。",
+        ko: "캐스케이드는 첼름스퍼드 드라이브 끝 피크닉 구역에서 도보 15분, 1930년대 아르데코 정원 에버글레이즈는 에버글레이즈 애비뉴 5분 거리. 정원 입장 약 $15, 저택의 데번셔 티도 괜찮음.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "$15 garden entry; cascades free", ja: "庭園$15、カスケード無料", zh: "花园 $15；瀑布免费", ko: "정원 $15; 캐스케이드 무료" },
+    },
+    {
+      name: { en: "Lincoln's Rock lookout", ja: "リンカーンズ・ロック展望台", zh: "林肯岩观景台", ko: "링컨스 록 전망대" },
+      blurb: {
+        en: "A wide flat rock shelf over the Jamison Valley, 30 metres from the car park and one of the easiest big views in the mountains. Come at sunrise or late afternoon, when the paragliders launch and the light is on the cliffs.",
+        ja: "ジャミソン谷に張り出す広く平らな岩棚で、駐車場から30m、山で最も気楽な大展望のひとつ。日の出か夕方遅くに — パラグライダーが飛び立ち、崖に光が当たります。",
+        zh: "一块伸向贾米森谷的宽阔平岩，距停车场30米，是山里最轻松的大景之一。请选日出或傍晚——滑翔伞在此起飞，光线打在崖壁上。",
+        ko: "재미슨 계곡으로 뻗은 넓고 평평한 암반으로 주차장에서 30m, 산에서 가장 손쉬운 대전망 중 하나. 일출이나 늦은 오후에 — 패러글라이더가 이륙하고 절벽에 빛이 듦.",
+      },
+      time: { en: "20–30 mins", ja: "20〜30分", zh: "20–30分钟", ko: "20~30분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
   ],
 };
 

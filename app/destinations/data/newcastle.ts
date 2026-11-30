@@ -155,6 +155,39 @@ export const newcastle: Destination = {
         ko: "\ubb34\ub8cc \uc77c\ubc18 \uc785\uc7a5; \ud2f0\ucf13\uc744 \uad6c\ub9e4\ud55c \uc804\uc2dc\ud68c\uc5d0 \ub300\ud55c \ud604\uc7ac \uc138\ubd80\uc815\ubcf4\ub97c \ud655\uc778\ud558\uc138\uc694"
       },
     },
+    {
+      name: { en: "Blackbutt Reserve", ja: "ブラックバット保護区", zh: "布莱克巴特保护区", ko: "블랙벗 보호구역" },
+      blurb: {
+        en: "A 180-hectare bush reserve in the suburbs with boardwalks, rainforest gullies and free wildlife exhibits of koalas, wombats and emus. The exhibits feed at set times, and the walking tracks run well beyond the car parks.",
+        ja: "郊外の180ヘクタールの灌木林保護区で、木道、雨林の谷、コアラ・ウォンバット・エミューの無料展示があります。展示は決まった時間に給餌、散策路は駐車場のずっと先まで続きます。",
+        zh: "郊区180公顷的灌木保护区，有木栈道、雨林沟谷，以及考拉、袋熊和鸸鹋的免费展区。展区按固定时间喂食，步道远远超出停车场范围。",
+        ko: "교외의 180헥타르 관목 보호구역으로 보드워크, 우림 계곡, 코알라·웜뱃·에뮤 무료 전시가 있음. 전시는 정해진 시간에 먹이를 주고, 산책로는 주차장 훨씬 너머까지 이어짐.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "King Edward Park & the Bogey Hole walk", ja: "キング・エドワード公園とボギー・ホールの小道", zh: "爱德华国王公园与博吉洞步道", ko: "킹 에드워드 파크 & 보기 홀 산책" },
+      blurb: {
+        en: "A cliff-top park since 1863, with the Obelisk, lawn terraces and steps down to the convict-carved Bogey Hole ocean bath. Park at the top and walk the whole edge from Fort Scratchley to Newcastle Beach.",
+        ja: "1863年からの崖上の公園で、オベリスク、芝生の段丘、流刑囚が刻んだボギー・ホールの海風呂へ下る階段があります。上に駐車し、フォート・スクラッチリーからニューカッスル・ビーチまで縁を歩いてください。",
+        zh: "自1863年就存在的崖顶公园，有方尖碑、草坪台地，以及下行至囚犯凿出的博吉洞海水浴池的台阶。车停在上方，沿整条崖边从斯科拉奇堡走到纽卡斯尔海滩。",
+        ko: "1863년부터의 절벽 위 공원으로 오벨리스크, 잔디 단, 유형수들이 깎은 보기 홀 해수욕장으로 내려가는 계단이 있음. 위에 주차하고 포트 스크래틀리에서 뉴캐슬 비치까지 가장자리를 걸으세요.",
+      },
+      time: { en: "45 mins", ja: "45分", zh: "45分钟", ko: "45분" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Christ Church Cathedral", ja: "クライスト・チャーチ大聖堂", zh: "基督堂座堂", ko: "그리스도 교회 대성당" },
+      blurb: {
+        en: "The Gothic Revival cathedral on The Hill, begun in the 1840s, with the best interior in the city and a forecourt looking down to the port. It is open to visitors on weekday mornings; entry is free.",
+        ja: "1840年代に始まったザ・ヒルのゴシック・リバイバル大聖堂で、市内随一の内部と、港を見下ろす前庭があります。平日午前に公開、入場無料。",
+        zh: "山顶区1840年代动工的哥特复兴式座堂，拥有全城最好的内部空间和俯瞰港口的庭院。工作日上午对访客开放，免费进入。",
+        ko: "1840년대에 시작된 더 힐의 고딕 리바이벌 대성당으로 도시 최고의 내부와 항구가 내려다보이는 앞뜰이 있음. 평일 오전 개방, 입장 무료.",
+      },
+      time: { en: "30–45 mins", ja: "30〜45分", zh: "30–45分钟", ko: "30~45분" },
+      cost: { en: "Free (donations)", ja: "無料（寄付）", zh: "免费（募捐）", ko: "무료 (기부)" },
+    },
   ],
   howToGetThere: {
     en: "**By train, and the station you actually want.** The Central Coast & Newcastle Line runs from Sydney Central through Hornsby and Gosford to Newcastle Interchange, taking roughly 2 hours 40 minutes: about every 30 minutes on weekdays, thinning to roughly hourly at weekends. Newcastle Interchange is the end of the line, in Wickham on the north-western edge of the city centre - it is not the old Newcastle station in the middle of town, which closed in December 2014 when the heavy rail line was cut back. Tap on with an Opal card or any contactless card; there are no paper tickets and nothing to book. Journey times vary more than the timetable's clock-face pattern suggests - a later departure can overtake an earlier one - so check the specific service rather than assuming they are equal.\n\n**From the Interchange into town, and why the light rail matters.** Newcastle Interchange is a hub a couple of kilometres from the beach, so you do not walk out of the station into town. The light rail runs from Newcastle Interchange to Newcastle Beach through six stops - Newcastle Interchange, Honeysuckle, Civic, Crown Street, Queens Wharf and Newcastle Beach - as a turn-up-and-go service from 5am to 1am, seven days a week, about 12 minutes end to end. It is a normal paid service rather than a free city shuttle: you tap on and tap off at the platform with an Opal card or a contactless card, standard Opal fares apply, and there is no free fare zone on the tram. Tapping off a train and onto the light rail within 60 minutes earns the Opal transfer discount, and more than one tram trip within 60 minutes counts as a single fare.\n\n**Getting home again: check where the last train actually goes.** The last weekday departure from Newcastle Interchange, around 23:31, runs only as far as Gosford - it is not a train to Sydney, so do not treat the last service on the board as your way home. At weekends and on public holidays a 22:01 from the Interchange runs through to Sydney Central arriving about 01:01, and earlier evening weekend departures at 19:32 and 20:32 also reach Sydney, which is what makes dinner in Newcastle and a same-night return realistic. Tap off properly at both ends: intercity journeys carry a six-hour maximum journey time.\n\n**By car.** The M1 Pacific Motorway runs from Sydney's north to Newcastle in about 2 hours, a little over 160km, and it is the fastest option outside the peaks - Friday afternoon heading north and Sunday afternoon heading south are the times to avoid. Parking is the city's weak point: the car parks near the beach and the foreshore are paid and fill early on summer weekends, and there is no cheap all-day option within walking distance of Newcastle Beach. Between the parking and the traffic, the train plus the light rail is often the quicker way in and the better one if you are only staying a day or two.\n\n**Chaining it: the Hunter Valley and Port Stephens.** Newcastle is the natural base for the Hunter Valley, about an hour inland by car, and for Port Stephens about an hour north - both are awkward without your own transport. The Hunter Line runs from Newcastle Interchange to Maitland and on towards Scone and Dungog, so a winery day by rail is possible as far as Maitland with a taxi or a tour for the last stretch, but there is no train into the vineyards themselves. If the Hunter Valley or Port Stephens is the point of the trip rather than an add-on, plan them as separate days with a car or a tour instead of trying to bolt them onto a Newcastle day on public transport.\n\n**What the train does not do.** Nothing else in Newcastle is on a rail line: Merewether, the harbour and the ocean baths are all reached on foot, by light rail or by bus. The coastal walk from Nobbys to Merewether is the way to see the whole coastline without a car, and the city centre itself - the light rail corridor between the harbour and the beach - is comfortably walkable end to end.",

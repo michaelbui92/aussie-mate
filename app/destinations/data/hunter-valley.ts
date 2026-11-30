@@ -124,6 +124,39 @@ export const hunterValley: Destination = {
       time: { en: "3–4 hrs (incl. breakfast)", ja: "3〜4時間（朝食含む）", zh: "3–4小时（含早餐）", ko: "3~4시간 (조식 포함)" },
       cost: { en: "From $335 AUD per person", ja: "1人 $335 AUDから", zh: "每人 $335 AUD起", ko: "1인 $335 AUD부터" },
     },
+    {
+      name: { en: "Maitland Gaol", ja: "メイトランド刑務所", zh: "梅特兰监狱", ko: "메이틀랜드 교도소" },
+      blurb: {
+        en: "A working prison from 1848 to 1998, now a museum you walk through on a self-guided audio tour — cell blocks, the exercise yards, the gallows. Adult tickets are about $20 and the tour takes a solid two hours.",
+        ja: "1848年から1998年まで実際に使われた刑務所で、今は音声ガイドの自助ツアーで歩く博物館 — 独房棟、運動場、絞首台。大人約$20、見学はたっぷり2時間。",
+        zh: "1848年至1998年间使用的真监狱，如今是可自助语音导览的博物馆——牢房区、放风场、绞架。成人票约 $20，参观要扎扎实实两小时。",
+        ko: "1848년부터 1998년까지 쓰인 실제 교도소로, 지금은 오디오 셀프 투어로 걷는 박물관 — 독방동, 운동장, 교수대. 성인 약 $20, 관람은 꼬박 두 시간.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "$20 adult, $12 child", ja: "大人$20、子供$12", zh: "成人 $20、儿童 $12", ko: "성인 $20, 어린이 $12" },
+    },
+    {
+      name: { en: "Morpeth village", ja: "モーペス村", zh: "莫珀斯村", ko: "모페스 마을" },
+      blurb: {
+        en: "An 1820s river port that kept its sandstone storefronts, pubs and wharf, now filled with shops, a lolly counter and a decent bakery. Walk down to the Hunter River at the end of the street; it is a flat, easy hour or two.",
+        ja: "砂岩の店構え、パブ、桟橋を残した1820年代の河港で、今は店、キャンディ売り場、まともなパン屋が並びます。通りの突き当たりでハンター川へ下れます。平坦で気楽な1〜2時間。",
+        zh: "一座保留了砂岩店面、酒馆和码头的1820年代河港，如今满是店铺、糖果柜和不错的面包房。走到街尾可下到亨特河；平地好走，一两小时足矣。",
+        ko: "사암 점포, 펍, 부두를 남긴 1820년대 강항구로 지금은 상점, 사탕 카운터, 괜찮은 빵집이 있음. 거리 끝에서 헌터 강으로 내려갈 수 있음. 평지로 편한 한두 시간.",
+      },
+      time: { en: "2 hrs", ja: "2時間", zh: "2小时", ko: "2시간" },
+      cost: { en: "Free", ja: "無料", zh: "免费", ko: "무료" },
+    },
+    {
+      name: { en: "Wollombi Tavern", ja: "ウォロンビ・タバーン", zh: "沃伦比酒馆", ko: "월롬비 태번" },
+      blurb: {
+        en: "The 1867 pub at the centre of Wollombi, known for Dr Jurd's Jungle Juice and plain good counter meals in the beer garden. It is 40 minutes from Pokolbin on the Tourist Drive 33 run and makes a proper stop on the loop.",
+        ja: "ウォロンビの中心にある1867年のパブで、ドクター・ジャードのジャングル・ジュースと、ビアガーデンの素朴でうまいカウンターミールで知られます。ポコルビンからツーリスト・ドライブ33で40分、周回コースの適切な立ち寄り先。",
+        zh: "沃伦比村中心的1867年老酒馆，以Dr Jurd's Jungle Juice和啤酒花园里朴实好吃的吧台餐闻名。从波科尔宾走33号观光道40分钟，是环线上的正经一站。",
+        ko: "월롬비 중심의 1867년 펍으로 닥터 저드의 정글 주스와 비어 가든의 소박하고 맛있는 카운터 식사로 유명. 포콜빈에서 투어리스트 드라이브 33으로 40분, 순환 코스의 제대로 된 정차지.",
+      },
+      time: { en: "1–1.5 hrs", ja: "1〜1.5時間", zh: "1–1.5小时", ko: "1~1.5시간" },
+      cost: { en: "Meals $20–35", ja: "食事$20〜35", zh: "餐食 $20–35", ko: "식사 $20~35" },
+    },
   ],
 };
 
