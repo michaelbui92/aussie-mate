@@ -58,7 +58,7 @@ export default async function DestinationsPage() {
           className="object-cover opacity-60"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/55 to-stone-900/10" />
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-7 md:py-12">
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-5 md:py-12">
           
           <h1 className="font-serif text-3xl md:text-5xl text-white leading-[0.95] mb-4">
             <En translated>Find your next trip out of Sydney</En>
@@ -93,17 +93,11 @@ export default async function DestinationsPage() {
             <section key={len} id={len} className="scroll-mt-20">
               <div className="mb-5 md:mb-7 reveal">
                 <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100">
-                  <En translated>{TRIP_LABELS[len].en}</En>
-                  <Ja>{pickLocale("ja", TRIP_LABELS[len])}</Ja>
-                  <Zh>{pickLocale("zh", TRIP_LABELS[len])}</Zh>
-                  <Ko>{TRIP_LABELS[len].ko}</Ko>
-                </h2>
-                <p className="text-sm text-stone-500 dark:text-stone-400 mt-1">
                   <En translated>{TRIP_LABELS[len].hint.en}</En>
                   <Ja>{pickLocale("ja", TRIP_LABELS[len].hint)}</Ja>
                   <Zh>{pickLocale("zh", TRIP_LABELS[len].hint)}</Zh>
                   <Ko>{TRIP_LABELS[len].hint.ko}</Ko>
-                </p>
+                </h2>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
                 {items.map((d, i) => (
