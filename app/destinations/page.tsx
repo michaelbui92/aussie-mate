@@ -58,15 +58,15 @@ export default async function DestinationsPage() {
           className="object-cover opacity-60"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/55 to-stone-900/10" />
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-7 md:py-12">
           
-          <h1 className="font-serif text-4xl md:text-6xl text-white leading-[0.95] mb-4">
+          <h1 className="font-serif text-3xl md:text-5xl text-white leading-[0.95] mb-4">
             <En translated>Find your next trip out of Sydney</En>
             <Ja>シドニーから次の旅を探す</Ja>
             <Zh>从悉尼出发，找到下一趟旅程</Zh>
             <Ko>시드니에서 떠날 다음 여행을 찾으세요</Ko>
           </h1>
-          <p className="text-stone-300 max-w-lg leading-relaxed">
+          <p className="text-stone-200 max-w-lg leading-snug text-sm md:text-base">
             <En translated>Beaches, wine country and mountains, all within reach of Sydney. Filter by how long you have.</En>
             <Ja>南へ2時間の白砂のビーチから、世界級のワイン産地、古き山々まで。ここにあるすべての目的地はシドニーから行けます — 旅程に合う場所を選びましょう。</Ja>
             <Zh>从南边两小时车程的白沙滩，到世界级葡萄酒产区和古老山脉。这里的每个目的地都能从悉尼到达——挑一个适合你行程的吧。</Zh>
@@ -85,7 +85,7 @@ export default async function DestinationsPage() {
       </nav>
 
       {/* Destination grid — grouped by trip length */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 md:py-12 space-y-12">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 md:py-10 space-y-8">
         {TRIP_ORDER.map((len) => {
           const items = destinations.filter((d) => d.tripLength === len);
           if (!items.length) return null;
@@ -110,7 +110,7 @@ export default async function DestinationsPage() {
                   <LocaleLink
                     key={d.slug}
                     href={`/destinations/${d.slug}`}
-                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[4/5] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
+                    className={`reveal reveal-delay-${(i % 5) + 1} group block relative overflow-hidden rounded-2xl aspect-[3/2] sm:aspect-[4/5] bg-stone-900 shadow-md hover:shadow-2xl transition-shadow`}
                   >
                     <Image
                       src={d.cardImg}
@@ -129,14 +129,14 @@ export default async function DestinationsPage() {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M6 4h12v16l-6-4-6 4z" />
                       </svg>
                     </button>
-                    <div className="absolute bottom-0 left-0 right-0 p-5 text-white">
-                      <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/70 mb-2">
+                    <div className="absolute bottom-0 left-0 right-0 p-4 text-white">
+                      <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/70 mb-1">
                         <En translated>{d.region}</En>
                         <Ja>{regionLabel("ja", d.region)}</Ja>
                         <Zh>{regionLabel("zh", d.region)}</Zh>
                         <Ko>{regionLabel("ko", d.region)}</Ko>
                       </p>
-                      <h3 className="font-serif text-2xl mb-1.5 leading-tight">
+                      <h3 className="font-serif text-xl mb-1 leading-tight">
                         <En translated>{d.name.en}</En>
                         <Ja>{pickLocale("ja", d.name)}</Ja>
                         <Zh>{pickLocale("zh", d.name)}</Zh>
