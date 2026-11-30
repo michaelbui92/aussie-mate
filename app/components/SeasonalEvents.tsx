@@ -22,7 +22,7 @@ export default function SeasonalEvents({
   items: EventItem[];
 }) {
   return (
-    <section className="max-w-3xl">
+    <section className="max-w-3xl pb-16">
       <h2 className="font-serif text-2xl md:text-3xl mb-1">
         <En translated>{title.en}</En>
         <Ja>{title.ja}</Ja>
@@ -30,15 +30,15 @@ export default function SeasonalEvents({
         <Ko>{title.ko}</Ko>
       </h2>
       <p className="text-sm text-stone-500 dark:text-stone-400 mb-5">
-        <En translated>Fixed annual events. Check the current year&apos;s dates and booking before you travel.</En>
+        <En translated>Fixed annual events, 2026–27. Check the current dates and booking before you travel.</En>
         <Ja>毎年行われる催しです。最新の開催日と予約は必ずご確認ください。</Ja>
         <Zh>每年定期举办的活動。出行前請確認當年日期與預約。</Zh>
         <Ko>해마다 열리는 행사입니다. 방문 전에 올해 일정과 예약을 확인하세요.</Ko>
       </p>
       <dl className="space-y-5">
         {items.map((item) => (
-          <div key={item.title.en} className="border-l-2 border-sunset pl-4">
-            <dt className="text-xs font-medium uppercase tracking-[0.2em] text-sunset-ink mb-1">{item.when}</dt>
+          <div key={item.title.en} className="border-l-2 border-sunset/50 pl-4">
+            <dt className="text-xs font-medium uppercase tracking-[0.2em] text-stone-500 dark:text-stone-400 mb-1">{item.when}</dt>
             <dd>
               <p className="font-serif text-lg mb-1">
                 <En translated>{item.title.en}</En>
