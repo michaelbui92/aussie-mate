@@ -35,13 +35,13 @@ export default function Footer() {
               <Zh>生活</Zh>
               <Ko>생활</Ko>
             </p>
-            <ul className="space-y-2 text-sm">
-              <li><LocaleLink href="/apartment" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Apartment</En><Ja>賃貸</Ja><Zh>租房</Zh><Ko>부동산</Ko></LocaleLink></li>
-              <li><LocaleLink href="/finance" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Finance</En><Ja>金融</Ja><Zh>金融</Zh><Ko>금융</Ko></LocaleLink></li>
-              <li><LocaleLink href="/transport" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Transport</En><Ja>交通</Ja><Zh>交通</Zh><Ko>교통</Ko></LocaleLink></li>
-              <li><LocaleLink href="/workplace" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Workplace</En><Ja>職場</Ja><Zh>职场</Zh><Ko>직장</Ko></LocaleLink></li>
-              <li><LocaleLink href="/study" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Study</En><Ja>学習</Ja><Zh>学习</Zh><Ko>학습</Ko></LocaleLink></li>
-              <li><LocaleLink href="/weather" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Weather</En><Ja>天気</Ja><Zh>天气</Zh><Ko>날씨</Ko></LocaleLink></li>
+            <ul className="space-y-1 text-sm">
+              <li><LocaleLink href="/apartment" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Apartment</En><Ja>賃貸</Ja><Zh>租房</Zh><Ko>부동산</Ko></LocaleLink></li>
+              <li><LocaleLink href="/finance" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Finance</En><Ja>金融</Ja><Zh>金融</Zh><Ko>금융</Ko></LocaleLink></li>
+              <li><LocaleLink href="/transport" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Transport</En><Ja>交通</Ja><Zh>交通</Zh><Ko>교통</Ko></LocaleLink></li>
+              <li><LocaleLink href="/workplace" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Workplace</En><Ja>職場</Ja><Zh>职场</Zh><Ko>직장</Ko></LocaleLink></li>
+              <li><LocaleLink href="/study" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Study</En><Ja>学習</Ja><Zh>学习</Zh><Ko>학습</Ko></LocaleLink></li>
+              <li><LocaleLink href="/weather" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Weather</En><Ja>天気</Ja><Zh>天气</Zh><Ko>날씨</Ko></LocaleLink></li>
             </ul>
           </div>
 
@@ -53,14 +53,14 @@ export default function Footer() {
               <Zh>探索</Zh>
               <Ko>둘러보기</Ko>
             </p>
-            <ul className="space-y-2 text-sm">
-              <li><LocaleLink href="/destinations" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Destinations</En><Ja>目的地</Ja><Zh>目的地</Zh><Ko>여행지</Ko></LocaleLink></li>
-              <li><LocaleLink href="/tourist" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Tourist</En><Ja>観光</Ja><Zh>旅游</Zh><Ko>관광</Ko></LocaleLink></li>
-              <li><LocaleLink href="/sport" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Sport</En><Ja>スポーツ</Ja><Zh>体育</Zh><Ko>스포츠</Ko></LocaleLink></li>
-              <li><LocaleLink href="/beyond-sydney" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Beyond Sydney</En><Ja>シドニーの外へ</Ja><Zh>悉尼之外</Zh><Ko>시드니 밖으로</Ko></LocaleLink></li>
-              <li><LocaleLink href="/aussie-english" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Aussie English</En><Ja>オーストラリア英語</Ja><Zh>澳洲英语</Zh><Ko>호주 영어</Ko></LocaleLink></li>
-              <li><LocaleLink href="/visa" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Visa Guide</En><Ja>ビザガイド</Ja><Zh>签证指南</Zh><Ko>비자 가이드</Ko></LocaleLink></li>
-              <li><LocaleLink href="/faq" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>FAQ</En><Ja>よくある質問</Ja><Zh>常见问题</Zh><Ko>자주 묻는 질문</Ko></LocaleLink></li>
+            <ul className="space-y-1 text-sm">
+              <li><LocaleLink href="/destinations" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Destinations</En><Ja>目的地</Ja><Zh>目的地</Zh><Ko>여행지</Ko></LocaleLink></li>
+              <li><LocaleLink href="/tourist" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Tourist</En><Ja>観光</Ja><Zh>旅游</Zh><Ko>관광</Ko></LocaleLink></li>
+              <li><LocaleLink href="/sport" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Sport</En><Ja>スポーツ</Ja><Zh>体育</Zh><Ko>스포츠</Ko></LocaleLink></li>
+              <li><LocaleLink href="/beyond-sydney" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Beyond Sydney</En><Ja>シドニーの外へ</Ja><Zh>悉尼之外</Zh><Ko>시드니 밖으로</Ko></LocaleLink></li>
+              <li><LocaleLink href="/aussie-english" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Aussie English</En><Ja>オーストラリア英語</Ja><Zh>澳洲英语</Zh><Ko>호주 영어</Ko></LocaleLink></li>
+              <li><LocaleLink href="/visa" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Visa Guide</En><Ja>ビザガイド</Ja><Zh>签证指南</Zh><Ko>비자 가이드</Ko></LocaleLink></li>
+              <li><LocaleLink href="/faq" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>FAQ</En><Ja>よくある質問</Ja><Zh>常见问题</Zh><Ko>자주 묻는 질문</Ko></LocaleLink></li>
             </ul>
           </div>
 
@@ -72,11 +72,11 @@ export default function Footer() {
               <Zh>更多</Zh>
               <Ko>더보기</Ko>
             </p>
-            <ul className="space-y-2 text-sm">
-              <li><LocaleLink href="/other-tools" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>My Projects</En><Ja>私のプロジェクト</Ja><Zh>我的项目</Zh><Ko>내 프로젝트</Ko></LocaleLink></li>
-              <li><LocaleLink href="/about" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>About AussieGuides</En><Ja>AussieGuidesについて</Ja><Zh>关于AussieGuides</Zh><Ko>AussieGuides 소개</Ko></LocaleLink></li>
-              <li><LocaleLink href="/privacy" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Privacy</En><Ja>プライバシー</Ja><Zh>隐私</Zh><Ko>개인정보</Ko></LocaleLink></li>
-              <li><LocaleLink href="/terms" className="text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Terms</En><Ja>利用規約</Ja><Zh>条款</Zh><Ko>이용약관</Ko></LocaleLink></li>
+            <ul className="space-y-1 text-sm">
+              <li><LocaleLink href="/other-tools" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>My Projects</En><Ja>私のプロジェクト</Ja><Zh>我的项目</Zh><Ko>내 프로젝트</Ko></LocaleLink></li>
+              <li><LocaleLink href="/about" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>About AussieGuides</En><Ja>AussieGuidesについて</Ja><Zh>关于AussieGuides</Zh><Ko>AussieGuides 소개</Ko></LocaleLink></li>
+              <li><LocaleLink href="/privacy" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Privacy</En><Ja>プライバシー</Ja><Zh>隐私</Zh><Ko>개인정보</Ko></LocaleLink></li>
+              <li><LocaleLink href="/terms" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Terms</En><Ja>利用規約</Ja><Zh>条款</Zh><Ko>이용약관</Ko></LocaleLink></li>
             </ul>
           </div>
         </div>
