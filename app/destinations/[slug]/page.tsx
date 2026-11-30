@@ -205,7 +205,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
-      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-gradient-to-t from-stone-900 via-stone-900/50 to-stone-900/20">
+      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-gradient-to-t from-stone-950 via-stone-900/60 to-stone-900/15">
           <LocaleLink
             href="/destinations"
             className="inline-flex items-center gap-2 text-white/70 hover:text-white text-xs uppercase tracking-[0.3em] mb-6 transition-colors"

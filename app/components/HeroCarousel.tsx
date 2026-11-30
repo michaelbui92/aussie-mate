@@ -70,7 +70,7 @@ export default function HeroCarousel({ children }: { children: React.ReactNode }
   }, [next]);
 
   return (
-    <section className="relative h-[100svh] min-h-[680px] max-h-[1000px] overflow-hidden">
+    <section className="relative h-[78svh] min-h-[540px] max-h-[760px] overflow-hidden">
       {HERO_IMAGES.map((img, i) => (
         <Image
           key={img.src}
@@ -87,7 +87,7 @@ export default function HeroCarousel({ children }: { children: React.ReactNode }
         />
       ))}
       
-      <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/45 to-black/75" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/45 to-black/85" />
       
       {/* Content overlay — headings, CTAs, search */}
       {children}

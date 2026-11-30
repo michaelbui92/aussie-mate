@@ -50,29 +50,24 @@ export default async function DestinationsPage() {
       {/* Header */}
       <header className="relative overflow-hidden bg-stone-900 dark:bg-stone-950">
         <Image
-          src="/images/bondi_coogee_coastal_walk.jpg"
+          src="/images/Hyams_Beach_at_Jervis_Bay_National_Park.jpg"
           alt={pageMeta("/destinations", locale).title}
           fill
           priority
           sizes="100vw"
           className="object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/70 to-stone-900/40" />
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-14 md:py-20">
-          <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset mb-3">
-            <En translated>Destinations</En>
-            <Ja>目的地</Ja>
-            <Zh>目的地</Zh>
-            <Ko>주요 여행지</Ko>
-          </p>
+        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/55 to-stone-900/10" />
+        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          
           <h1 className="font-serif text-4xl md:text-6xl text-white leading-[0.95] mb-4">
-            <En translated>Places to go</En>
-            <Ja>行くべき場所</Ja>
-            <Zh>值得去的地方</Zh>
-            <Ko>가볼 만한 곳</Ko>
+            <En translated>Find your next trip out of Sydney</En>
+            <Ja>シドニーから次の旅を探す</Ja>
+            <Zh>从悉尼出发，找到下一趟旅程</Zh>
+            <Ko>시드니에서 떠날 다음 여행을 찾으세요</Ko>
           </h1>
           <p className="text-stone-300 max-w-lg leading-relaxed">
-            <En translated>From white-sand beaches two hours south to world-class wine country and ancient mountains. Every destination here is reachable from Sydney — pick one that fits your trip.</En>
+            <En translated>Beaches, wine country and mountains, all within reach of Sydney. Filter by how long you have.</En>
             <Ja>南へ2時間の白砂のビーチから、世界級のワイン産地、古き山々まで。ここにあるすべての目的地はシドニーから行けます — 旅程に合う場所を選びましょう。</Ja>
             <Zh>从南边两小时车程的白沙滩，到世界级葡萄酒产区和古老山脉。这里的每个目的地都能从悉尼到达——挑一个适合你行程的吧。</Zh>
             <Ko>남쪽 2시간 거리의 하얀 모래 해변부터 세계적 와인 산지와 고산맥까지. 이곳의 모든 여행지는 시드니에서 갈 수 있습니다 — 일정에 맞는 곳을 골라보세요.</Ko>
@@ -80,28 +75,17 @@ export default async function DestinationsPage() {
         </div>
       </header>
 
-      {/* Trip-count + destination count band — sets expectation for the
-          scroll time ahead. */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-2">
-        <p className="text-xs text-stone-500 dark:text-stone-400">
-          <En translated>{destinations.length} places to explore — use the filters below.</En>
-          <Ja>{destinations.length} か所の見どころ — スクロールするか、上のフィルターをご利用ください。</Ja>
-          <Zh>{destinations.length} 个目的地 — 滚动浏览或使用上方的筛选器。</Zh>
-          <Ko>{destinations.length}곳의 여행지 — 스크롤하거나 위 필터를 사용하세요.</Ko>
-        </p>
-      </div>
-
       {/* Trip-length filter chips — sticky, with active-pill indicator
           driven by IntersectionObserver (see TripLengthFilter.tsx). */}
       <nav
         aria-label="Filter destinations by trip length"
-        className="border-y border-stone-200/60 dark:border-dark-border bg-white/60 dark:bg-dark-surface/60 backdrop-blur sticky top-0 z-10"
+        className="border-b border-stone-200/60 dark:border-dark-border bg-white/70 dark:bg-dark-surface/70 backdrop-blur sticky top-0 z-10"
       >
         <TripLengthFilter />
       </nav>
 
       {/* Destination grid — grouped by trip length */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-14">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 md:py-12 space-y-12">
         {TRIP_ORDER.map((len) => {
           const items = destinations.filter((d) => d.tripLength === len);
           if (!items.length) return null;
@@ -121,7 +105,7 @@ export default async function DestinationsPage() {
                   <Ko>{TRIP_LABELS[len].hint.ko}</Ko>
                 </p>
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
                 {items.map((d, i) => (
                   <LocaleLink
                     key={d.slug}
@@ -136,7 +120,15 @@ export default async function DestinationsPage() {
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                    <div className="absolute top-4 right-4 w-2 h-2 rounded-full bg-white/80" />
+                    <button
+                      type="button"
+                      aria-label="Save destination"
+                      className="absolute top-2 right-2 h-11 w-11 rounded-full grid place-items-center bg-stone-900/45 hover:bg-stone-900/70 text-white backdrop-blur-sm transition-colors"
+                    >
+                      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 4h12v16l-6-4-6 4z" />
+                      </svg>
+                    </button>
                     <div className="absolute bottom-0 left-0 right-0 p-5 text-white">
                       <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/70 mb-2">
                         <En translated>{d.region}</En>

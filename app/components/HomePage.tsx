@@ -58,7 +58,7 @@ export default function HomePage() {
             </span>
           </h1>
           <p className="hero-text-shadow text-base sm:text-lg md:text-xl text-white/90 max-w-2xl mb-10 leading-relaxed font-normal">
-            <En translated>Hi, I&apos;m Michael. I built this guide for anyone planning time in Sydney — first-time visitors, students, working-holiday makers, and anyone curious about how Australia actually works. Pick a destination below, or jump into the topics that matter most to you.</En>
+            <En translated>Hi, I&apos;m Michael. This is a guide to Sydney and Australia for people actually living it — visitors, students, working-holiday makers. Pick a place below, or start with the topic you need.</En>
             <Ja>こんにちは、マイケルです。シドニーで過ごす時間を計画しているすべての方のために、このガイドを作りました — 初めて訪れる旅行者、学生、ワーキングホリデーの方、そしてオーストラリアが実際にどう動いているのか知りたいすべての方。下から行き先を選ぶか、あなたにとって最も大切なトピックに飛び込んでください。</Ja>
             <Zh>你好，我是 Michael。我为任何计划在悉尼停留一段时间的人制作了这份指南 — 初次到访的游客、学生、打工度假者，以及任何对澳大利亚实际运作方式感到好奇的人。在下方选择一个目的地，或者直接进入对你最重要的主题。</Zh>
             <Ko>안녕하세요, 마이클입니다. 시드니에서 가장 아름다운 곳, 최고의 경험, 그리고 가장 현명한 여행법을 알려드리는 bilingual 가이드를 직접 만들었습니다.</Ko>

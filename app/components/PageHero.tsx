@@ -11,7 +11,7 @@ import type { ReactNode } from "react";
 export default function PageHero({
   image,
   alt,
-  gradient = "bg-gradient-to-t from-stone-900 via-stone-900/60 to-stone-900/30",
+  gradient = "bg-gradient-to-t from-stone-950 via-stone-900/55 to-stone-900/10",
   children,
 }: {
   image: string;
@@ -20,7 +20,7 @@ export default function PageHero({
   children: ReactNode;
 }) {
   return (
-    <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
+    <section className="relative h-[52vh] min-h-[300px] max-h-[520px] overflow-hidden">
       <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />
       <div className={`absolute inset-0 ${gradient}`} />
       <div className="absolute inset-0 max-w-5xl mx-auto px-4 sm:px-6 flex flex-col justify-end pb-10">
