@@ -20,6 +20,8 @@
     "$20",
     "$50",
     "$500",
+    "2025",
+    "2026",
     "~$50",
     "~$500"
    ],
@@ -80,6 +82,13 @@
    "claims": [],
    "last_verified": null
   },
+  "app/components/FactCheckNote.tsx": {
+   "claims": [
+    "2024",
+    "2026"
+   ],
+   "last_verified": null
+  },
   "app/components/FilteredAccordion.tsx": {
    "claims": [],
    "last_verified": null
@@ -104,6 +113,10 @@
    "claims": [],
    "last_verified": null
   },
+  "app/components/JsonLd.tsx": {
+   "claims": [],
+   "last_verified": null
+  },
   "app/components/LangBlocks.tsx": {
    "claims": [],
    "last_verified": null
@@ -113,6 +126,10 @@
    "last_verified": null
   },
   "app/components/Nav.tsx": {
+   "claims": [],
+   "last_verified": null
+  },
+  "app/components/PageHero.tsx": {
    "claims": [],
    "last_verified": null
   },
@@ -144,6 +161,12 @@
   },
   "app/components/SeasonAccordion.tsx": {
    "claims": [],
+   "last_verified": null
+  },
+  "app/components/SeasonalEvents.tsx": {
+   "claims": [
+    "2026"
+   ],
    "last_verified": null
   },
   "app/components/ThemeProvider.tsx": {
@@ -192,6 +215,7 @@
   },
   "app/cost-of-living/page.tsx": {
    "claims": [
+    "$1,000",
     "$1,300",
     "$10",
     "$110",
@@ -211,6 +235,7 @@
     "$30",
     "$300",
     "$35",
+    "$350",
     "$4.34",
     "$4.49",
     "$4.50",
@@ -218,15 +243,17 @@
     "$45",
     "$450",
     "$50",
-    "$500",
+    "$550",
     "$6",
     "$6.20",
     "$6.50",
-    "$600",
     "$65",
     "$70",
     "$700",
+    "$780",
+    "$780,",
     "$80",
+    "$835",
     "$9.65",
     "$90",
     "$900",
@@ -235,9 +262,9 @@
     "~$2",
     "~$500",
     "~$60",
-    "~$600"
+    "~$840"
    ],
-   "last_verified": "2026-11-29",
+   "last_verified": null,
    "partial": true
   },
   "app/destinations/[slug]/page.tsx": {
@@ -247,97 +274,302 @@
    "last_verified": null
   },
   "app/destinations/data.ts": {
+   "claims": [],
+   "last_verified": null,
+   "partial": true
+  },
+  "app/destinations/data/blue-mountains.ts": {
    "claims": [
-    "$10",
     "$10.66",
     "$10.66,",
-    "$100",
-    "$12",
-    "$13",
-    "$130",
-    "$142",
-    "$149",
     "$15",
-    "$150",
+    "$15,",
     "$17",
-    "$18",
-    "$19",
     "$19.30",
     "$19.30,",
-    "$199",
+    "$55",
+    "$58",
+    "$7.46",
+    "$9.65",
+    "$9.65,",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "30%"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/bondi-beach.ts": {
+   "claims": [
+    "$100",
+    "$130",
     "$2",
-    "$2,300",
-    "$2,300.",
     "$20",
-    "$200",
-    "$22",
     "$25",
-    "$29.70",
-    "$3",
     "$3.30",
+    "$5",
+    "$8",
+    "$9",
+    "2026",
+    "~$100"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/bondi-coogee-coastal-walk.ts": {
+   "claims": [
+    "$19.30",
+    "$19.30,",
+    "$50",
+    "$9.65",
+    "$9.65,",
+    "2025",
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/byron-bay.ts": {
+   "claims": [
+    "$10",
+    "$10,",
+    "$100",
+    "$200",
+    "$25",
     "$30",
+    "$40",
+    "$49",
+    "$58",
+    "$6",
+    "$8",
+    "$80",
+    "2026",
+    "~$10",
+    "~$25",
+    "~$40",
+    "~$80"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/central-coast.ts": {
+   "claims": [
+    "$10",
+    "$10,",
+    "$22",
+    "$9",
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/hunter-valley.ts": {
+   "claims": [
+    "$10",
+    "$12",
+    "$15",
+    "$19",
+    "$199",
+    "$20",
+    "$20,",
+    "$25",
     "$32",
     "$335",
-    "$36",
+    "$50",
+    "$7",
+    "$80",
+    "$99",
+    "2026",
+    "~$15",
+    "~$199",
+    "~$25",
+    "~$80"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/jervis-bay.ts": {
+   "claims": [
+    "$10",
+    "$10,",
+    "$13",
+    "$13.",
+    "$149",
+    "$15",
+    "$20",
+    "$5",
+    "$90",
+    "$99",
+    "2026",
+    "95%",
+    "~$13",
+    "~$149",
+    "~$20"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/kiama.ts": {
+   "claims": [
+    "$15",
+    "$150",
+    "$18",
+    "$60",
+    "$70",
+    "$70,",
+    "2025",
+    "2026",
+    "~$150"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/manly.ts": {
+   "claims": [
+    "$19.30",
+    "$19.30,",
+    "$50",
+    "$9.20",
+    "$9.20,",
+    "$9.65",
+    "2025",
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/newcastle.ts": {
+   "claims": [
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/palm-beach.ts": {
+   "claims": [
+    "$19.30",
+    "$50",
+    "$9.65",
+    "2020",
+    "2025",
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/port-stephens.ts": {
+   "claims": [
+    "$10",
+    "$110",
+    "$15",
+    "$15,",
     "$4",
     "$40",
     "$42",
     "$45",
-    "$49",
+    "2026",
+    "95%",
+    "99%",
+    "~$15",
+    "~$40"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/royal-national-park.ts": {
+   "claims": [
+    "$12",
+    "2026"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/snowy-mountains.ts": {
+   "claims": [
+    "$2,300",
+    "$2,300.",
+    "$200",
+    "$30",
+    "$36",
+    "$40",
+    "$50",
+    "$60",
+    "$60,",
+    "$80",
+    "2026",
+    "50%",
+    "~$40",
+    "~$50",
+    "~$80"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/south-coast.ts": {
+   "claims": [
+    "$10",
+    "$19.30",
+    "$19.30,",
+    "$30",
+    "$48",
+    "$48,",
+    "$5",
+    "$50",
+    "$9.65",
+    "$9.65,",
+    "2025",
+    "2026",
+    "~$10"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/sydney-harbour.ts": {
+   "claims": [
+    "$10",
+    "$100",
+    "$142",
+    "$19.30",
+    "$19.30,",
+    "$20",
+    "$25",
+    "$29.70",
+    "$3",
+    "$4",
     "$5",
     "$50",
     "$50.",
     "$51.30",
     "$55",
-    "$58",
-    "$6",
     "$60",
-    "$60,",
     "$7",
     "$7.13",
     "$7.13,",
-    "$7.46",
     "$78",
     "$79",
-    "$8",
     "$8.92",
-    "$80",
-    "$9",
-    "$9.20",
-    "$9.20,",
+    "$9.65",
+    "10%",
+    "2023",
+    "2024",
+    "2026",
+    "2027",
+    "80%",
+    "~$7"
+   ],
+   "last_verified": null
+  },
+  "app/destinations/data/types.ts": {
+   "claims": [],
+   "last_verified": null
+  },
+  "app/destinations/data/wollongong.ts": {
+   "claims": [
+    "$18",
+    "$19.30",
+    "$19.30,",
+    "$22",
+    "$22,",
+    "$35",
+    "$45",
+    "$45,",
+    "$50",
+    "$8",
     "$9.65",
     "$9.65,",
     "$9.65.",
-    "$90",
-    "$99",
-    "10%",
-    "2020",
-    "2023",
-    "2024",
     "2025",
     "2026",
-    "2027",
-    "30%",
-    "50%",
-    "80%",
-    "95%",
-    "99%",
-    "~$10",
-    "~$100",
-    "~$13",
-    "~$149",
-    "~$15",
-    "~$150",
-    "~$199",
-    "~$20",
-    "~$25",
-    "~$40",
-    "~$50",
-    "~$7",
-    "~$80"
+    "2027"
    ],
-   "last_verified": "2026-11-11",
-   "partial": true
+   "last_verified": null
   },
   "app/destinations/i18n.ts": {
    "claims": [],
@@ -363,10 +595,33 @@
   },
   "app/experiences/adventure/page.tsx": {
    "claims": [
+    "$100",
+    "$110",
     "$12",
     "$12.",
+    "$120",
+    "$145",
+    "$150",
+    "$200",
+    "$225",
     "$25",
+    "$250",
+    "$250.",
+    "$275",
+    "$298",
+    "$319",
+    "$349",
     "$36",
+    "$40",
+    "$40.",
+    "$45",
+    "$45,",
+    "$59",
+    "$59.",
+    "$60",
+    "$60,",
+    "$79",
+    "$99",
     "~$12"
    ],
    "last_verified": null
@@ -374,6 +629,8 @@
   "app/experiences/beaches/page.tsx": {
    "claims": [
     "$11",
+    "$110",
+    "$130",
     "$5",
     "$9",
     "~$5"
@@ -382,10 +639,16 @@
   },
   "app/experiences/culture/page.tsx": {
    "claims": [
+    "$15",
+    "$15,",
+    "$20",
+    "$20.",
     "$30",
     "$35",
     "$50",
     "$7",
+    "$8",
+    "$8,",
     "~$35"
    ],
    "last_verified": null
@@ -415,15 +678,24 @@
   },
   "app/experiences/wildlife/page.tsx": {
    "claims": [
+    "$100",
+    "$110",
     "$12",
+    "$130",
     "$2",
+    "$22",
+    "$25",
     "$30",
     "$40",
+    "$42",
+    "$45",
+    "$46",
     "$5",
     "$50",
     "$6",
     "$7",
     "$70",
+    "$99",
     "~$12",
     "~$30",
     "~$40",
@@ -442,12 +714,13 @@
    "claims": [
     "$10",
     "$18,200",
-    "$180",
     "$2",
     "$20",
-    "$300",
+    "$220",
+    "$350",
     "$40",
     "$45,000",
+    "$450",
     "$80",
     "0%",
     "1%",
@@ -462,7 +735,7 @@
     "47%",
     "50%"
    ],
-   "last_verified": "2026-11-29",
+   "last_verified": null,
    "partial": true
   },
   "app/global-error.tsx": {
@@ -657,17 +930,18 @@
   },
   "app/study/page.tsx": {
    "claims": [
-    "$340",
-    "$385",
+    "$499",
+    "$505",
     "10%",
     "100%",
+    "2026",
     "25%",
     "50%",
     "64%",
     "74%",
     "84%",
-    "~$340",
-    "~$385"
+    "~$499",
+    "~$505"
    ],
    "last_verified": null
   },
@@ -685,7 +959,8 @@
     "$3",
     "$5",
     "$50",
-    "$7.20"
+    "$7.20",
+    "$9.20"
    ],
    "last_verified": null
   },
@@ -703,9 +978,11 @@
     "$9.20",
     "$9.65",
     "$9.65,",
-    "50%"
+    "2024",
+    "2026"
    ],
-   "last_verified": "2026-11-11"
+   "last_verified": "2026-12-06",
+   "partial": true
   },
   "app/twitter-image.tsx": {
    "claims": [
@@ -723,12 +1000,14 @@
   },
   "app/visa/data.ts": {
    "claims": [
-    "2024"
+    "2026"
    ],
    "last_verified": null
   },
   "app/visa/page.tsx": {
-   "claims": [],
+   "claims": [
+    "2026"
+   ],
    "last_verified": null
   },
   "app/weather/page.tsx": {
@@ -737,9 +1016,12 @@
   },
   "app/workplace/page.tsx": {
    "claims": [
-    "$23",
+    "$1,004.90",
+    "$26.44",
+    "$26.44,",
+    "$33.05",
     "12%",
-    "2024",
+    "2026",
     "25%"
    ],
    "last_verified": null
