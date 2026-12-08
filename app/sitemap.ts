@@ -39,7 +39,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/weather",               priority: 0.8,  changeFrequency: "monthly" },
     { path: "/sport",                 priority: 0.7,  changeFrequency: "monthly" },
     { path: "/beyond-sydney",         priority: 0.7,  changeFrequency: "monthly" },
-    { path: "/other-tools",           priority: 0.6,  changeFrequency: "monthly" },
     { path: "/faq",                   priority: 0.7,  changeFrequency: "monthly" },
     { path: "/visa",                  priority: 0.9,  changeFrequency: "monthly" },
     { path: "/about",                 priority: 0.7,  changeFrequency: "yearly" },

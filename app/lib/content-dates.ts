@@ -41,7 +41,6 @@ export const CONTENT_DATES: Record<string, string> = {
   "/journey/arrived": "2026-10-04",
   "/journey/before-you-come": "2026-10-04",
   "/journey/home": "2026-10-04",
-  "/other-tools": "2026-10-04",
   "/privacy": "2026-10-04",
   "/sport": "2026-10-05",
   "/study": "2026-10-04",

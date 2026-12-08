@@ -90,15 +90,8 @@ const navGroups: NavGroup[] = [
   { label: "Learn", items: [
     { href: "/visa", label: "Visa Guide" },
     { href: "/faq", label: "FAQ" },
-  ],
-},
-  {
-    label: "More",
-    items: [
-      { href: "/other-tools", label: "My Projects" },
-      { href: "/about", label: "About AussieGuides" },
-    ],
-  },
+    { href: "/about", label: "About AussieGuides" },
+  ]},
 ];
 
 // Language options, in dropdown order. Single source of truth: the trigger

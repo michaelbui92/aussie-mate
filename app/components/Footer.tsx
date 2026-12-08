@@ -73,7 +73,6 @@ export default function Footer() {
               <Ko>더보기</Ko>
             </p>
             <ul className="space-y-1 text-sm">
-              <li><LocaleLink href="/other-tools" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>My Projects</En><Ja>私のプロジェクト</Ja><Zh>我的项目</Zh><Ko>내 프로젝트</Ko></LocaleLink></li>
               <li><LocaleLink href="/about" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>About AussieGuides</En><Ja>AussieGuidesについて</Ja><Zh>关于AussieGuides</Zh><Ko>AussieGuides 소개</Ko></LocaleLink></li>
               <li><LocaleLink href="/privacy" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Privacy</En><Ja>プライバシー</Ja><Zh>隐私</Zh><Ko>개인정보</Ko></LocaleLink></li>
               <li><LocaleLink href="/terms" className="inline-flex items-center min-h-[36px] text-stone-600 dark:text-stone-300 hover:text-sunset transition-colors"><En translated>Terms</En><Ja>利用規約</Ja><Zh>条款</Zh><Ko>이용약관</Ko></LocaleLink></li>
