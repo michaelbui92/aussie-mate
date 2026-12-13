@@ -105,7 +105,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 mt-2 space-y-1">
               <li>
                 <strong>Local-only preferences</strong> — your theme (light/dark) and
-                language (English/한국어) are stored in your browser&apos;s
+                language (English, 한국어, 日本語 or 中文) are stored in your browser&apos;s
                 <code> localStorage</code>. We never see these and they never leave your
                 device.
               </li>

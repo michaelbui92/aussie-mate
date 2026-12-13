@@ -72,7 +72,7 @@ export default function VisaHub() {
               short trip to permanent residency. Every visa below is valid
               for many nationalities; if you are checking on behalf of a
               specific passport, confirm your eligibility on the Home Affairs
-              tool linked below. Plain English and 한국어 side by side.
+              tool linked below. Plain English, with 한국어, 日本語 and 中文 alongside.
             </En>
             <Ja>オーストラリアでの滞在を計画する際に、訪問者、留学生、就労者、パートナーが
               最もよく遭遇する5つのビザサブクラス — 短期旅行から
