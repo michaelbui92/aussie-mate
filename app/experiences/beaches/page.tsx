@@ -208,6 +208,7 @@ const safetyTips = [
   {
     icon: "Flag",
     title: "Swim Between the Flags",
+    koTitle: "깃발 사이에서 수영하세요",
     jaTitle: "\u65d7\u306e\u9593\u3067\u6cf3\u3050",
     zhTitle: "\u5728\u7ea2\u9ec4\u65d7\u4e4b\u95f4\u6e38\u6cf3",
     en: "Red and yellow flags mark the safest swimming zone supervised by professional lifeguards. Never swim outside the flags — even strong swimmers can be caught in rips. If you see only one flag, stay near it. If no flags are visible, do not swim — the beach may be closed or unpatrolled.", ja: "赤と黄色の旗は、プロのライフガードが監視する最も安全な遊泳区域を示しています。旗の外では絶対に泳がないでください — 泳ぎが得意な人でも離岸流に巻き込まれることがあります。旗が1本しか見えない場合は、その近くにいてください。旗が見えない場合は泳がないでください — ビーチが閉鎖されているか、監視されていない可能性があります。", zh: "红黄旗标示出由专业救生员监控的最安全游泳区。切勿在旗帜之外游泳——即使游泳高手也可能被离岸流卷走。如果只看到一面旗，就待在它附近。如果看不到旗帜，就不要下水——海滩可能已关闭或无人巡逻。",
@@ -216,6 +217,7 @@ const safetyTips = [
   {
     icon: "AlertTriangle",
     title: "Rips — What to Do",
+    koTitle: "이안류 — 대처법",
     jaTitle: "\u96e2\u5cb8\u6d41 \u2014 \u3069\u3046\u3059\u308b\u304b",
     zhTitle: "\u79bb\u5cb8\u6d41\u2014\u2014\u600e\u4e48\u529e",
     en: "Rip currents are the #1 hazard on Australian beaches. They look like darker, calmer channels between breaking waves. If caught: don't panic, don't fight the current. Float on your back and raise one arm to signal a lifeguard. The rip will eventually release you. Swim parallel to the shore to escape, then swim back in with the waves.", ja: "離岸流はオーストラリアのビーチで最大の危険です。砕ける波の間にある、より暗く穏やかな水路のように見えます。巻き込まれたら：慌てず、流れと戦わないでください。仰向けに浮かび、片腕を上げてライフガードに合図します。離岸流はいずれ解放されます。岸と平行に泳いで抜け出し、その後波に乗って戻ります。", zh: "离岸流是澳大利亚海滩的头号危险。它们看起来像碎浪之间更深、更平静的水道。若被卷入：不要惊慌，不要与水流对抗。仰面漂浮并举起一只手臂向救生员示意。离岸流最终会放开你。平行于海岸游动以脱身，然后随海浪游回岸边。",
@@ -224,6 +226,7 @@ const safetyTips = [
   {
     icon: "Sun",
     title: "SPF 50+ Is Essential",
+    koTitle: "SPF 50+ 자외선 차단은 필수",
     jaTitle: "SPF 50+\u306f\u5fc5\u9808",
     zhTitle: "SPF 50+ \u5fc5\u4e0d\u53ef\u5c11",
     en: "The Australian sun is extreme — UV index regularly hits 11+ (Extreme) in summer. You can sunburn in just 11 minutes. Apply SPF 50+ broad-spectrum sunscreen 20 minutes before going outside, and reapply every 2 hours and after swimming. Follow Slip, Slop, Slap, Seek, Slide — Slip on a shirt, Slop on sunscreen, Slap on a hat, Seek shade, Slide on sunglasses.", ja: "オーストラリアの日差しは極端です — 夏にはUV指数が日常的に11+（極端）に達します。わずか11分で日焼けします。外出の20分前にSPF 50+の広域スペクトル日焼け止めを塗り、2時間ごと、そして泳いだ後に塗り直してください。Slip、Slop、Slap、Seek、Slideを守りましょう — シャツを着て、日焼け止めを塗り、帽子をかぶり、日陰を探し、サングラスをかけます。", zh: "澳大利亚的日照极其强烈——夏季紫外线指数经常达到11+（极高）。短短11分钟就可能晒伤。外出前20分钟涂抹SPF 50+广谱防晒霜，每2小时及游泳后补涂。遵循Slip、Slop、Slap、Seek、Slide——穿上衣服、涂防晒霜、戴帽子、找阴凉、戴太阳镜。",
@@ -232,6 +235,7 @@ const safetyTips = [
   {
     icon: "AlertTriangle",
     title: "Bluebottles (Jellyfish)",
+    koTitle: "블루보틀(해파리)",
     jaTitle: "\u30d6\u30eb\u30fc\u30dc\u30c8\u30eb\uff08\u30af\u30e9\u30b2\uff09",
     zhTitle: "\u50e7\u5e3d\u6c34\u6bcd\uff08\u6c34\u6bcd\uff09",
     en: "Bluebottle jellyfish are common Nov-Apr. They have a blue-purple float and long tentacles. Their sting is painful but rarely dangerous. If stung: rinse with seawater (NOT fresh water — it activates remaining stingers), pick off tentacles with a gloved hand or stick, apply hot water or ice pack. Do NOT use vinegar on NSW beaches. Lifeguards close beaches if dangerous jellyfish appear.", ja: "ブルーボトル（カツオノエボシ）は11月〜4月に多く見られます。青紫色の浮き袋と長い触手を持っています。刺されると痛いですが、危険なことはほとんどありません。刺された場合：海水で洗い流し（真水はNG — 残った刺細胞を活性化させます）、手袋をした手か棒で触手を取り除き、温水かアイスパックを当てます。NSWのビーチでは酢を使わないでください。危険なクラゲが出るとライフガードがビーチを閉鎖します。", zh: "僧帽水母在11月至4月很常见。它们有蓝紫色的浮囊和长长的触手。被蜇会很痛，但很少危险。若被蜇：用海水冲洗（不要用淡水——它会激活残留的刺细胞），用戴手套的手或棍子挑去触手，敷上热水或冰袋。在新南威尔士州的海滩不要使用醋。若出现危险水母，救生员会关闭海滩。",
@@ -240,6 +244,7 @@ const safetyTips = [
   {
     icon: "Shield",
     title: "Rock Platforms & Waves",
+    koTitle: "암반과 파도",
     jaTitle: "\u5ca9\u5834\u3068\u6ce2",
     zhTitle: "\u5ca9\u77f3\u5e73\u53f0\u4e0e\u6d77\u6d6a",
     en: "Rock platforms are slippery and dangerous. Sudden 'sneaker waves' can knock you off your feet. Never turn your back on the ocean. Check tide times before walking on rocks — Stick to marked paths. Every year injuries occur from people being swept off rocks while fishing or taking photos.", ja: "岩場のプラットフォームは滑りやすく危険です。突然の「スニーカー波」で足をすくわれることがあります。絶対に海に背を向けないでください。岩の上を歩く前に潮汐時間を確認し、標識された道を通ってください。毎年、釣りや写真撮影中に岩からさらわれて負傷する事故が起きています。", zh: "岩石平台湿滑危险。突如其来的“偷袭浪”可能将你掀倒。切勿背对大海。在岩石上行走前查看潮汐时间——请走标记好的路径。每年都有人因在钓鱼或拍照时被海浪从岩石上卷走而受伤。",
@@ -248,6 +253,7 @@ const safetyTips = [
   {
     icon: "Sun",
     title: "Stay Hydrated",
+    koTitle: "수분 섭취를 잊지 마세요",
     jaTitle: "\u6c34\u5206\u88dc\u7d66\u3092\u6b20\u304b\u3055\u306a\u3044",
     zhTitle: "\u6ce8\u610f\u8865\u6c34",
     en: "Sydney summers are hot and humid. Bring at least 1L of water per person for a few hours at the beach. Combined with sun exposure and swimming, dehydration happens fast. Signs include headache, dizziness, dry mouth, and dark urine. Avoid alcohol at the beach in hot weather — it dehydrates you.", ja: "シドニーの夏は暑く湿気があります。ビーチで数時間過ごすなら、1人あたり少なくとも1Lの水を持参してください。日光への露出と泳ぎが重なると、脱水は急速に進みます。症状には頭痛、めまい、口の渇き、濃い尿などがあります。暑い日にビーチでアルコールは避けましょう — 脱水を促進します。", zh: "悉尼的夏天炎热潮湿。在海滩待上几个小时，每人至少带1升水。加上日晒和游泳，脱水会来得很快。症状包括头痛、头晕、口干和尿液颜色变深。炎热天气下在海滩要避免饮酒——它会使你脱水。",
@@ -388,7 +394,7 @@ export default async function BeachesPage() {
                     <En translated>{tip.title}</En>
                     <Ja>{tip.jaTitle ?? tip.title}</Ja>
                     <Zh>{tip.zhTitle ?? tip.title}</Zh>
-                    <Ko>{tip.title}</Ko>
+                    <Ko>{tip.koTitle ?? tip.title}</Ko>
                   </p>
                 </div>
                 <p className="text-stone-300 text-sm leading-relaxed">

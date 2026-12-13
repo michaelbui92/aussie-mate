@@ -112,7 +112,7 @@ export default function Accordion({
                       <En translated>{stripGloss(item.label)}</En>
                       <Ja>{item.jaLabel ?? stripGloss(item.label)}</Ja>
                       <Zh>{item.zhLabel ?? stripGloss(item.label)}</Zh>
-                      <Ko>{item.label}</Ko>
+                      <Ko>{item.koLabel ?? stripGloss(item.label)}</Ko>
                     </p>
                     <En translated>
                       <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-2">

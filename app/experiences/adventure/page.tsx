@@ -183,6 +183,7 @@ const safetyTips = [
   {
     icon: "Sun",
     title: "Australian sun is no joke",
+    koTitle: "호주 햇볕은 만만치 않습니다",
     jaTitle: "\u30aa\u30fc\u30b9\u30c8\u30e9\u30ea\u30a2\u306e\u65e5\u5dee\u3057\u306f\u4fae\u308c\u307e\u305b\u3093",
     zhTitle: "\u6fb3\u5927\u5229\u4e9a\u7684\u592a\u9633\u53ef\u4e0d\u662f\u95f9\u7740\u73a9\u7684",
     en: "UV index regularly hits 11+ (Extreme) in summer. Apply SPF 50+ 20 minutes before going out and reapply every 2 hours. Bring 1L of water per person, per hour of activity. Wear a wide-brim hat and polarised sunglasses.", ja: "夏はUV指数が日常的に11+(極端)に達します。外出20分前にSPF 50+を塗り、2時間ごとに塗り直してください。活動1時間につき1人1Lの水を持参。つばの広い帽子と偏光サングラスを着用してください。", zh: "夏季紫外线指数常达11+(极高)。出门前20分钟涂抹SPF 50+防晒霜，并每2小时补涂。每人每小时活动请携带1升水。佩戴宽檐帽和偏光太阳镜。",
@@ -191,6 +192,7 @@ const safetyTips = [
   {
     icon: "MapPin",
     title: "Tell someone where you're going",
+    koTitle: "어디 가는지 꼭 알려두세요",
     jaTitle: "\u884c\u304d\u5148\u3092\u8ab0\u304b\u306b\u4f1d\u3048\u308b",
     zhTitle: "\u544a\u8bc9\u522b\u4eba\u4f60\u8981\u53bb\u54ea\u91cc",
     en: "Always tell a friend or leave a note with your planned route and return time. Most rescues in NSW national parks start because no one knew the walker was overdue. Carry a charged phone and a personal locator beacon for remote areas.", ja: "必ず友人に伝えるか、予定ルートと戻る時刻を書いたメモを残してください。NSW国立公園での遭難救助の多くは、歩行者が予定を過ぎていることに誰も気づかなかったことから始まります。充電済みの携帯電話と、遠隔地用のパーソナル・ロケーター・ビーコンを持参してください。", zh: "务必告知朋友，或留下写有预定路线和返回时间的便条。新南威尔士州国家公园的大多数救援，都起因于无人知晓徒步者已逾时未归。请携带电量充足的手机，前往偏远地区时带上个人定位信标。",
@@ -199,6 +201,7 @@ const safetyTips = [
   {
     icon: "AlertTriangle",
     title: "Check conditions before you go",
+    koTitle: "출발 전 날씨와 상황 확인",
     jaTitle: "\u51fa\u304b\u3051\u308b\u524d\u306b\u72b6\u6cc1\u3092\u78ba\u8a8d\u3059\u308b",
     zhTitle: "\u51fa\u53d1\u524d\u5148\u67e5\u770b\u60c5\u51b5",
     en: "NSW National Parks publishes track alerts (closures, hazards, weather). Bushwalkers should always check the alerts page for their chosen park the morning of. Bushfire risk in summer can close entire parks without notice.", ja: "NSW国立公園はトラックの情報(閉鎖、危険、天候)を公開しています。ブッシュウォーカーは当日の朝、選んだ公園の情報ページを必ず確認してください。夏の山火事リスクにより、予告なく公園全体が閉鎖されることがあります。", zh: "新南威尔士州国家公园会发布步道通告(封闭、危险、天气)。丛林徒步者应在当天早晨务必查看所选公园的通告页面。夏季的丛林火灾风险可能毫无预警地关闭整个公园。",
@@ -207,6 +210,7 @@ const safetyTips = [
   {
     icon: "Shield",
     title: "Stick to marked trails",
+    koTitle: "표시된 등산로만 이용하세요",
     jaTitle: "\u6a19\u8b58\u306e\u3042\u308b\u30c8\u30ec\u30a4\u30eb\u3092\u6b69\u304f",
     zhTitle: "\u8d70\u6807\u8bb0\u597d\u7684\u6b65\u9053",
     en: "Especially on coastal walks, the edge can be unstable. Stay on the path, watch children and dogs, and don't go past barriers. If the track is closed, the reason is usually 'someone died here recently'.", ja: "特に海岸ウォークでは、縁が不安定なことがあります。道を外れず、子供と犬に注意し、柵を越えないでください。トラックが閉鎖されているなら、その理由はたいてい「最近ここで人が亡くなった」ことです。", zh: "尤其在海岸步道上，崖边可能不稳定。请留在步道上，看管好孩童和狗，不要越过护栏。如果步道被关闭，原因通常是“最近有人在这里丧生”。",
@@ -318,7 +322,7 @@ export default async function AdventurePage() {
                     <En translated>{tip.title}</En>
                     <Ja>{tip.jaTitle ?? tip.title}</Ja>
                     <Zh>{tip.zhTitle ?? tip.title}</Zh>
-                    <Ko>{tip.title}</Ko>
+                    <Ko>{tip.koTitle ?? tip.title}</Ko>
                   </p>
                 </div>
                 <p className="text-stone-300 text-sm leading-relaxed">
