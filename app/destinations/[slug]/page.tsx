@@ -61,9 +61,55 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // Extract the drive time for the title. The Japanese and Chinese values write it as 時間
   // and 小时 rather than hrs, so those alternatives are matched too.
   const driveTime = gettingThere.match(/(\d+(?:[–-]\d+)?\s*(?:hrs?|hours?|min|時間|小时))/i);
-  const title = driveTime
-    ? t.title_time.replace("{name}", name).replace("{time}", driveTime[0])
-    : t.title_plain.replace("{name}", name);
+  // The tail of the title used to be a fixed phrase ("Beaches, Walks & Things to Do") on
+  // every destination, which read as wrong on the Hunter Valley and the Snowy Mountains and
+  // made every result look identical. The destination's own tagline says what the place is.
+  // A destination title carries the place name, the drive time and what the place actually is.
+  // The last part used to be a fixed phrase ("Beaches, Walks & Things to Do") on every page,
+  // which was wrong on the Hunter Valley and the Snowy Mountains and made every result look
+  // the same, so it now comes from the destination's own tagline. Taglines run long, and a
+  // headline cut at the 60-character mark ends on a stray "&", so the tagline is trimmed to
+  // whatever room the name and drive time leave — and dropped rather than left as a fragment
+  // when less than 40% of it survives, or when the script has no word breaks to cut at.
+  const WIDE = /[\u1100-\u11ff\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]/u;
+  const width = (s: string) => [...s].reduce((n, c) => n + (WIDE.test(c) ? 2 : 1), 0);
+  const trimTagline = (s: string, max: number) => {
+    if (width(s) <= max) return s;
+    if (max <= 0) return "";
+    let out = "";
+    for (const ch of s) {
+      if (width(out + ch) > max) break;
+      out += ch;
+    }
+    const cut = out.lastIndexOf(" ");
+    if (cut <= 0) return "";                       // no word break: Japanese, or one long word
+    let kept = out.slice(0, cut).replace(/[\s,&\uff0c\u3001\u30fb\u2013\u2014-]+$/, "");
+    // A cut that lands on a conjunction ("…blowhole & a", "…capital & the") reads as broken,
+    // so drop trailing conjunctions and the article behind them.
+    kept = kept.replace(/[\s,]*(?:[&\u00b7]|and|or|with|to|for|of|plus)\s*(?:a|an|the)?$/i, "").trim();
+    kept = kept.replace(/[\s,&\uff0c\u3001\u30fb\u2013\u2014-]+$/, "");
+    // Korean cuts dangle on a connective ("…거리에 있는"), which is worse than saying less.
+    if (/(?:있는|이는|하는|최대|그리고|및|와|과|의)$/u.test(kept)) return "";
+    return width(kept) >= width(s) * 0.4 ? kept : "";
+  };
+  const rawTagline = pickLocale(locale, d.tagline).replace(/[\s.\u3002]+$/, "");
+  // Order of preference: name + drive time + what it is, then name + what it is, then the
+  // name alone. A destination whose tagline says something worth reading (the Hunter Valley's
+  // wine, Kiama's blowhole) should lose the drive time before it loses that.
+  const build = (withTime: boolean, tag: string) =>
+    (withTime ? t.title_time : t.title_plain)
+      .replace("{name}", name)
+      .replace("{time}", withTime && driveTime ? driveTime[0] : "")
+      .replace("{tagline}", tag);
+  const bare = (s: string) => s.replace(/[\s\u2014|\uff1a:\uff5c,-]+$/, "");
+  // 44 wide-units of headline leaves room for " · AussieGuides" inside what a result shows.
+  const roomFor = (withTime: boolean) => 44 - width(bare(build(withTime, "")));
+  let title = "";
+  for (const withTime of driveTime ? [true, false] : [false]) {
+    const tag = trimTagline(rawTagline, roomFor(withTime));
+    if (tag) { title = build(withTime, tag); break; }
+    if (!title) title = bare(build(withTime, ""));
+  }
   // Build a search-friendly description that front-loads the answer, then cap it: the
   // three parts together ran to 428 characters on Kiama, and Google shows about 155.
   // Split on a sentence end — a full stop followed by a space or the end, or a Japanese or
