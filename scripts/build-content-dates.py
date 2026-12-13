@@ -15,6 +15,7 @@ Run after committing content changes:
 """
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -57,7 +58,18 @@ def routes() -> list[str]:
     paths: list[str] = []
     for page in sorted(APP.rglob("page.tsx")):
         rel = page.relative_to(APP).parent.as_posix()
-        paths.append("/" if rel == "." else f"/{rel}")
+        route = "/" if rel == "." else f"/{rel}"
+        if route.endswith("[slug]"):
+            continue  # expanded below from the data files
+        paths.append(route)
+    # Dynamic routes: one sitemap entry per data file, so each keeps its own date.
+    for f in sorted((APP / "destinations" / "data").glob("*.ts")):
+        if f.stem in {"index", "types"}:
+            continue
+        paths.append(f"/destinations/{f.stem}")
+    visa = (APP / "visa" / "data.ts").read_text(encoding="utf-8")
+    for slug in sorted(set(re.findall(r'slug:\s*"([^"]+)"', visa))):
+        paths.append(f"/visa/{slug}")
     return paths
 
 
