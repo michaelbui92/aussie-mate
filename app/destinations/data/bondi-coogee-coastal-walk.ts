@@ -2,7 +2,7 @@ import type { Destination } from "./types.ts";
 
 export const bondiCoogeeCoastalWalk: Destination = {
   slug: "bondi-coogee-coastal-walk",
-  name: { en: "Bondi to Coogee Coastal Walk", ja: "Bondi to Coogee Coastal Walk", zh: "邦迪到库吉海岸步道", ko: "Bondi to Coogee Coastal Walk" },
+  name: { en: "Bondi to Coogee Coastal Walk", ja: "ボンダイ〜クージ海岸ウォーク", zh: "邦迪到库吉海岸步道", ko: "본다이–쿠지 해안 산책로" },
   tagline: {
     en: "Six kilometres of coast, seven beaches, one bus home",
     ja: "\u6d77\u5cb86km\u30017\u3064\u306e\u30d3\u30fc\u30c1\u3001\u5e30\u308a\u306f\u30d0\u30b91\u672c",

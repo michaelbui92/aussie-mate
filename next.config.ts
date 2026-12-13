@@ -40,14 +40,20 @@ const nextConfig: NextConfig = {
         destination: "/journey/arrived",
         permanent: true,
       },
-      // The /resources page was retired and its remaining value folded into the
-      // "My Projects" section at /other-tools. It was live and in the sitemap, so a
-      // 308 keeps every bookmark, backlink and crawl entry working instead of 404ing.
+      // The /resources page was retired. Its content lives on /about (the projects
+      // section) — /other-tools itself was deleted later, so this used to land on a 404.
       {
         source: "/resources",
-        destination: "/other-tools",
+        destination: "/about",
         permanent: true,
       },
+      // /editorial was folded into /about, but it is still indexed and still linked from
+      // older pages. permanentRedirect() during render streams a 200 on these request-rendered
+      // routes, so the redirect belongs here, where it is a real 308.
+      { source: "/editorial", destination: "/about", permanent: true },
+      { source: "/ja/editorial", destination: "/ja/about", permanent: true },
+      { source: "/zh/editorial", destination: "/zh/about", permanent: true },
+      { source: "/ko/editorial", destination: "/ko/about", permanent: true },
     ];
   },
 };

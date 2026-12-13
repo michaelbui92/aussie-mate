@@ -116,15 +116,12 @@ export default function AboutPage() {
             <Zh>本站的内容遵循一套成文的编辑流程 — 来源如何核实、过时信息如何复核，以及如何报告错误。</Zh>
             <Ko>이 사이트의 콘텐츠는 문서화된 편집 절차 — 출처를 어떻게 확인하고, 오래된 정보를 어떻게 검토하며, 오류를 어떻게 제보하는지 — 를 따릅니다.</Ko>
           </p>
-          <LocaleLink
-            href="/editorial"
-            className="inline-flex items-center gap-1 font-medium text-sm text-sunset-ink hover:underline"
-          >
-            <En translated>Read our editorial standards →</En>
-            <Ja>編集方針を読む →</Ja>
-            <Zh>阅读我们的编辑规范 →</Zh>
-            <Ko>편집 기준 읽기 →</Ko>
-          </LocaleLink>
+          <p className="text-stone-700 dark:text-stone-300 text-sm md:text-base leading-relaxed">
+            <En translated>In practice that means: figures are checked against the official source and carry the date they were checked, pages you have read before get re-checked in rotation, and corrections go to michaelbui@outlook.com.au.</En>
+            <Ja>実際には、数値は公式の情報源で確認し、確認した日付を添えて掲載しています。一度読まれたページも定期的に再確認し、訂正は michaelbui@outlook.com.au までお寄せください。</Ja>
+            <Zh>具体来说：数字都对照官方来源核实，并标注核实日期；已发布的内容会轮换复核；更正请发到 michaelbui@outlook.com.au。</Zh>
+            <Ko>실제로는 숫자를 공식 출처와 대조해 확인하고 확인한 날짜를 함께 표시하며, 한 번 읽힌 페이지도 주기적으로 다시 점검합니다. 정정은 michaelbui@outlook.com.au로 보내주세요.</Ko>
+          </p>
         </section>
 
         {/* Projects - merged in from the old My Projects page */}
