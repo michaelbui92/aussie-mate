@@ -103,7 +103,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       .replace("{tagline}", tag);
   const bare = (s: string) => s.replace(/[\s\u2014|\uff1a:\uff5c,-]+$/, "");
   // 44 wide-units of headline leaves room for " · AussieGuides" inside what a result shows.
-  const roomFor = (withTime: boolean) => 44 - width(bare(build(withTime, "")));
+  // 40 rather than 44: the brand suffix is 15 units, and 44 + 15 came back at 62 characters on
+  // the longer taglines, which is past the point a result shows.
+  const roomFor = (withTime: boolean) => 40 - width(bare(build(withTime, "")));
   let title = "";
   for (const withTime of driveTime ? [true, false] : [false]) {
     const tag = trimTagline(rawTagline, roomFor(withTime));
