@@ -48,10 +48,10 @@ export default async function FAQPage() {
         <Ko>자주 묻는 질문</Ko>
       </h1>
       <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-lg max-w-2xl mb-8">
-        <En translated>Common questions from Koreans visiting and living in Australia — answered in both languages.</En>
-        <Ja>オーストラリアを訪れ、暮らす韓国の方々からよくある質問 — 両言語で回答。</Ja>
+        <En translated>Common questions from people visiting and living in Australia — answered in four languages.</En>
+        <Ja>オーストラリアを訪れ、暮らす人たちからよくある質問 — 4言語で回答。</Ja>
         <Zh>来澳大利亚旅游和生活的韩国人常见问题 — 双语解答。</Zh>
-        <Ko>호주를 방문하고 거주하는 한국인분들이 자주 묻는 질문 — 두 언어로 답변.</Ko>
+        <Ko>호주를 방문하고 거주하는 분들이 자주 묻는 질문 — 네 개 언어로 답변.</Ko>
       </p>
 
       {/* A map before the answers: ten questions is a long scroll on a phone, and the reader usually

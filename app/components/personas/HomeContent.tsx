@@ -167,7 +167,7 @@ export default function HomeContent() {
               en: "Build one community anchor", ja: "コミュニティの拠点を一つ作る", zh: "建立一个社区据点",
               ko: "하나의 커뮤니티 거점 만들기",
               descEn:
-                "Korean churches, sports clubs, climbing gyms, language exchanges, volunteer groups — pick one. Showing up weekly for six months is what turns acquaintances into friends. Friendships here take time.",
+                "Churches and temples, sports clubs, climbing gyms, language exchanges, volunteer groups — pick one. Showing up weekly for six months is what turns acquaintances into friends. Friendships here take time.",
               descJa: "\u97d3\u56fd\u7cfb\u6559\u4f1a\u3001\u30b9\u30dd\u30fc\u30c4\u30af\u30e9\u30d6\u3001\u30af\u30e9\u30a4\u30df\u30f3\u30b0\u30b8\u30e0\u3001\u8a9e\u5b66\u4ea4\u6d41\u3001\u30dc\u30e9\u30f3\u30c6\u30a3\u30a2\u56e3\u4f53 \u2014 \u4e00\u3064\u3092\u9078\u3073\u307e\u3057\u3087\u3046\u30026\u304b\u6708\u9593\u6bce\u9031\u9854\u3092\u51fa\u3059\u3053\u3068\u304c\u3001\u77e5\u4eba\u3092\u53cb\u4eba\u306b\u5909\u3048\u307e\u3059\u3002\u3053\u3053\u3067\u306e\u53cb\u60c5\u306b\u306f\u6642\u9593\u304c\u304b\u304b\u308a\u307e\u3059\u3002",
               descZh: "\u97e9\u88d4\u6559\u4f1a\u3001\u4f53\u80b2\u4ff1\u4e50\u90e8\u3001\u6500\u5ca9\u9986\u3001\u8bed\u8a00\u4ea4\u6362\u3001\u5fd7\u613f\u8005\u56e2\u4f53\u2014\u2014\u9009\u4e00\u4e2a\u3002\u6bcf\u5468\u90fd\u53bb\u3001\u575a\u6301\u516d\u4e2a\u6708\uff0c\u624d\u80fd\u628a\u70b9\u5934\u4e4b\u4ea4\u53d8\u6210\u670b\u53cb\u3002\u8fd9\u91cc\u7684\u53cb\u8c0a\u9700\u8981\u65f6\u95f4\u3002",
               descKo:
@@ -186,7 +186,7 @@ export default function HomeContent() {
             },
             {
               icon: "🎉",
-              en: "Get into Aussie life, not just Korean-Sydney", ja: "韓国人社会のシドニーだけでなく、オーストラリアの生活に入り込む", zh: "融入澳大利亚生活，而不只是韩裔悉尼圈",
+              en: "Get into Aussie life, not just your own community's Sydney", ja: "自分のコミュニティのシドニーだけでなく、オーストラリアの生活に入り込む", zh: "融入澳大利亚生活，而不只是韩裔悉尼圈",
               ko: "한인 시드니가 아닌 호주 생활에 들어가기",
               descEn:
                 "AFL, farmers' markets, the footy at the pub on a Saturday, Australia Day, Anzac Day, Christmas in summer. The small things you do in year two and three are what make you feel like you live here, not just stay here.",

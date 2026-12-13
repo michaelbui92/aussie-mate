@@ -38,7 +38,7 @@ export const visas: Visa[] = [
       ko: "최대 1년간 호주에서 여행과 일을 함께 즐기고 싶은 청년(18–30세, 일부 국적은 35세)을 위한 비자입니다.",
     },
     audience: {
-      en: "Holders of eligible Working Holiday passports (Korea is one of around 19 participating countries) aged 18–30 at application — 35 for some nationalities. Check the Home Affairs tool below for your specific case.", ja: "対象となるワーキングホリデー対象国のパスポート保持者（韓国は約19の参加国のひとつ）で、申請時に18〜30歳 — 一部の国籍は35歳まで。ご自身のケースは下記のHome Affairsのツールで確認してください。", zh: "持有符合条件的打工度假护照者（韩国是约19个参与国之一），申请时年龄在18–30岁——部分国籍可达35岁。请使用下方内政部的工具查询你的具体情况。",
+      en: "Holders of an eligible Working Holiday passport (Australia has arrangements with around 20 countries and regions) aged 18–30 at application — 35 for some nationalities. Check the Home Affairs tool below for your specific case.", ja: "対象となるワーキングホリデー対象国のパスポート保持者（韓国は約19の参加国のひとつ）で、申請時に18〜30歳 — 一部の国籍は35歳まで。ご自身のケースは下記のHome Affairsのツールで確認してください。", zh: "持有符合条件的打工度假护照者（韩国是约19个参与国之一），申请时年龄在18–30岁——部分国籍可达35岁。请使用下方内政部的工具查询你的具体情况。",
       ko: "유효한 한국 여권을 소지한 18–30세(일부 국적 35세) 한국 국민.",
     },
     duration: {
@@ -63,7 +63,7 @@ export const visas: Visa[] = [
     },
     keyRequirements: [
       {
-        en: "Hold a passport from an eligible country (Korea is eligible).", ja: "対象国のパスポートを保有していること（韓国は対象）。", zh: "持有符合条件国家的护照（韩国符合条件）。",
+        en: "Hold a passport from an eligible country — check the Home Affairs list.", ja: "対象国のパスポートを保有していること（対象国は公式リストで確認）。", zh: "持有符合条件国家的护照（以官方名单为准）。",
         ko: "대상국(한국 포함) 여권 소지.",
       },
       {
@@ -103,7 +103,7 @@ export const visas: Visa[] = [
     ],
     tips: [
       {
-        en: "Apply from Korea before flying — you generally cannot apply onshore unless you hold another substantive visa.", ja: "出発前に韓国から申請しましょう — 別の実体ビザを保有していない限り、通常はオーストラリア国内では申請できません。", zh: "在出发前从韩国申请——除非你持有其他实质性签证——否则通常不能在境内申请。",
+        en: "Apply from your home country before flying — you generally cannot apply onshore unless you hold another substantive visa.", ja: "出発前に母国から申請しましょう — 別の実体ビザを保有していない限り、通常はオーストラリア国内では申請できません。", zh: "在出发前从韩国申请——除非你持有其他实质性签证——否则通常不能在境内申请。",
         ko: "출발 전 한국에서 신청. 다른 실체 비자가 없으면 호주境内에서는 신청 불가.",
       },
       {
@@ -655,7 +655,7 @@ export const visas: Visa[] = [
         ko: "651은 무료·신속. 90일 미만 단기 방문은 우선 시도.",
       },
       {
-        en: "Always carry evidence of your return ticket, accommodation, and ties to Korea (job, family, property).", ja: "帰国航空券、宿泊先、韓国とのつながり（仕事、家族、資産）の証拠を常に携帯してください。", zh: "请随身携带回程机票、住宿证明以及与韩国的联系证明（工作、家庭、财产）。",
+        en: "Always carry evidence of your return ticket, accommodation, and ties to your home country (job, family, property).", ja: "帰国航空券、宿泊先、韓国とのつながり（仕事、家族、資産）の証拠を常に携帯してください。", zh: "请随身携带回程机票、住宿证明以及与韩国的联系证明（工作、家庭、财产）。",
         ko: "귀국 항공권, 숙소, 한국과의 연결고리(직장·가족·자산) 증빙 항상 지참.",
       },
       {

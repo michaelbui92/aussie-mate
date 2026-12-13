@@ -6,7 +6,7 @@ import { ImageResponse } from "next/og";
 import { SITE_URL } from "@/lib/site";
 
 export const runtime = "edge";
-export const alt = "AussieGuides — Travel & Living Guide for Sydney and NSW (English / 한국어)";
+export const alt = "AussieGuides — Travel & Living Guide for Sydney and NSW (English · 한국어 · 日本語 · 中文)";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -93,7 +93,7 @@ export default async function Image() {
             textShadow: "0 1px 4px rgba(0,0,0,0.5)",
           }}
         >
-          English / 한국어
+          English · 한국어 · 日本語 · 中文
         </div>
 
         {/* Bottom domain */}

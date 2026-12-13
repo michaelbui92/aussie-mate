@@ -163,7 +163,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 mt-2 space-y-1">
               <li>
                 <strong>로컬 환경설정</strong> — 테마(라이트/다크)와 언어
-                (English/한국어) 설정은 브라우저의 <code>localStorage</code>에 저장됩니다.
+                (English/한국어/日本語/中文) 설정은 브라우저의 <code>localStorage</code>에 저장됩니다.
                 당사는 이를 볼 수 없고, 사용자의 기기 밖으로 나가지 않습니다.
               </li>
               <li>

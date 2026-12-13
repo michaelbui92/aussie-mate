@@ -50,14 +50,14 @@ export const faqs: FaqItem[] = [
   {
     q: { en: "Do I need to speak English well to get by?", ja: "生活するのに英語を上手に話す必要がありますか？", zh: "我需要英语很好才能生活吗？", ko: "영어를 잘해야 살 수 있나요?" },
     a: {
-      en: "You can get by with limited English, especially in Sydney's Korean areas (Strathfield, Chatswood, Eastwood). But life gets significantly easier with English — at the doctor, at the bank, in legal situations. Even intermediate English will open far more doors. Our Aussie English guide and the Language Exchange page are good starting points.", ja: "英語が限られていても生活できます、特にシドニーの韓国人街（Strathfield、Chatswood、Eastwood）では。しかし英語があると生活はずっと楽になります — 医者、銀行、法的な場面で。中級の英語でもはるかに多くの扉が開きます。私たちのオーストラリア英語ガイドと言語交換ページは良い出発点です。", zh: "英语有限也能生活，尤其是在悉尼的韩国人聚居区（Strathfield、Chatswood、Eastwood）。但有英语生活会轻松得多——看医生、去银行、处理法律事务时都是如此。即使只有中级英语，也会打开更多机会。我们的澳式英语指南和语言交换页面是不错的起点。",
+      en: "You can get by with limited English, especially in areas with large migrant communities (Strathfield, Chatswood, Eastwood, Cabramatta). But life gets significantly easier with English — at the doctor, at the bank, in legal situations. Even intermediate English will open far more doors. Our Aussie English guide and the Language Exchange page are good starting points.", ja: "英語が限られていても生活できます、特に移民コミュニティの多い地域（Strathfield、Chatswood、Eastwood）では。しかし英語があると生活はずっと楽になります — 医者、銀行、法的な場面で。中級の英語でもはるかに多くの扉が開きます。私たちのオーストラリア英語ガイドと言語交換ページは良い出発点です。", zh: "英语有限也能生活，尤其是在移民社区聚集的地区（Strathfield、Chatswood、Eastwood）。但有英语生活会轻松得多——看医生、去银行、处理法律事务时都是如此。即使只有中级英语，也会打开更多机会。我们的澳式英语指南和语言交换页面是不错的起点。",
       ko: "영어가 부족해도 살 수 있습니다, 특히 시드니의 한국인 밀집 지역(Strathfield, Chatswood, Eastwood)에서는. 하지만 영어가 있으면 생활이 훨씬 나아집니다 — 병원, 은행, 법적 상황에서. 중급 영어만 되어도 훨씬 많은 문이 열립니다. 호주 영어 가이드와 언어교환 페이지가 좋은 시작점이 될 수 있습니다.",
     },
   },
   {
-    q: { en: "Can I drive with my Korean licence?", ja: "韓国の免許で運転できますか？", zh: "我可以用韩国驾照开车吗？", ko: "한국 면허로 호주에서 운전할 수 있나요?" },
+    q: { en: "Can I drive with my overseas licence?", ja: "海外の免許で運転できますか？", zh: "我可以用海外驾照开车吗？", ko: "해외 면허로 호주에서 운전할 수 있나요?" },
     a: {
-      en: "Yes, for up to 3 months. After that, you need an Australian licence. Bring your Korean licence and an official translation (from an NAATI-accredited translator) — or an International Driving Permit. Note: Australia drives on the LEFT. This is the opposite of Korea. Many drivers find this the hardest adjustment.", ja: "はい、最長3か月まで可能です。その後はオーストラリアの免許が必要です。韓国の免許と公的な翻訳文（NAATI認定の翻訳者によるもの）、または国際運転免許証を持参してください。注意：オーストラリアは左側通行です。これは韓国とは逆です。多くの運転者がこれが最も大変な適応だと言います。", zh: "可以，最长3个月。之后你需要澳大利亚驾照。带上你的韩国驾照和官方翻译件（由NAATI认证的译者翻译）——或国际驾照。注意：澳大利亚靠左行驶。这与韩国相反。许多司机觉得这是最难适应的一点。",
+      en: "Yes, for up to 3 months. After that, you need an Australian licence. Bring your licence and an official translation (from an NAATI-accredited translator) — or an International Driving Permit. Note: Australia drives on the LEFT. This is the opposite of Korea. Many drivers find this the hardest adjustment.", ja: "はい、最長3か月まで可能です。その後はオーストラリアの免許が必要です。韓国の免許と公的な翻訳文（NAATI認定の翻訳者によるもの）、または国際運転免許証を持参してください。注意：オーストラリアは左側通行です。これは韓国とは逆です。多くの運転者がこれが最も大変な適応だと言います。", zh: "可以，最长3个月。之后你需要澳大利亚驾照。带上你的韩国驾照和官方翻译件（由NAATI认证的译者翻译）——或国际驾照。注意：澳大利亚靠左行驶。这与韩国相反。许多司机觉得这是最难适应的一点。",
       ko: "네, 최대 3개월까지 가능합니다. 그 이후에는 호주 면허가 필요합니다. 한국 면허와 공식 번역본(NAATI 인정 번역사) 또는 국제운전면허증을 지참하세요. 참고: 호주는좌측통행입니다. 한국과 정반대입니다. 많은 운전자들이 이것이 가장 힘든 적응이라고 합니다.",
     },
   },

@@ -206,7 +206,7 @@ export default function AussieEnglishPage() {
           <Ja>オージー英語</Ja>
         </h1>
         <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-lg max-w-2xl">
-          <En translated>{phrases.length} Australian phrases explained in plain English — sorted by where you&apos;ll actually hear and use them. Also available 한국어 for Korean-speakers, 中文 for Chinese-speakers, and 日本語 for Japanese-speakers.</En>
+          <En translated>{phrases.length} Australian phrases explained in plain English — sorted by where you&apos;ll actually hear and use them. Also available in 日本語, 中文 and 한국어.</En>
           <Ko>{phrases.length}개의 호주 표현, 영어와 한국어로 해석 — 실제로 쓰게 될 상황별로 정리.</Ko>
           <Zh>{phrases.length}条澳大利亚表达，用简单英语解释 — 按实际使用场景分类。</Zh>
           <Ja>{phrases.length}のオーストラリア英語表現をわかりやすい英語で解説 — 実際に使う場面別に整理。</Ja>

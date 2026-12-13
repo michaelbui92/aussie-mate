@@ -66,7 +66,7 @@ const checklists: Checklist[] = [
       { en: "Open an Australian bank account online (CommBank, ANZ, Westpac, NAB all accept passport)", ja: "オーストラリアの銀行口座をオンラインで開設（CommBank、ANZ、Westpac、NABはいずれもパスポートで可能）", zh: "在线开设澳大利亚银行账户（CommBank、ANZ、Westpac、NAB均接受护照）", ko: "호주 은행 계좌 온라인 개설 (CommBank, ANZ, Westpac, NAB 모두 여권으로 가능)" },
       { en: "Set up Wise or Revolut for cheaper AUD transfers", ja: "手数料の安いAUD送金のためにWiseまたはRevolutを設定", zh: "开通Wise或Revolut以便更便宜地转账澳元", ko: "AUD 송금 수수료 절약을 위한 Wise 또는 Revolut 가입" },
       { en: "Bring $500–$1,000 AUD cash for week one", ja: "最初の1週間分として$500–$1,000 AUDの現金を持参", zh: "携带$500–$1,000 AUD现金供第一周使用", ko: "첫 주를 위한 $500–$1,000 AUD 현금 준비" },
-      { en: "Tell your Korean bank your travel dates to avoid fraud blocks", ja: "不正利用による停止を避けるため、韓国の銀行に渡航日程を伝える", zh: "告知韩国银行你的旅行日期，以免被风控冻结", ko: "카드 사용 정지를 피하기 위해 한국 은행에 여행 일정 사전 통보" },
+      { en: "Tell your home bank your travel dates to avoid fraud blocks", ja: "不正利用による停止を避けるため、母国の銀行に渡航日程を伝える", zh: "告知本国银行你的旅行日期，以免被风控冻结", ko: "카드 사용 정지를 피하기 위해 본국 은행에 여행 일정 사전 통보" },
     ],
   },
   {
@@ -84,7 +84,7 @@ const checklists: Checklist[] = [
     items: [
       { en: "Buy an eSIM (Airalo, Holafly, Telstra Travel Pass) or plan to buy a SIM at the airport", ja: "eSIM（Airalo、Holafly、Telstra Travel Pass）を購入するか、空港でSIMを購入する予定に", zh: "购买eSIM（Airalo、Holafly、Telstra Travel Pass），或计划在机场购买SIM卡", ko: "eSIM (Airalo, Holafly, Telstra Travel Pass) 구매 또는 공항에서 SIM 구매 계획" },
       { en: "Install: TripView, Uber, Google Maps, Google Translate, Wise, your bank app", ja: "インストール: TripView、Uber、Google Maps、Google Translate、Wise、銀行アプリ", zh: "安装：TripView、Uber、Google Maps、Google Translate、Wise、银行App", ko: "설치: TripView, Uber, Google Maps, Google Translate, Wise, 은행 앱" },
-      { en: "Enable Korean carrier roaming as a 24h backup", ja: "24時間のバックアップとして韓国キャリアのローミングを有効にする", zh: "启用韩国运营商漫游作为24小时备用方案", ko: "24시간 백업용으로 한국 통신사 로밍 활성화" },
+      { en: "Enable your home carrier's roaming as a 24h backup", ja: "24時間のバックアップとして母国のキャリアのローミングを有効にする", zh: "启用本国运营商漫游作为24小时备用方案", ko: "24시간 백업용으로 본국 통신사 로밍 활성화" },
       { en: "Download offline maps of Sydney", ja: "シドニーのオフライン地図をダウンロード", zh: "下载悉尼离线地图", ko: "시드니 오프라인 지도 다운로드" },
     ],
     link: {

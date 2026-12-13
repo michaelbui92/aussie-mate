@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 // Same artwork as opengraph-image but with Twitter's preferred 2:1 aspect
 // (1200×600 instead of 1200×630) for sharper timeline previews.
 
-export const alt = "AussieGuides — 호주 생활 가이드 (한국어 / English)";
+export const alt = "AussieGuides — travel and living guide (English · 한국어 · 日本語 · 中文)";
 export const size = { width: 1200, height: 600 };
 export const contentType = "image/png";
 

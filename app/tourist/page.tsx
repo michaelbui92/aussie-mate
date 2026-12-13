@@ -140,7 +140,7 @@ const sections: TouristSection[] = [
       { label: "TripView", jaLabel: "TripView", zhLabel: "TripView", koLabel: "TripView", en: "The best dedicated transit app for Sydney (and Melbourne). Shows real-time timetables for trains, buses, ferries, and light rail all in one view. Once you set your regular stops, it becomes indispensable. Free version is excellent, paid version removes ads.", ja: "シドニー（およびメルボルン）に最適な公共交通専用アプリです。電車、バス、フェリー、ライトレールのリアルタイム時刻表を1つの画面で表示します。よく使う停留所を設定すれば、手放せない存在になります。無料版でも十分優れており、有料版は広告がなくなります。", zh: "悉尼（以及墨尔本）最好用的公交专用应用。可在同一界面查看火车、公交、渡轮和轻轨的实时时刻表。设定好你常坐的站点后，它就会变得不可或缺。免费版已很出色，付费版可去除广告。", ko: "시드니(와 멜버른)를 위한 최고의 대중교통 전용 앱입니다. 기차, 버스, 페리, 경전철의 실시간 시간표를 한 화면에 보여줍니다. 무료 버전도 훌륭합니다." },
       { label: "Uber / Ola / DiDi / Taxi", jaLabel: "Uber / Ola / DiDi / Taxi", zhLabel: "Uber / Ola / DiDi / \u51fa\u79df\u8f66", koLabel: "Uber / Ola / DiDi / Taxi", en: "Uber works everywhere in Sydney but can surge badly. Ola and DiDi are cheaper alternatives. Taxis can be hailed on the street or at designated ranks. If using Taxis Combined Service (02 8332 8888), they accept card payments. For airport transfers, compare prices — sometimes a taxi is cheaper than surge Uber.", ja: "Uberはシドニー全域で使えますが、サージ料金が高騰することがあります。OlaとDiDiはより安い選択肢です。タクシーは路上や指定のタクシー乗り場で拾えます。Taxis Combined Service（02 8332 8888）を利用する場合、カード払いに対応しています。空港送迎では料金を比較しましょう — サージ中のUberよりタクシーのほうが安いこともあります。", zh: "Uber 在悉尼随处可用，但高峰加价可能很厉害。Ola 和 DiDi 是更便宜的选择。出租车可以在街上拦，也可以在指定候客点乘坐。如果使用 Taxis Combined Service（02 8332 8888），他们接受刷卡。机场接送要比价——有时出租车比加价的 Uber 还便宜。", ko: "Uber는 어디서나 작동하지만 서지 가격이 나쁠 수 있습니다. Ola와 DiDi가 더 저렴한 대안입니다. 택시는 거리에서 잡거나 지정된 승강장에서 탈 수 있습니다." },
       { label: "X (Twitter)", jaLabel: "X (Twitter)", zhLabel: "X\uff08Twitter\uff09", koLabel: "X (Twitter)", en: "Follow @sydneytrains, @sydneybuses, @ferries_sydney, and @TfNSW for real-time service updates and delays. In bad weather or during events, this is the fastest way to know what is happening. Search hashtags like #SydneyTrains or #SydBus during disruptions.", ja: "@sydneytrains、@sydneybuses、@ferries_sydney、@TfNSWをフォローして、リアルタイムの運行状況や遅延情報を確認しましょう。悪天候やイベント時には最も早く状況を把握できます。運行障害時には#SydneyTrainsや#SydBusなどのハッシュタグで検索してください。", zh: "关注@sydneytrains、@sydneybuses、@ferries_sydney和@TfNSW，获取实时服务更新和延误信息。在恶劣天气或活动期间，这是了解最新情况的最快方式。遇到服务中断时，可搜索#SydneyTrains或#SydBus等话题标签。", ko: "@sydneytrains, @sydneybuses, @ferries_sydney, @TfNSW를 팔로우하여 실시간 서비스 업데이트와 지연 정보를 받으세요. 악천후나 이벤트 중 가장 빠른 정보 소스입니다." },
-      { label: "WhatsApp / KakaoTalk", jaLabel: "WhatsApp / KakaoTalk", zhLabel: "WhatsApp / KakaoTalk", koLabel: "WhatsApp / KakaoTalk", en: "Standard for messaging in Australia is WhatsApp (most locals use it). Korean travellers also widely use KakaoTalk. Both work over Wi-Fi and mobile data. Make sure you have an active Australian SIM with data for maps and messaging.", ja: "オーストラリアでの標準的なメッセージアプリはWhatsAppです（ほとんどの地元の人が使っています）。韓国人旅行者はKakaoTalkも広く利用しています。どちらもWi-Fiとモバイルデータで使えます。地図とメッセージングのために、データ通信に対応したオーストラリアのSIMを必ず用意しましょう。", zh: "澳大利亚最常用的通讯应用是WhatsApp（大多数本地人都用它）。韩国旅客也广泛使用KakaoTalk。两者都可以通过Wi-Fi和移动数据使用。请确保你有一张带有流量的澳大利亚SIM卡，方便使用地图和通讯。", ko: "호주의 표준 메시징 앱은 WhatsApp입니다. 한국 여행자는 KakaoTalk도 널리 사용합니다. 지도와 메시징을 위해 호주 데이터 SIM이 있는지 확인하세요." },
+      { label: "WhatsApp / KakaoTalk", jaLabel: "WhatsApp / KakaoTalk", zhLabel: "WhatsApp / KakaoTalk", koLabel: "WhatsApp / KakaoTalk", en: "Standard for messaging in Australia is WhatsApp (most locals use it). Many Korean, Chinese and Vietnamese travellers also use KakaoTalk, WeChat and Zalo. Both work over Wi-Fi and mobile data. Make sure you have an active Australian SIM with data for maps and messaging.", ja: "オーストラリアでの標準的なメッセージアプリはWhatsAppです（ほとんどの地元の人が使っています）。韓国人旅行者はKakaoTalkも広く利用しています。どちらもWi-Fiとモバイルデータで使えます。地図とメッセージングのために、データ通信に対応したオーストラリアのSIMを必ず用意しましょう。", zh: "澳大利亚最常用的通讯应用是WhatsApp（大多数本地人都用它）。韩国旅客也广泛使用KakaoTalk。两者都可以通过Wi-Fi和移动数据使用。请确保你有一张带有流量的澳大利亚SIM卡，方便使用地图和通讯。", ko: "호주의 표준 메시징 앱은 WhatsApp입니다. 한국 여행자는 KakaoTalk도 널리 사용합니다. 지도와 메시징을 위해 호주 데이터 SIM이 있는지 확인하세요." },
     ],
   },
 ];
@@ -165,10 +165,10 @@ export default async function TouristPage() {
             <Zh>悉尼旅游指南</Zh><Ko>시드니 관광 가이드</Ko>
           </h1>
           <p className="text-stone-300 max-w-lg leading-relaxed">
-            <En translated>All the know-how you need for visiting Sydney as a Korean traveller.</En>
-            <Ja>韓国の旅行者がシドニーを訪れる際に必要なノウハウをすべて。</Ja>
+            <En translated>All the know-how you need for visiting Sydney as a first-time traveller.</En>
+            <Ja>シドニーを初めて訪れる人のためのノウハウをすべて。</Ja>
             <Zh>作为韩国旅客游览悉尼所需的全部实用知识。</Zh>
-            <Ko>한국 여행자가 시드니를 방문할 때 필요한 모든 정보입니다.</Ko>
+            <Ko>시드니를 처음 방문할 때 필요한 모든 정보입니다.</Ko>
           </p>
         </div>
       </header>
@@ -395,7 +395,7 @@ export default async function TouristPage() {
             <Ko>도착 전에 저장해 두세요.</Ko>
           </h2>
           <p className="text-stone-300 text-sm leading-relaxed mb-5 max-w-2xl">
-            <En translated>000 is the main emergency number (police, fire, ambulance). For non-urgent police matters call 131 444. For consular help, the Korean Consulate in Sydney is open weekdays.</En>
+            <En translated>000 is the main emergency number (police, fire, ambulance). For non-urgent police matters call 131 444. For consular help, your country's consulate or embassy in Sydney is usually open weekdays.</En>
             <Ja>000は主要な緊急番号です（警察、消防、救急）。緊急性のない警察案件は131 444にお電話ください。領事に関する支援については、シドニーの韓国領事館が平日に開いています。</Ja>
             <Zh>000是主要紧急电话（警察、消防、救护）。非紧急的警务事项请拨打131 444。如需领事协助，悉尼的韩国领事馆在工作日开放。</Zh>
             <Ko>000은 주요 응급 번호입니다(경찰, 소방, 구급). 비응급 경찰 사항은 131 444로 전화하세요. 영사관 도움이 필요하면 시드니 주한 한국 영사관에 평일 동안 연락하세요.</Ko>
@@ -419,7 +419,7 @@ export default async function TouristPage() {
                 {
                   q: { en: "Do I need a visa to visit Australia?", ja: "オーストラリアを訪れるのにビザは必要ですか？", zh: "去澳大利亚旅游需要签证吗？", ko: "호주 방문에 비자가 필요한가요?" },
                   a: {
-                    en: "Almost always. Most passport holders — Korean, American, British, European, most others — need an ETA, eVisitor, or visitor visa before flying. Apply online before you book flights.", ja: "ほとんどの場合必要です。韓国、アメリカ、イギリス、ヨーロッパなど大半の国籍のパスポート保持者は、搭乗前にETA、eVisitor、または観光ビザが必要です。航空券を予約する前にオンラインで申請しましょう。", zh: "几乎总是需要。大多数护照持有者——韩国、美国、英国、欧洲以及大多数其他国籍——在登机前都需要ETA、eVisitor或旅游签证。请在预订机票之前在线申请。",
+                    en: "Almost always. Most passport holders — American, British, European, Korean, and most others — need an ETA, eVisitor, or visitor visa before flying. Apply online before you book flights.", ja: "ほとんどの場合必要です。韓国、アメリカ、イギリス、ヨーロッパなど大半の国籍のパスポート保持者は、搭乗前にETA、eVisitor、または観光ビザが必要です。航空券を予約する前にオンラインで申請しましょう。", zh: "几乎总是需要。大多数护照持有者——韩国、美国、英国、欧洲以及大多数其他国籍——在登机前都需要ETA、eVisitor或旅游签证。请在预订机票之前在线申请。",
                     ko: "네, 한국 여행자는 비행기 탑승 전 ETA, eVisitor 또는 방문 비자가 필요합니다.",
                   },
                 },
