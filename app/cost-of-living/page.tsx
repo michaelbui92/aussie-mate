@@ -49,7 +49,7 @@ const categories = [
       { en: "Single bus trip (inner city, under 3km)", ja: "バス1回（市内、3km未満）", zh: "单程公交（市中心，3公里以内）", ko: "버스 1회 (시내, 3km 미만)", cost: "$3.30 peak (Mon–Thu) / $2.31 off-peak" },
       { en: "Light rail trip (3–8km, e.g. Central to Randwick)", ja: "ライトレール1回（3〜8km、Central〜Randwickなど）", zh: "轻轨单程（3至8公里，如Central到Randwick）", ko: "경전철 1회 (3~8km, 예: Central → Randwick)", cost: "$4.49 peak (Mon–Thu) / $3.14 off-peak" },
       { en: "Uber (CBD to Airport)", ja: "Uber（CBD〜空港）", zh: "Uber（CBD到机场）", ko: "Uber (CBD → 공항)", cost: "$45–$65" },
-      { en: "Petrol (per litre)", ja: "ガソリン（1リットルあたり）", zh: "汽油（每升）", ko: "휘발유 (리터당)", cost: "~$2.30" },
+      { en: "Petrol (per litre)", ja: "ガソリン（1リットルあたり）", zh: "汽油（每升）", ko: "휘발유 (리터당)", cost: "~$1.90 (Sydney avg, 9 Dec 2026)" },
     ],
   },
   {
