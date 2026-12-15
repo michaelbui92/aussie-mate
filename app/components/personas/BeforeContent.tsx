@@ -184,16 +184,18 @@ export default function BeforeContent() {
       {checklists.map((section, sIdx) => (
         <section key={section.id} className="mb-10">
           <div className="flex items-baseline gap-3 mb-2">
-            <span className="font-mono text-xs text-stone-500 dark:text-stone-500">
+            <span className="rounded-full bg-sky-50 px-2 py-0.5 font-mono text-xs font-semibold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
               0{sIdx + 1}
             </span>
             <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100 leading-tight">
+              <En>{section.titleEn}</En>
               <Ja>{section.titleJa ?? section.titleEn}</Ja>
               <Zh>{section.titleZh ?? section.titleEn}</Zh>
               <Ko>{section.titleKo}</Ko>
             </h2>
           </div>
           <p className="text-stone-500 dark:text-stone-400 text-sm leading-relaxed mb-5 max-w-2xl">
+            <En>{section.subtitleEn}</En>
             <Ja>{section.subtitleJa ?? section.subtitleEn}</Ja>
             <Zh>{section.subtitleZh ?? section.subtitleEn}</Zh>
             <Ko>{section.subtitleKo}</Ko>
@@ -203,7 +205,7 @@ export default function BeforeContent() {
             {section.items.map((item, i) => (
               <li
                 key={item.en}
-                className={`reveal reveal-delay-${(i % 5) + 1} flex items-start gap-3 p-4 rounded-2xl bg-white dark:bg-dark-surface border border-stone-200/60 dark:border-dark-border hover:border-sky-500/30 transition-colors`}
+                className={`reveal reveal-delay-${(i % 5) + 1} flex items-start gap-3 p-4 rounded-2xl bg-stone-50/80 dark:bg-dark-surface border border-stone-200/70 dark:border-dark-border hover:border-sky-400/50 hover:bg-white dark:hover:bg-dark-surface transition-colors`}
               >
                 <span className="text-sm md:text-base text-stone-700 dark:text-stone-300 leading-snug pl-1">
                   <En translated>{item.en}</En>
