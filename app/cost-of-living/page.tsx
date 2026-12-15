@@ -66,7 +66,7 @@ const categories = [
       { en: "Rice (2kg)", ja: "米（2kg）", zh: "大米（2公斤）", ko: "쌀 (2kg)", cost: "$6–$10" },
       { en: "Dining out (cafe brunch)", ja: "外食（カフェのブランチ）", zh: "外出就餐（咖啡馆早午餐）", ko: "카페 브런치", cost: "$20–$30" },
       { en: "Dining out (restaurant dinner)", ja: "外食（レストランのディナー）", zh: "外出就餐（餐厅晚餐）", ko: "레스토랑 저녁", cost: "$35–$65" },
-      { en: "Korean restaurant (bibimbap)", ja: "韓国料理店（ビビンバ）", zh: "韩式餐厅（石锅拌饭）", ko: "한식당 (비빔밥)", cost: "$18–$25" },
+      { en: "Casual restaurant meal (rice or noodle dish)", ja: "カジュアルなレストラン（ご飯・麺料理）", zh: "普通餐厅一顿（米饭或面食）", ko: "일반 식당 한 끼 (밥·면 요리)", cost: "$18–$25" },
       { en: "Takeaway coffee", ja: "テイクアウトのコーヒー", zh: "外带咖啡", ko: "테이크아웃 커피", cost: "$4.50–$6" },
     ],
   },
@@ -174,7 +174,7 @@ export default function CostOfLivingPage() {
           <Ko>절약 팁</Ko>
         </h2>
         <ul className="space-y-2 text-sm text-stone-600 dark:text-stone-400">
-          <li><En translated>Korean grocery stores (Strathfield, Eastwood, Campsie) have cheaper Asian ingredients</En><Ja>韓国系スーパー（Strathfield、Eastwood、Campsie）ならアジア食材が安い</Ja><Zh>韩国超市（Strathfield、Eastwood、Campsie）的亚洲食材更便宜</Zh><Ko>한인 마트 (Strathfield, Eastwood, Campsie)에서 아시안 식품이 저렴합니다</Ko></li>
+          <li><En translated>Asian grocery stores (Strathfield, Eastwood, Campsie) have cheaper ingredients</En><Ja>アジア系スーパー（Strathfield、Eastwood、Campsie）なら食材が安い</Ja><Zh>亚洲超市（Strathfield、Eastwood、Campsie）的食材更便宜</Zh><Ko>아시안 마트 (Strathfield, Eastwood, Campsie)에서 식료품이 저렴합니다</Ko></li>
           <li><En translated>Share housing is the biggest cost saver — save $200+/week vs living alone</En><Ja>シェアハウスが最大の節約 — 一人暮らしより週$200以上節約</Ja><Zh>合租是最省钱的——比独居每周省$200以上</Zh><Ko>쉐어하우스가 가장 큰 절약 — 혼자 살 때보다 주당 $200+ 절약</Ko></li>
           <li><En translated>Buy second-hand furniture on Facebook Marketplace or Gumtree</En><Ja>家具はFacebook MarketplaceやGumtreeで中古を買う</Ja><Zh>在Facebook Marketplace或Gumtree买二手家具</Zh><Ko>가구는 Facebook Marketplace나 Gumtree에서 중고로 구매하세요</Ko></li>
         </ul>

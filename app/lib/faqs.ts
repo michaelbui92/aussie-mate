@@ -16,7 +16,7 @@ export const faqs: FaqItem[] = [
     q: { en: "Do I need a visa to visit Australia?", ja: "オーストラリアを訪れるのにビザは必要ですか？", zh: "去澳大利亚旅游需要签证吗？", ko: "호주 방문에 비자가 필요한가요?" },
     a: {
       en: "Almost always, yes. Australia requires most passport holders to have a visa — only New Zealand citizens enter visa-free. The easiest starting point for a short trip is the ETA (subclass 601), which you can apply for online in minutes and is valid for 12 months with stays up to 3 months per visit. Eligibility and fees depend on your passport — whether you're visiting from Korea, the US, the UK, Europe, or anywhere else, the same rule applies: check your specific case on homeaffairs.gov.au before you book flights. Longer stays, work, and study each have their own subclasses — the visa guide walks through the main five.", ja: "ほぼ必ず必要です。オーストラリアはほとんどどのパスポート保有者にビザを求めています — ビザなしで入国できるのはニュージーランド国民だけです。短期旅行で最も簡単な出発点はETA（サブクラス601）で、オンラインで数分で申請でき、12か月有効で1回の訪問につき最大3か月滞在できます。資格と料金はパスポートによって異なります — 韓国、米国、英国、ヨーロッパ、その他どこからの訪問でも同じルールが適用されます：航空券を予約する前にhomeaffairs.gov.auで自分のケースを確認しましょう。長期滞在、就労、留学にはそれぞれ独自のサブクラスがあります — ビザガイドで主要な5つを解説しています。", zh: "几乎总是需要的。澳大利亚要求大多数护照持有人持签证——只有新西兰公民可免签入境。短期旅行最简单的起点是ETA（601子类），可以在线几分钟内申请，有效期12个月，每次访问最多停留3个月。资格和费用取决于你的护照——无论你来自韩国、美国、英国、欧洲还是其他地方，规则都一样：订机票前先在homeaffairs.gov.au上查询你的具体情况。长期停留、工作和留学各有自己的子类——签证指南会介绍主要的五种。",
-      ko: "네, 거의 확실히 필요합니다. 한국 여권 소지자는 호주 비자가 필요합니다. Tourist visa (ETA subclass 601)가 가장 간단 — 온라인으로 몇 분 만에 신청 가능, 12개월 유효, 1회 방문 시 최대 3개월 체류. 워킹 홀리데이 비자(subclass 417)는 eligibility가 되면 가능. homeaffairs.gov.au에서 확인하세요.",
+      ko: "네, 거의 확실히 필요합니다. 호주는 대부분의 여권 소지자에게 비자를 요구합니다. Tourist visa (ETA subclass 601)가 가장 간단 — 온라인으로 몇 분 만에 신청 가능, 12개월 유효, 1회 방문 시 최대 3개월 체류. 워킹 홀리데이 비자(subclass 417)는 eligibility가 되면 가능. homeaffairs.gov.au에서 확인하세요.",
     },
   },
   {
@@ -57,8 +57,8 @@ export const faqs: FaqItem[] = [
   {
     q: { en: "Can I drive with my overseas licence?", ja: "海外の免許で運転できますか？", zh: "我可以用海外驾照开车吗？", ko: "해외 면허로 호주에서 운전할 수 있나요?" },
     a: {
-      en: "Yes, for up to 3 months. After that, you need an Australian licence. Bring your licence and an official translation (from an NAATI-accredited translator) — or an International Driving Permit. Note: Australia drives on the LEFT. This is the opposite of Korea. Many drivers find this the hardest adjustment.", ja: "はい、最長3か月まで可能です。その後はオーストラリアの免許が必要です。韓国の免許と公的な翻訳文（NAATI認定の翻訳者によるもの）、または国際運転免許証を持参してください。注意：オーストラリアは左側通行です。これは韓国とは逆です。多くの運転者がこれが最も大変な適応だと言います。", zh: "可以，最长3个月。之后你需要澳大利亚驾照。带上你的韩国驾照和官方翻译件（由NAATI认证的译者翻译）——或国际驾照。注意：澳大利亚靠左行驶。这与韩国相反。许多司机觉得这是最难适应的一点。",
-      ko: "네, 최대 3개월까지 가능합니다. 그 이후에는 호주 면허가 필요합니다. 한국 면허와 공식 번역본(NAATI 인정 번역사) 또는 국제운전면허증을 지참하세요. 참고: 호주는좌측통행입니다. 한국과 정반대입니다. 많은 운전자들이 이것이 가장 힘든 적응이라고 합니다.",
+      en: "Yes, for up to 3 months. After that, you need an Australian licence. Bring your licence and an official translation (from an NAATI-accredited translator) — or an International Driving Permit. Note: Australia drives on the LEFT. If you are used to driving on the right, this is the adjustment most new drivers find hardest.", ja: "はい、最長3か月まで可能です。その後はオーストラリアの免許が必要です。母国の免許と公的な翻訳文（NAATI認定の翻訳者によるもの）、または国際運転免許証を持参してください。注意：オーストラリアは左側通行です。右側通行に慣れている人にとって最大の違いです。多くの運転者がこれが最も大変な適応だと言います。", zh: "可以，最长3个月。之后你需要澳大利亚驾照。带上你的本国驾照和官方翻译件（由NAATI认证的译者翻译）——或国际驾照。注意：澳大利亚靠左行驶。如果你习惯靠右行驶，这是最难适应的一点。许多司机觉得这是最难适应的一点。",
+      ko: "네, 최대 3개월까지 가능합니다. 그 이후에는 호주 면허가 필요합니다. 본국 면허와 공식 번역본(NAATI 인정 번역사) 또는 국제운전면허증을 지참하세요. 참고: 호주는 좌측통행입니다. 오른쪽 통행에 익숙하다면 이 부분이 가장 큰 차이입니다.",
     },
   },
   {
@@ -78,8 +78,8 @@ export const faqs: FaqItem[] = [
   {
     q: { en: "How do I meet people in Australia?", ja: "オーストラリアではどうやって人と出会いますか？", zh: "在澳大利亚怎么结识朋友？", ko: "호주에서 어떻게 친구를 사귀나요?" },
     a: {
-      en: "Australians are generally friendly but making deep friendships takes time — showing up consistently is key. Common paths: language exchange groups (Meetup.com, Facebook groups), sports clubs (AFL, soccer, hiking groups), Korean community groups (churches, Korean restaurants, Korean Australian associations), and at work. Australian friendships often form around shared activities rather than purely social settings.", ja: "オーストラリア人は一般的に友好的ですが、深い友情を築くには時間がかかります — 継続的に顔を出すことが鍵です。よくある方法：言語交換グループ（Meetup.com、Facebookグループ）、スポーツクラブ（AFL、サッカー、ハイキング）、韓国人コミュニティ（教会、韓国料理店、韓豪協会）、そして職場。オーストラリアでの友情は、純粋な社交の場よりも共通の活動を中心に形成されることが多いです。", zh: "澳大利亚人总体友好，但建立深厚友谊需要时间——持续出现是关键。常见途径：语言交换小组（Meetup.com、Facebook群组）、体育俱乐部（AFL、足球、徒步）、韩国人社区（教会、韩国餐厅、韩裔澳大利亚人协会）以及工作场所。澳大利亚人的友谊往往围绕共同活动，而非纯粹的社交场合建立。",
-      ko: "호주 사람들은 일반적으로 친절하지만 깊은 우정은 시간이 필요합니다 — 꾸준히 나타나는 것이 핵심. 일반적인 방법: 언어교환 모임(Meetup.com, Facebook 그룹), 스포츠 동호회(AFL, 축구, 하이킹), 한국인 커뮤니티(교회, 한국식당, 한인협회), 직장. 호주인 친구 관계는 순수한 사교보다 공유 활동 중심으로 형성되는 경향이 있습니다.",
+      en: "Australians are generally friendly but making deep friendships takes time — showing up consistently is key. Common paths: language exchange groups (Meetup.com, Facebook groups), sports clubs (AFL, soccer, hiking groups), community groups (churches, cultural associations, restaurants from home), and at work. Australian friendships often form around shared activities rather than purely social settings.", ja: "オーストラリア人は一般的に友好的ですが、深い友情を築くには時間がかかります — 継続的に顔を出すことが鍵です。よくある方法：言語交換グループ（Meetup.com、Facebookグループ）、スポーツクラブ（AFL、サッカー、ハイキング）、コミュニティ（教会、文化団体、母国の料理店）、そして職場。オーストラリアでの友情は、純粋な社交の場よりも共通の活動を中心に形成されることが多いです。", zh: "澳大利亚人总体友好，但建立深厚友谊需要时间——持续出现是关键。常见途径：语言交换小组（Meetup.com、Facebook群组）、体育俱乐部（AFL、足球、徒步）、社区团体（教会、文化协会、本国风味的餐厅）以及工作场所。澳大利亚人的友谊往往围绕共同活动，而非纯粹的社交场合建立。",
+      ko: "호주 사람들은 일반적으로 친절하지만 깊은 우정은 시간이 필요합니다 — 꾸준히 나타나는 것이 핵심. 일반적인 방법: 언어교환 모임(Meetup.com, Facebook 그룹), 스포츠 동호회(AFL, 축구, 하이킹), 커뮤니티(교회, 문화 단체, 본국 음식점), 직장. 호주인 친구 관계는 순수한 사교보다 공유 활동 중심으로 형성되는 경향이 있습니다.",
     },
   },
 ];
