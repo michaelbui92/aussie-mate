@@ -86,12 +86,14 @@ export default function ExperiencesPage() {
                   <Zh>体验</Zh><Ko>경험</Ko>
                 </p>
                 <h2 className="font-serif text-3xl md:text-4xl mb-2 leading-tight">
-                  <Ja>{t.jaTitle ?? t.title}</Ja>
+                  <En>{t.title}</En>
+                <Ja>{t.jaTitle ?? t.title}</Ja>
                   <Zh>{t.zhTitle ?? t.title}</Zh>
                   <Ko>{t.koTitle}</Ko>
                 </h2>
                 <p className="text-white/80 text-sm leading-relaxed max-w-md">
-                  <Ja>{t.jaBlurb ?? t.blurb}</Ja>
+                  <En>{t.blurb}</En>
+              <Ja>{t.jaBlurb ?? t.blurb}</Ja>
                   <Zh>{t.zhBlurb ?? t.blurb}</Zh>
                   <Ko>{t.koBlurb}</Ko>
                 </p>

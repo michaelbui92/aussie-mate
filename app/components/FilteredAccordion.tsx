@@ -155,6 +155,7 @@ export default function FilteredAccordion({
               {isOpen && (
                 <div className="px-5 md:px-6 pb-5 border-t border-stone-200/60 dark:border-dark-border pt-5 space-y-4">
                   <p className="text-sm md:text-base text-stone-600 dark:text-stone-400 leading-relaxed">
+                    <En>{dest.desc}</En>
                     <Ja>{dest.jaDesc ?? dest.desc}</Ja>
                     <Zh>{dest.zhDesc ?? dest.desc}</Zh>
                     <Ko>{dest.koDesc}</Ko>
@@ -187,7 +188,8 @@ export default function FilteredAccordion({
                         <Zh>如何前往</Zh><Ko>가는 방법</Ko>
                       </p>
                       <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
-                        <Ja>{dest.jaTransport ?? dest.transport}</Ja>
+                        <En>{dest.transport}</En>
+                      <Ja>{dest.jaTransport ?? dest.transport}</Ja>
                         <Zh>{dest.zhTransport ?? dest.transport}</Zh>
                         <Ko>{dest.koTransport}</Ko>
                       </p>
@@ -199,7 +201,8 @@ export default function FilteredAccordion({
                         <Zh>最佳游览时间</Zh><Ko>방문 최적기</Ko>
                       </p>
                       <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
-                        <Ja>{dest.jaBestTime ?? dest.bestTime}</Ja>
+                        <En>{dest.bestTime}</En>
+                      <Ja>{dest.jaBestTime ?? dest.bestTime}</Ja>
                         <Zh>{dest.zhBestTime ?? dest.bestTime}</Zh>
                         <Ko>{dest.koBestTime}</Ko>
                       </p>

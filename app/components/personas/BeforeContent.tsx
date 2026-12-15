@@ -151,12 +151,12 @@ export default function BeforeContent() {
           <Zh>抵达前</Zh>
           <Ko>출발 전</Ko>
         </p>
-        <h1 className="font-serif text-3xl md:text-4xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
+        <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
           <En translated>You&apos;re moving to a new country. That&apos;s a big deal.</En>
           <Ja>新しい国へ引っ越すんですね。大したことです。</Ja>
           <Zh>你要搬去一个新国家了。这可是件大事。</Zh>
           <Ko>새로운 나라로 떠나시는 거네요. 대단한 일이에요.</Ko>
-        </h1>
+        </h2>
         <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-lg max-w-2xl">
           <En translated>
             Most of the expensive mistakes happen in the 4–6 weeks before

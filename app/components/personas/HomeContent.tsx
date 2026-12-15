@@ -20,12 +20,12 @@ export default function HomeContent() {
           <Zh>长期停留</Zh>
           <Ko>장기 체류</Ko>
         </p>
-        <h1 className="font-serif text-3xl md:text-4xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
+        <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
           <En translated>You&apos;re past the hard part. Make the most of this.</En>
           <Ja>一番大変な時期は過ぎました。ここからを存分に楽しみましょう。</Ja>
           <Zh>最难的阶段已经过去了。好好把握接下来的时光吧。</Zh>
           <Ko>제일 어려운 시기는 지났어요. 이제 진짜 즐겨볼 시간입니다.</Ko>
-        </h1>
+        </h2>
         <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-lg max-w-2xl">
           <En translated>
             You&apos;ve got a flat, a job, an Opal card that actually works. The question shifts — not how to survive, but how to actually live here. Travel the country, push your English, find your people. The years go faster than you think.
@@ -109,7 +109,8 @@ export default function HomeContent() {
                 <Ko>{w.ko}</Ko>
               </h3>
               <p className="text-stone-600 dark:text-stone-400 text-xs leading-relaxed">
-                <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
+                <En>{w.blurbEn}</En>
+                    <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
                 <Zh>{w.blurbZh ?? w.blurbEn}</Zh>
                 <Ko>{w.blurbKo}</Ko>
               </p>
@@ -492,7 +493,8 @@ export default function HomeContent() {
                 <Ko>{w.ko}</Ko>
               </h3>
               <p className="text-stone-600 dark:text-stone-400 text-xs leading-relaxed">
-                <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
+                <En>{w.blurbEn}</En>
+                    <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
                 <Zh>{w.blurbZh ?? w.blurbEn}</Zh>
                 <Ko>{w.blurbKo}</Ko>
               </p>

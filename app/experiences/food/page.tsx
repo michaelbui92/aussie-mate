@@ -216,7 +216,8 @@ export default async function SydneyFoodGuide() {
               {/* Text */}
               <div className="lg:col-span-3 order-1 lg:order-2">
                 <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-2">
-                  <Ja>{hood.labelJa ?? hood.labelEn}</Ja>
+                  <En>{hood.labelEn}</En>
+                      <Ja>{hood.labelJa ?? hood.labelEn}</Ja>
                   <Zh>{hood.labelZh ?? hood.labelEn}</Zh>
                   <Ko>{hood.labelKo}</Ko>
                 </p>

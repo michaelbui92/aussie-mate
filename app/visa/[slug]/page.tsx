@@ -56,7 +56,8 @@ function Section({
   return (
     <section className="reveal">
       <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-500 mb-4">
-        <Ja>{eyebrowJa ?? eyebrowEn}</Ja>
+        <En>{eyebrowEn}</En>
+              <Ja>{eyebrowJa ?? eyebrowEn}</Ja>
         <Zh>{eyebrowZh ?? eyebrowEn}</Zh>
         <Ko>{eyebrowKo}</Ko>
       </p>

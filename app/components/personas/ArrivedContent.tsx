@@ -15,12 +15,12 @@ export default function ArrivedContent() {
           <Zh>第一个月</Zh>
           <Ko>첫 한 달</Ko>
         </p>
-        <h1 className="font-serif text-3xl md:text-4xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
+        <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100 mb-4 leading-tight">
           <En translated>You made it. Take a breath — then read this.</En>
           <Ja>到着しましたね。ひと息ついてから、これを読んでください。</Ja>
           <Zh>你到啦。先喘口气 — 然后读读这个。</Zh>
           <Ko>도착하셨네요. 한숨 돌리시고 — 천천히 읽어보세요.</Ko>
-        </h1>
+        </h2>
         <p className="text-stone-600 dark:text-stone-400 leading-relaxed text-lg max-w-2xl">
           <En translated>
             The first few weeks in Australia are overwhelming — new city,
@@ -173,7 +173,8 @@ export default function ArrivedContent() {
                 <Ko>{w.ko}</Ko>
               </h3>
               <p className="text-stone-600 dark:text-stone-400 text-xs leading-relaxed">
-                <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
+                <En>{w.blurbEn}</En>
+                    <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
                 <Zh>{w.blurbZh ?? w.blurbEn}</Zh>
                 <Ko>{w.blurbKo}</Ko>
               </p>
@@ -400,7 +401,8 @@ export default function ArrivedContent() {
                 <Ko>{w.ko}</Ko>
               </h3>
               <p className="text-stone-600 dark:text-stone-400 text-xs leading-relaxed">
-                <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
+                <En>{w.blurbEn}</En>
+                    <Ja>{w.blurbJa ?? w.blurbEn}</Ja>
                 <Zh>{w.blurbZh ?? w.blurbEn}</Zh>
                 <Ko>{w.blurbKo}</Ko>
               </p>
