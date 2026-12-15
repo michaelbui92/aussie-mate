@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import {En, Ja, Ko, Zh} from "@/components/LangBlocks";
 import { visas, getVisa } from "../data";
 import { seoFor, fitTitle, fitDescription, faqLdJson } from "@/lib/seo";
+import { visaDescription } from "../../lib/page-meta";
 
 export async function generateStaticParams() {
   return visas.map((v) => ({ slug: v.slug }));
@@ -36,7 +37,8 @@ export async function generateMetadata({
     title: fitTitle(`${pickLocale(locale, v.name)} | AussieGuides`),
     // A tagline is written for a card, not a result: one ran to 228 characters, so it is
     // capped to the length a search result actually shows.
-    description: fitDescription(pickLocale(locale, v.tagline)),
+    // Longer per-locale copy where we have it; the tagline is a card line, short for a result.
+    description: fitDescription(visaDescription(slug, locale) ?? pickLocale(locale, v.tagline)),
   };
 }
 
