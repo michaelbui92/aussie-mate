@@ -157,7 +157,7 @@ export default async function TransportPage() {
             <Zh>交通出行</Zh>
             <Ko>시드니 교통</Ko>
           </h1>
-        <FactCheckNote checked="30 November 2026" />
+        <FactCheckNote path="/transport" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>Opal cards, trains, buses, ferries — Sydney's transport, decoded.</En>
             <Ja>Opal カード、電車、バス、フェリー — シドニーの交通をわかりやすく解説。</Ja>

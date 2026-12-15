@@ -14,6 +14,7 @@ import EditorialSection, {
 import { Briefcase2, Building, Building2, Clipboard, DollarSign, ReceiptAlt } from "@/components/Icons";
 import { articleLdJson, seoFor, withSeo, faqLdJson } from "@/lib/seo";
 import RelatedContent from "@/components/RelatedContent";
+import FactCheckNote from "@/components/FactCheckNote";
 
 export async function generateMetadata(): Promise<Metadata> {
   // Per request, so the tab title and the search-result headline are in the reader's
@@ -195,7 +196,8 @@ export default async function FinancePage() {
       </header>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
-        
+        <FactCheckNote path="/finance" />
+
         <div className="space-y-12">
           {sections.map((section, i) => (
             <EditorialSection key={section.id} data={section} index={i} />

@@ -257,7 +257,7 @@ export default async function ApartmentPage() {
             <Zh>租房指南</Zh>
             <Ko>임대 가이드</Ko>
           </h1>
-        <FactCheckNote checked="30 November 2026" />
+        <FactCheckNote path="/apartment" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>Renting in NSW — your rights, your money, your home. A practical guide from search to signature.</En>
             <Ja>NSWでの賃貸 — あなたの権利、あなたのお金、あなたの家。物件探しから契約署名までの実践ガイド。</Ja>

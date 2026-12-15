@@ -328,7 +328,7 @@ export default function StudyPage() {
             <Zh>在澳大利亚留学</Zh>
             <Ko>호주에서 공부하기</Ko>
           </h1>
-        <FactCheckNote checked="30 November 2026" />
+        <FactCheckNote path="/study" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>University life, academic culture, and grades in Australia.</En>
             <Ja>オーストラリアの大学生活、学問文化、成績。</Ja>

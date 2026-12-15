@@ -116,7 +116,7 @@ export default function CostOfLivingPage() {
           <Zh>悉尼生活成本——2026</Zh>
           <Ko>시드니 생활비 — 2026</Ko>
         </h1>
-        <FactCheckNote checked="13 December 2026" />
+        <FactCheckNote path="/cost-of-living" />
         <p className="text-sm text-stone-600 dark:text-stone-400 max-w-2xl mx-auto">
           <En translated>Median asking rent in Sydney is $780 a week for a unit and $835 for a house (Domain, September 2026 quarter). For anything inner-city or near a station, budget the top of the range.</En>
           <Ja>シドニーの週家賃中央値はユニット$780、一軒家$835です（Domain、2026年9月四半期）。市内中心部や駅前に近い物件は、レンジの上限で見積もってください。</Ja>

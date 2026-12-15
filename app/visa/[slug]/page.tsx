@@ -7,6 +7,7 @@ import {En, Ja, Ko, Zh} from "@/components/LangBlocks";
 import { visas, getVisa } from "../data";
 import { seoFor, fitTitle, fitDescription, faqLdJson } from "@/lib/seo";
 import { visaDescription } from "../../lib/page-meta";
+import FactCheckNote from "@/components/FactCheckNote";
 
 export async function generateStaticParams() {
   return visas.map((v) => ({ slug: v.slug }));
@@ -111,6 +112,8 @@ export default async function VisaPage({
       </section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+        {/* Fees, income thresholds and stay lengths below all move — show the date. */}
+        <FactCheckNote path={`/visa/${slug}`} />
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-10">
           {/* Main content */}
           <div className="lg:col-span-2 space-y-10">

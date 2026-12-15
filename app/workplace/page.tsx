@@ -156,7 +156,7 @@ export default function WorkplacePage() {
             <Zh>在澳大利亚工作</Zh>
             <Ko>호주에서 일하기</Ko>
           </h1>
-        <FactCheckNote checked="30 November 2026" />
+        <FactCheckNote path="/workplace" />
           <p className="text-stone-300 max-w-lg leading-relaxed">
             <En translated>Culture, pay, and your rights — what makes Aussie workplaces work.</En>
             <Ja>文化、給与、そしてあなたの権利 — オーストラリアの職場を成り立たせているもの。</Ja>
