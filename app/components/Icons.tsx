@@ -146,6 +146,17 @@ export const Receipt = wrap(
 
 // ── Transport ────────────────────────────────────────────────
 
+export const Bike = wrap(
+  <>
+    <circle cx="5.5" cy="17.5" r="3.5" />
+    <circle cx="18.5" cy="17.5" r="3.5" />
+    <path d="M5.5 17.5 9 11h5l-2.5 6.5" />
+    <path d="M12 11 9.5 6H7" />
+    <path d="M14 11h4l1.5 4" />
+    <path d="M11 6h3" />
+  </>
+);
+
 export const Bus = wrap(
   <>
     <path d="M8 6v6" />
@@ -754,7 +765,7 @@ export const Icons = {
   ArrowRight, ArrowLeft, ChevronDown, ChevronRight, Check, X,
   Book, Globe, Star, Info, HelpCircle, ExternalLink, Link,
   Wallet, DollarSign, CreditCard, Receipt,
-  Bus, Train, Car, MapPin, Navigation,
+  Bus, Train, Car, Bike, MapPin, Navigation,
   Briefcase, Users, GraduationCap,
   Home, Building,
   Heart, Phone, Shield,

@@ -72,7 +72,7 @@ export default function VisaHub() {
               short trip to permanent residency. Every visa below is valid
               for many nationalities; if you are checking on behalf of a
               specific passport, confirm your eligibility on the Home Affairs
-              tool linked below. Plain English, with 한국어, 日本語 and 中文 alongside.
+              tool linked below.
             </En>
             <Ja>オーストラリアでの滞在を計画する際に、訪問者、留学生、就労者、パートナーが
               最もよく遭遇する5つのビザサブクラス — 短期旅行から
@@ -204,7 +204,7 @@ export default function VisaHub() {
         </p>
 
         <div className="overflow-x-auto rounded-2xl border border-stone-200/60 dark:border-dark-border bg-white dark:bg-dark-surface shadow-sm">
-          <table className="w-full text-sm">
+          <table className="w-full min-w-[760px] text-sm">
             <thead className="bg-stone-100 dark:bg-stone-800/50 text-stone-600 dark:text-stone-300">
               <tr>
                 <th className="text-left px-4 py-3 font-medium">
@@ -277,7 +277,7 @@ export default function VisaHub() {
                     <Zh>{pickLocale("zh", v.workRights)}</Zh>
                     <Ko>{v.workRights.ko}</Ko>
                   </td>
-                  <td className="px-4 py-3 align-top text-stone-700 dark:text-stone-300 whitespace-nowrap">
+                  <td className="whitespace-nowrap px-4 py-3 align-top text-stone-700 dark:text-stone-300">
                     <En translated>{v.cost.en}</En>
                     <Ja>{pickLocale("ja", v.cost)}</Ja>
                     <Zh>{pickLocale("zh", v.cost)}</Zh>

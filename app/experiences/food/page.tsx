@@ -133,7 +133,7 @@ const tips = [
   { en: "Book for dinner — most good restaurants fill up by Wednesday", ja: "ディナーは予約を — 良いレストランの多くは水曜日までに満席になります", zh: "晚餐请预订——大多数好餐厅到周三就订满了", ko: "저녁 예약은 필수 — 좋은 레스토랑은 수요일이면 자리 차있음" },
   { en: "Lunch specials are real — $15 AUD–20 gets you the same dinner meal for half price", ja: "ランチスペシャルは本当にお得 — $15 AUD–20でディナーの同じ料理が半額に", zh: "午餐特价是真实存在的 — 花 $15 AUD–20 就能以半价吃到同样的晚餐菜品", ko: "런치 스페셜 활용 — $15 AUD–20으로 저녁 메뉴를 반값에" },
   { en: "Tipping is not required in Australia — it's not a cultural expectation", ja: "オーストラリアではチップは不要 — 文化的な習慣ではありません", zh: "在澳大利亚不需要给小费 — 这不是文化上的期待", ko: "호주는 팁 문화가 아님 — 팁은 의무가 아닙니다" },
-  { en: "Tapping = paying — tap your card or phone everywhere, cash is rare", ja: "タッチ決済＝支払い — どこでもカードやスマホをタッチするだけ、現金はほとんど使われません", zh: "拍卡即付款 — 到处都能用卡或手机感应支付，现金很少用", ko: "카드/폰 결제 — 현금 거의 안 씀" },
+  { en: "Tap to pay — cards and phones work almost everywhere, and cash is still accepted. You will rarely need it, but nobody refuses it.", ja: "タッチ決済 — ほぼどこでもカードやスマホが使えます。現金も今も使えます。必要になることは少ないですが、断られることはありません。", zh: "拍卡支付——几乎到处都能用卡或手机，现金也照收。你很少需要用到现金，但没人会拒收。", ko: "카드·폰 결제 — 거의 어디서나 됩니다. 현금도 여전히 통용됩니다. 쓸 일은 드물지만 거절당하지는 않습니다." },
   { en: "Water is free — ask for tap water, it's perfectly safe and drinkable", ja: "水は無料 — 水道水を頼みましょう、完全に安全で飲めます", zh: "水是免费的 — 要自来水就行，完全安全，可以直接饮用", ko: "물은 무료 — 수돗물 요청 가능, 완전히 안전하고 마시기에 좋음" },
 ];
 
@@ -256,11 +256,13 @@ export default async function SydneyFoodGuide() {
             <Ko>프로 팁</Ko>
           </p>
           <h2 className="font-serif text-2xl md:text-3xl text-stone-900 dark:text-stone-100 mb-3 leading-tight">
+            <En>{byoInfo.titleEn}</En>
             <Ja>{byoInfo.titleJa ?? byoInfo.titleEn}</Ja>
             <Zh>{byoInfo.titleZh ?? byoInfo.titleEn}</Zh>
             <Ko>{byoInfo.titleKo}</Ko>
           </h2>
           <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed max-w-3xl">
+            <En>{byoInfo.descEn}</En>
             <Ja>{byoInfo.descJa ?? byoInfo.descEn}</Ja>
             <Zh>{byoInfo.descZh ?? byoInfo.descEn}</Zh>
             <Ko>{byoInfo.descKo}</Ko>

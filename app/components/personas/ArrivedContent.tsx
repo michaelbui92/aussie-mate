@@ -456,15 +456,6 @@ export default function ArrivedContent() {
                 <Ko><strong className="text-white">ATO / MyGov 피싱.</strong> &quot;세금 $2,847 AUD 미납, 여기를 클릭해 결제하세요.&quot; ATO와 MyGov는 결제를 요청하는 이메일이나 문자를 보내지 않습니다. 링크를 통하지 말고 직접 사이트에 접속하세요.</Ko>
               </span>
             </li>
-            <li className="flex gap-3">
-              <span className="text-emerald-400 font-mono shrink-0">04</span>
-              <span>
-                <En translated><strong className="text-white">&quot;Korean community&quot; crypto groups.</strong> Get-rich-quick WeChat / KakaoTalk groups targeting Korean-Aussies. If it sounds too good to be true, it is.</En>
-                <Ja><strong className="text-white">&quot;韓国コミュニティ&quot;の仮想通貨グループ。</strong>韓国系オーストラリア人を狙う一獲千金の WeChat / KakaoTalk グループ。話がうますぎるなら、それは詐欺です。</Ja>
-                <Zh><strong className="text-white">&quot;韩国社区&quot;加密货币群组。</strong>针对韩裔澳大利亚人的一夜暴富 WeChat / KakaoTalk 群组。听起来好得不真实，那它就不是真的。</Zh>
-                <Ko><strong className="text-white">&quot;한인 커뮤니티&quot; 코인 그룹.</strong> 한인 호주를 노리는 빠르게 부자되기 WeChat / KakaoTalk 그룹. 너무 좋아 보이면 사기입니다.</Ko>
-              </span>
-            </li>
           </ul>
         </div>
       </section>
@@ -554,6 +545,45 @@ export default function ArrivedContent() {
               <Zh>银行、TFN、养老金（super）— 枯燥但必需的基础</Zh>
               <Ko>은행, TFN, 퇴직연금 — 필수 기본기</Ko>
             </div>
+          </LocaleLink>
+        </div>
+      </section>
+
+      {/* Out of stage 02 and into stage 03 — the same hand-off the first stage gives. */}
+      <section className="mt-10 rounded-3xl bg-gradient-to-br from-emerald-500 to-teal-600 dark:from-emerald-600 dark:to-teal-700 p-7 md:p-9 text-white relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-64 h-64 rounded-full bg-white/10 blur-3xl" aria-hidden="true" />
+        <div className="relative">
+          <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.3em] text-white/80">
+            <En translated>Next step</En>
+            <Ja>次のステップ</Ja>
+            <Zh>下一步</Zh>
+            <Ko>다음 단계</Ko>
+          </p>
+          <h2 className="mb-4 font-serif text-2xl leading-tight md:text-3xl">
+            <En translated>Once it starts feeling normal.</En>
+            <Ja>日常になってきたら。</Ja>
+            <Zh>当一切变得寻常之后。</Zh>
+            <Ko>일상이 되기 시작하면.</Ko>
+          </h2>
+          <p className="mb-6 max-w-2xl text-sm leading-relaxed text-white/85 md:text-base">
+            <En translated>
+              The first month is admin. Stage 03 is the other half — the things that make a city
+              yours: markets, sport, community groups, weekend trips and the small rituals locals
+              keep.
+            </En>
+            <Ja>最初の1か月は手続きです。ステージ03はその先 — マーケット、スポーツ、コミュニティ、週末の小旅行、地元の人が大切にしている小さな習慣。</Ja>
+            <Zh>第一个月是跑手续。第03阶段是另一半——市集、运动、社群、周末小旅行，以及当地人的小习惯。</Zh>
+            <Ko>첫 달은 행정 처리입니다. 3단계는 그 다음 — 마켓, 스포츠, 커뮤니티, 주말 나들이, 그리고 현지인들의 작은 습관들입니다.</Ko>
+          </p>
+          <LocaleLink
+            href="/journey/home"
+            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-emerald-800 transition-colors hover:bg-stone-50"
+          >
+            <En translated>I call this home — what now?</En>
+            <Ja>ここが家になりました — 次は？</Ja>
+            <Zh>这里就是家了 — 接下来呢？</Zh>
+            <Ko>이제 여기가 집입니다 — 그다음은?</Ko>
+            <span aria-hidden="true">→</span>
           </LocaleLink>
         </div>
       </section>

@@ -186,8 +186,8 @@ export default function HomeContent() {
             },
             {
               icon: "🎉",
-              en: "Get into Aussie life, not just your own community's Sydney", ja: "自分のコミュニティのシドニーだけでなく、オーストラリアの生活に入り込む", zh: "融入澳大利亚生活，而不只是韩裔悉尼圈",
-              ko: "한인 시드니가 아닌 호주 생활에 들어가기",
+              en: "Get into Australian life, not just your own corner of it", ja: "自分のコミュニティのシドニーだけでなく、オーストラリアの生活に入り込む", zh: "融入澳大利亚生活，而不只是自己熟悉的圈子",
+              ko: "내 커뮤니티만이 아닌 호주 생활에 들어가기",
               descEn:
                 "AFL, farmers' markets, the footy at the pub on a Saturday, Australia Day, Anzac Day, Christmas in summer. The small things you do in year two and three are what make you feel like you live here, not just stay here.",
               descJa: "AFL\u3001\u30d5\u30a1\u30fc\u30de\u30fc\u30ba\u30de\u30fc\u30b1\u30c3\u30c8\u3001\u571f\u66dc\u65e5\u306b\u30d1\u30d6\u3067\u89b3\u308b\u30d5\u30c3\u30c6\u30a3\u30fc\u3001\u30aa\u30fc\u30b9\u30c8\u30e9\u30ea\u30a2\u30fb\u30c7\u30fc\u3001\u30a2\u30f3\u30b6\u30c3\u30af\u30fb\u30c7\u30fc\u3001\u590f\u306e\u30af\u30ea\u30b9\u30de\u30b9\u30022\u5e74\u76ee\u30013\u5e74\u76ee\u306b\u3059\u308b\u5c0f\u3055\u306a\u3053\u3068\u3053\u305d\u304c\u3001\u305f\u3060\u6ede\u5728\u3059\u308b\u306e\u3067\u306f\u306a\u304f\u3001\u3053\u3053\u306b\u66ae\u3089\u3057\u3066\u3044\u308b\u3068\u611f\u3058\u3055\u305b\u3066\u304f\u308c\u307e\u3059\u3002",
@@ -222,6 +222,7 @@ export default function HomeContent() {
                   <Ko>{item.ko}</Ko>
                 </h3>
                 <p className="text-stone-600 dark:text-stone-400 text-sm leading-relaxed">
+                  <En>{item.descEn}</En>
                   <Ja>{item.descJa ?? item.descEn}</Ja>
                   <Zh>{item.descZh ?? item.descEn}</Zh>
                   <Ko>{item.descKo}</Ko>
@@ -230,6 +231,159 @@ export default function HomeContent() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* The calendar of the city — the things that happen every year, which is what
+          "living here" actually looks like once the admin is done. */}
+      <section className="mb-10">
+        <p className="mb-2 text-[11px] font-medium uppercase tracking-[0.3em] text-teal-600">
+          <En translated>Things that happen every year</En>
+          <Ja>毎年ある行事</Ja>
+          <Zh>每年的固定活动</Zh>
+          <Ko>해마다 있는 행사</Ko>
+        </p>
+        <p className="mb-5 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <En translated>
+            Belonging is mostly a calendar. Put these in your phone now and you will have something
+            to go to every few weeks, in every season, for free or nearly free.
+          </En>
+          <Ja>所属感の正体は、たいてい「予定表」です。今すぐカレンダーに入れておけば、季節ごとに、無料かほぼ無料で行ける場所ができます。</Ja>
+          <Zh>归属感，很大程度上就是一份日历。现在就把这些存进手机，每隔几周就有一件事可去，全年都有，而且免费或几乎免费。</Zh>
+          <Ko>소속감은 대개 '달력'입니다. 지금 휴대전화에 넣어두면 계절마다, 몇 주에 한 번씩, 무료나 거의 무료로 갈 곳이 생깁니다.</Ko>
+        </p>
+
+        <ul className="max-w-3xl space-y-3">
+          {[
+            {
+              when: "26 January",
+              en: "Australia Day",
+              ja: "オーストラリア・デー",
+              zh: "澳大利亚日",
+              ko: "호주의 날",
+              descEn:
+                "Council breakfasts, citizenship ceremonies and family picnics. Most councils run a free BBQ from about 8am; the harbour gets busy by midday.",
+              descJa: "各自治体の朝食会、市民権式、家族向けピクニック。多くは朝8時ごろから無料BBQをやっています。港は昼前から混みます。",
+              descZh: "各市议会的早餐会、入籍仪式和家庭野餐。多数市议会从早上8点左右提供免费烧烤，中午港口就人满为患。",
+              descKo: "카운슬 조식 행사, 시민권 수여식, 가족 피크닉. 대개 오전 8시쯤부터 무료 바비큐가 열리고, 항구는 정오 전부터 붐빕니다.",
+            },
+            {
+              when: "January – February",
+              en: "Sydney Festival",
+              ja: "シドニー・フェスティバル",
+              zh: "悉尼艺术节",
+              ko: "시드니 페스티벌",
+              descEn:
+                "Three weeks of theatre, music and free outdoor events across the city. The Domain concerts are free — bring a picnic rug and go early.",
+              descJa: "3週間にわたる演劇・音楽・無料の野外イベント。The Domain のコンサートは無料なので、ピクニックシートを持って早めに。",
+              descZh: "为期三周的戏剧、音乐和免费户外活动遍布全城。Domain 的露天音乐会免费，带上野餐垫早点去。",
+              descKo: "3주간 공연, 음악, 무료 야외 행사가 도시 곳곳에서 열립니다. Domain 콘서트는 무료이니 돗자리를 챙겨 일찍 가세요.",
+            },
+            {
+              when: "April",
+              en: "Sydney Royal Easter Show",
+              ja: "ロイヤル・イースター・ショー",
+              zh: "悉尼皇家复活节农展会",
+              ko: "시드니 로열 이스터 쇼",
+              descEn:
+                "At Sydney Olympic Park: farm animals, woodchopping, showbags and the district exhibits. Two weeks, ticketed, and genuinely worth one visit.",
+              descJa: "シドニー・オリンピックパークで開催。家畜、木こり競技、ショーバッグ、地域展示。2週間の有料イベントですが、一度は行く価値あり。",
+              descZh: "在悉尼奥林匹克公园：农场动物、伐木比赛、礼品袋和地区展览。为期两周，需买票，去一次很值得。",
+              descKo: "시드니 올림픽 파크에서 열립니다. 가축, 장작 패기 시합, 쇼백, 지역 전시. 2주간 유료지만 한 번은 갈 만합니다.",
+            },
+            {
+              when: "25 April",
+              en: "Anzac Day",
+              ja: "アンザック・デー",
+              zh: "澳新军团日",
+              ko: "ANZAC 데이",
+              descEn:
+                "Dawn services at 5–6am at most RSLs and memorials, then two-up in pubs from noon. It is the quietest public holiday of the year, and the most respected.",
+              descJa: "多くは朝5〜6時に RSL や記念碑でドーンサービス、正午からパブで two-up。一年で最も静かで、最も敬意を払われる祝日です。",
+              descZh: "多数 RSL 和纪念碑在早上5–6点举行黎明纪念仪式，中午起酒吧开始玩 two-up。它是一年中最安静、也最受尊重的公共假日。",
+              descKo: "대부분 RSL과 기념비에서 새벽 5–6시 추모식이 열리고, 정오부터 펍에서 two-up을 합니다. 한 해 가장 조용하고 가장 존중받는 공휴일입니다.",
+            },
+            {
+              when: "May – June",
+              en: "Vivid Sydney",
+              ja: "ビビッド・シドニー",
+              zh: "缤纷悉尼灯光节",
+              ko: "비비드 시드니",
+              descEn:
+                "Light installations across the harbour, Circular Quay and the Botanic Garden. Free to walk — go on a weeknight, because weekends are shoulder-to-shoulder.",
+              descJa: "港、Circular Quay、王立植物園のライトインスタレーション。歩くのは無料。週末は混雑するので平日の夜がおすすめ。",
+              descZh: "灯光装置遍布港口、环形码头和皇家植物园。步行免费——建议工作日晚去，周末人挤人。",
+              descKo: "항구, 서큘러 키, 왕립식물원 일대의 조명 설치물. 걷는 것은 무료 — 주말은 인파가 많으니 평일 저녁에 가세요.",
+            },
+            {
+              when: "March – September",
+              en: "Footy season",
+              ja: "フッティー・シーズン",
+              zh: "球季",
+              ko: "풋볼 시즌",
+              descEn:
+                "NRL and AFL run through winter. Watching a game at a pub on a Saturday afternoon is the cheapest way into Australian social life — pick a team in your first month and you will always have something to talk about.",
+              descJa: "NRL と AFL は冬が本番。土曜の午後にパブで試合を見るのが、オーストラリアの社交に入る最短ルート。最初の1か月で応援チームを決めれば、話のネタに困りません。",
+              descZh: "NRL 和 AFL 贯穿整个冬季。周六下午在酒吧看球，是融入澳洲社交最便宜的方式——第一个月选定一支球队，你就永远有话题。",
+              descKo: "NRL과 AFL은 겨울 내내 이어집니다. 토요일 오후 펍에서 경기를 보는 것이 호주 사회생활에 들어가는 가장 저렴한 방법입니다. 첫 달에 응원팀을 정하면 대화 소재가 늘 있습니다.",
+            },
+            {
+              when: "October – November",
+              en: "Sculpture by the Sea",
+              ja: "スカルプチャー・バイ・ザ・シー",
+              zh: "海边雕塑展",
+              ko: "스컬프처 바이 더 씨",
+              descEn:
+                "A free sculpture walk from Bondi to Tamarama. Twenty minutes of coast path, best at sunrise, and it is the Bondi–Coogee walk without the crowd.",
+              descJa: "ボンダイからタマラマまでの無料彫刻散歩。海岸沿い20分、日の出前後が最高。混雑のないボンダイ〜クージー・ウォークです。",
+              descZh: "从邦迪到塔玛拉玛的免费雕塑步道。约20分钟海岸路，日出时分最好，也是没有人潮的邦迪–库吉步道。",
+              descKo: "본다이에서 타마라마까지 무료 조각 산책로. 해안 길 20분, 일출 무렵이 가장 좋고, 붐비지 않는 본다이–쿠지 산책입니다.",
+            },
+            {
+              when: "31 December",
+              en: "New Year's Eve",
+              ja: "大晦日",
+              zh: "跨年夜",
+              ko: "새해 전야",
+              descEn:
+                "Two sets of fireworks over the harbour, 9pm and midnight. Free vantage points fill by 4pm; the paid ones are worth it once if you have visitors.",
+              descJa: "港で2回の花火、21時と0時。無料の見学スポットは16時までに埋まります。有料席は来客があるときに一度だけ検討を。",
+              descZh: "港口两场烟花，晚9点和午夜。免费观景点下午4点前就满；有客人来的时候，付费位置值得体验一次。",
+              descKo: "항구에서 두 차례 불꽃놀이, 오후 9시와 자정. 무료 명당은 오후 4시면 자리를 잡아야 합니다. 손님이 올 때는 유료 좌석도 한 번쯤 값어치가 있습니다.",
+            },
+          ].map((e, i) => (
+            <li
+              key={e.en}
+              className={`reveal reveal-delay-${(i % 5) + 1} rounded-2xl border border-stone-200/70 bg-white p-5 dark:border-dark-border dark:bg-dark-surface`}
+            >
+              <p className="mb-1 font-mono text-[11px] uppercase tracking-[0.2em] text-teal-700 dark:text-teal-400">
+                {e.when}
+              </p>
+              <h3 className="mb-1.5 font-serif text-lg text-stone-900 dark:text-stone-100">
+                <En>{e.en}</En>
+                <Ja>{e.ja}</Ja>
+                <Zh>{e.zh}</Zh>
+                <Ko>{e.ko}</Ko>
+              </h3>
+              <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+                <En>{e.descEn}</En>
+                <Ja>{e.descJa}</Ja>
+                <Zh>{e.descZh}</Zh>
+                <Ko>{e.descKo}</Ko>
+              </p>
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <En translated>
+            Between the big dates, two things make a suburb feel like yours: your council&apos;s
+            free newsletter (libraries, pools, festivals, free courses) and parkrun on a Saturday
+            morning — free, 8am, and the easiest way to meet neighbours without joining anything.
+          </En>
+          <Ja>大きな行事の合間には、地元自治体の無料ニュースレター（図書館、プール、お祭り、無料講座）と、土曜朝の parkrun。無料・朝8時・何にも入会せずにご近所と知り合える最短ルートです。</Ja>
+          <Zh>在大活动之间，让一个郊区变成“你的”的，是两样东西：市议会的免费通讯（图书馆、泳池、节庆、免费课程），以及周六早上的 parkrun——免费、早上8点，不用加入任何组织就能认识邻居。</Zh>
+          <Ko>큰 행사 사이를 채우는 두 가지: 카운슬의 무료 뉴스레터(도서관, 수영장, 축제, 무료 강좌)와 토요일 아침 parkrun. 무료, 오전 8시, 아무 단체에 가입하지 않고 이웃을 만나는 가장 쉬운 방법입니다.</Ko>
+        </p>
       </section>
 
       {/* The slow part — softened. Previous version prescribed "first two

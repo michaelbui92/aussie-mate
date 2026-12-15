@@ -100,7 +100,7 @@ const sections: TransportSection[] = [
   },
   {
     id: "driving-cycling",
-    iconKey: "Tree",
+    iconKey: "Bike",
     accent: "stone",
     title: "Cycling & Walking",
     koTitle: "자전거와 도보",
