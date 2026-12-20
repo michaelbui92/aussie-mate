@@ -49,7 +49,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/journey/home": "2026-12-15",
   "/privacy": "2026-12-13",
   "/sport": "2026-10-28",
-  "/study": "2026-11-30",
+  "/study": "2026-12-15",
   "/terms": "2026-10-28",
   "/tourist": "2026-12-13",
   "/transport": "2026-12-15",
@@ -60,5 +60,5 @@ export const CONTENT_DATES: Record<string, string> = {
   "/visa/visitor-600-601-651": "2026-12-13",
   "/visa/working-holiday-417": "2026-12-13",
   "/weather": "2026-12-15",
-  "/workplace": "2026-12-13",
+  "/workplace": "2026-12-15",
 };
