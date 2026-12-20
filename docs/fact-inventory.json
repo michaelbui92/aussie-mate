@@ -21,7 +21,6 @@
     "$50",
     "$500",
     "2025",
-    "2026",
     "~$50",
     "~$500"
    ],
@@ -254,22 +253,24 @@
     "$780,",
     "$80",
     "$835",
+    "$840",
     "$9.65",
     "$90",
     "$900",
     "2026",
     "51%",
-    "~$2",
+    "~$1",
     "~$500",
     "~$60",
-    "~$840"
+    "~$620"
    ],
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-20",
    "partial": true
   },
   "app/destinations/[slug]/page.tsx": {
    "claims": [
-    "2026"
+    "2026",
+    "40%"
    ],
    "last_verified": null
   },
@@ -712,13 +713,11 @@
   },
   "app/finance/page.tsx": {
    "claims": [
-    "$10",
     "$18,200",
     "$2",
     "$20",
     "$220",
     "$350",
-    "$40",
     "$45,000",
     "$450",
     "$80",
@@ -748,6 +747,10 @@
    ],
    "last_verified": null
   },
+  "app/journey/StageHeader.tsx": {
+   "claims": [],
+   "last_verified": null
+  },
   "app/journey/arrived/page.tsx": {
    "claims": [],
    "last_verified": null
@@ -761,6 +764,10 @@
    "last_verified": null
   },
   "app/journey/page.tsx": {
+   "claims": [],
+   "last_verified": null
+  },
+  "app/journey/stages.ts": {
    "claims": [],
    "last_verified": null
   },
@@ -934,7 +941,6 @@
     "$505",
     "10%",
     "100%",
-    "2026",
     "25%",
     "50%",
     "64%",
@@ -978,10 +984,9 @@
     "$9.20",
     "$9.65",
     "$9.65,",
-    "2024",
-    "2026"
+    "2024"
    ],
-   "last_verified": "2026-12-06",
+   "last_verified": null,
    "partial": true
   },
   "app/twitter-image.tsx": {
@@ -1005,9 +1010,7 @@
    "last_verified": null
   },
   "app/visa/page.tsx": {
-   "claims": [
-    "2026"
-   ],
+   "claims": [],
    "last_verified": null
   },
   "app/weather/page.tsx": {
