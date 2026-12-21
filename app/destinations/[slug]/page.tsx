@@ -253,14 +253,14 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
-      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-gradient-to-t from-stone-950 via-stone-900/60 to-stone-900/15">
+      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-[linear-gradient(to_top,rgba(12,10,9,0.75),rgba(12,10,9,0.2)_45%,transparent_80%),linear-gradient(to_right,rgba(12,10,9,0.78),rgba(12,10,9,0.3)_50%,rgba(12,10,9,0.05))]">
           <LocaleLink
             href="/destinations"
-            className="inline-flex items-center gap-2 text-white/70 hover:text-white text-xs uppercase tracking-[0.3em] mb-6 transition-colors"
+            className="inline-flex items-center gap-2 text-white/75 hover:text-white text-[11px] uppercase tracking-[0.18em] mb-5 transition-colors"
           >
             ← <En translated>All destinations</En><Ja>すべての目的地</Ja><Zh>全部目的地</Zh><Ko>전체 여행지</Ko>
           </LocaleLink>
-          <p className="text-[11px] font-medium uppercase tracking-[0.3em] text-sunset-ink mb-3">
+          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/70 mb-3">
             <En translated>{d.region}</En>
             <Ja>{regionLabel("ja", d.region)}</Ja>
             <Zh>{regionLabel("zh", d.region)}</Zh>
@@ -272,31 +272,41 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
             <Zh>{pickLocale("zh", d.name)}</Zh>
             <Ko>{d.name.ko}</Ko>
           </h1>
-          <p className="text-white/80 text-lg max-w-2xl leading-relaxed">
+          <p className="text-white/85 text-base md:text-lg max-w-xl leading-relaxed">
             <En translated>{d.tagline.en}</En>
             <Ja>{pickLocale("ja", d.tagline)}</Ja>
             <Zh>{pickLocale("zh", d.tagline)}</Zh>
             <Ko>{d.tagline.ko}</Ko>
           </p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            <a href="#things-to-do"
+               className="inline-flex items-center gap-1.5 rounded-full bg-sunset px-4 py-2 text-sm font-semibold text-stone-950 hover:bg-sunset-light transition-colors">
+              <En translated>Things to do</En><Ja>やること</Ja><Zh>可以做的事</Zh><Ko>할 일</Ko>
+            </a>
+            <a href="#getting-there"
+               className="inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-white/70 px-4 py-2 text-sm font-medium text-white hover:bg-white/15 transition-colors">
+              <En translated>How to get there</En><Ja>行き方</Ja><Zh>怎么去</Zh><Ko>가는 방법</Ko>
+            </a>
+          </div>
       </PageHero>
 
       {/* Content */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 md:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_320px] gap-8 md:gap-12 items-start">
           {/* Main content */}
-          <div className="lg:col-span-2 space-y-10">
+          <div className="space-y-10 min-w-0">
             {/* Description */}
             <section className="reveal">
-              <div className="flex items-center justify-between mb-3">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400">
+              <div className="mb-3">
+                <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400">
                   <En translated>About this place</En>
                   <Ja>この場所について</Ja>
                   <Zh>关于这个地方</Zh>
                   <Ko>이곳에 대해</Ko>
                 </h2>
                 {d && d.lastUpdated && (
-                  <p className="text-[10px] text-stone-500 dark:text-stone-400">
-                    <En translated>Last updated: {new Date(d.lastUpdated).toLocaleDateString('en-AU')}</En>
+                  <p className="mt-1 mb-4 text-[11px] text-stone-500 dark:text-stone-400">
+                    <En translated>Last updated: {new Date(d.lastUpdated).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })}</En>
                     <Ja>最終更新日：{new Date(d.lastUpdated).toLocaleDateString('ja-JP')}</Ja>
                     <Zh>最后更新：{new Date(d.lastUpdated).toLocaleDateString('zh-CN')}</Zh>
                     <Ko>최종 업데이트: {new Date(d.lastUpdated).toLocaleDateString('ko-KR')}</Ko>
@@ -304,7 +314,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                 )}
               </div>
               <SplitParagraph
-                className="font-serif text-xl md:text-2xl text-stone-800 dark:text-stone-200 leading-relaxed"
+                className="font-serif text-lg md:text-xl text-stone-800 dark:text-stone-200 leading-relaxed max-w-[62ch]"
                 en={d.description.en}
                 ja={pickLocale("ja", d.description)}
                 zh={pickLocale("zh", d.description)}
@@ -313,8 +323,8 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
             </section>
 
             {/* Highlights */}
-            <section className="reveal">
-              <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-5">
+            <section id="things-to-do" className="reveal scroll-mt-24">
+              <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-5">
                 <En translated>Highlights</En>
                 <Ja>ハイライト</Ja>
                 <Zh>亮点</Zh>
@@ -326,7 +336,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                   return (
                     <div
                       key={h.en}
-                      className={`reveal reveal-delay-${(i % 5) + 1} flex items-start gap-3 p-4 rounded-2xl bg-white dark:bg-dark-surface border border-stone-200/60 dark:border-dark-border hover:border-sunset/40 hover:shadow-md transition-all`}
+                      className={`reveal reveal-delay-${(i % 5) + 1} flex items-start gap-3 p-4 rounded-xl bg-white dark:bg-dark-surface border border-stone-200/70 dark:border-dark-border hover:border-sunset/50 hover:shadow-sm transition-all`}
                     >
                       {Icon ? (
                         <Icon className="shrink-0 w-5 h-5 text-sunset-ink mt-0.5" strokeWidth={2} />
@@ -350,7 +360,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                 so older entries without it are unaffected. */}
             {d.attractions && d.attractions.length > 0 && (
               <section className="reveal">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-2">
+                <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-2">
                   <En translated>Attractions</En>
                   <Ja>見どころ</Ja>
                   <Zh>景点</Zh>
@@ -366,7 +376,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                   {d.attractions.map((a, i) => (
                     <div
                       key={a.name.en}
-                      className={`reveal reveal-delay-${(i % 5) + 1} p-5 rounded-2xl bg-white dark:bg-dark-surface border border-stone-200/60 dark:border-dark-border hover:border-sunset/40 hover:shadow-md transition-all`}
+                      className={`reveal reveal-delay-${(i % 5) + 1} p-5 rounded-xl bg-white dark:bg-dark-surface border border-stone-200/70 dark:border-dark-border hover:border-sunset/50 hover:shadow-sm transition-all`}
                     >
                       <div className="flex items-start justify-between gap-4 mb-2">
                         <h3 className="font-serif text-lg md:text-xl text-stone-900 dark:text-stone-100 leading-snug">
@@ -406,7 +416,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
             {/* How to get there — detailed. Expands on the sidebar summary. */}
             {d.howToGetThere && (
               <section className="reveal">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-3">
+                <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-3">
                   <En translated>How to get there</En>
                   <Ja>行き方</Ja>
                   <Zh>如何到达</Zh>
@@ -432,7 +442,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
             {/* Best time to visit — detailed season breakdown */}
             {d.bestTimeDetailed && (
               <section className="reveal">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-3">
+                <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-3">
                   <En translated>Best time to visit</En>
                   <Ja>訪れるのに最適な時期</Ja>
                   <Zh>最佳游览时间</Zh>
@@ -460,7 +470,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
               const ttd = d.topThingsToDo!;
               return (
               <section className="reveal">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-5">
+                <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-5">
                   <En translated>Top things to do</En>
                   <Ja>おすすめのアクティビティ</Ja>
                   <Zh>必做之事</Zh>
@@ -470,7 +480,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
                   {ttd.en.map((item, i) => (
                     <div
                       key={item.title}
-                      className={`reveal reveal-delay-${(i % 5) + 1} p-5 rounded-2xl bg-white dark:bg-dark-surface border border-stone-200/60 dark:border-dark-border hover:border-sunset/40 hover:shadow-md transition-all`}
+                      className={`reveal reveal-delay-${(i % 5) + 1} p-5 rounded-xl bg-white dark:bg-dark-surface border border-stone-200/70 dark:border-dark-border hover:border-sunset/50 hover:shadow-sm transition-all`}
                     >
                       <h3 className="font-serif text-base md:text-lg text-stone-900 dark:text-stone-100 mb-2 leading-snug">
                         <En translated>{i + 1}. {item.title}</En>
@@ -497,7 +507,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
               const pt = d.proTips!;
               return (
               <section className="reveal">
-                <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-5">
+                <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-5">
                   <En translated>Pro tips</En>
                   <Ja>プロのヒント</Ja>
                   <Zh>内行贴士</Zh>
@@ -533,7 +543,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
 
             {/* FAQ — answers the three most-asked visitor questions */}
             <section className="reveal">
-              <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-5">
+              <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-5">
                 <En translated>Plan your trip</En>
                 <Ja>旅の計画</Ja>
                 <Zh>规划你的行程</Zh>
@@ -566,15 +576,15 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
           {/* Sidebar — logistics first (Getting there is the first implicit
               question after choosing a destination). Best time + suggested
               stay follow as day-planning details. */}
-          <div className="space-y-5">
-            <div className="reveal p-5 rounded-2xl bg-stone-900 dark:bg-stone-800 text-white border border-stone-800">
-              <h2 className="text-[10px] font-medium uppercase tracking-[0.3em] text-stone-400 mb-2">
+          <div className="space-y-4 lg:sticky lg:top-24">
+            <div id="getting-there" className="reveal scroll-mt-24 p-5 rounded-xl bg-white dark:bg-dark-surface border border-stone-200 dark:border-dark-border border-l-[3px] border-l-sunset">
+              <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-900 dark:text-stone-100 mb-2">
                 <En translated>Getting there</En>
                 <Ja>アクセス</Ja>
                 <Zh>如何前往</Zh>
                 <Ko>가는 방법</Ko>
               </h2>
-              <p className="text-stone-200 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-[14px] leading-relaxed">
                 <En translated>{d.gettingThere.en}</En>
                 <Ja>{pickLocale("ja", d.gettingThere)}</Ja>
                 <Zh>{pickLocale("zh", d.gettingThere)}</Zh>
@@ -582,14 +592,14 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
               </p>
             </div>
 
-            <div className="reveal p-5 rounded-2xl bg-gradient-to-br from-amber-50 to-amber-100/50 dark:from-amber-950/30 dark:to-amber-900/20 border border-amber-100/60 dark:border-amber-900/30">
-              <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-amber-800 dark:text-amber-400 mb-2">
+            <div className="reveal p-5 rounded-xl bg-white dark:bg-dark-surface border border-stone-200 dark:border-dark-border">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-900 dark:text-stone-100 mb-2">
                 <En translated>Best time to visit</En>
                 <Ja>訪れるのに最適な時期</Ja>
                 <Zh>最佳游览时间</Zh>
                 <Ko>방문 최적기</Ko>
               </p>
-              <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-[14px] leading-relaxed">
                 <En translated>{d.bestTime.en}</En>
                 <Ja>{pickLocale("ja", d.bestTime)}</Ja>
                 <Zh>{pickLocale("zh", d.bestTime)}</Zh>
@@ -597,14 +607,14 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
               </p>
             </div>
 
-            <div className="reveal p-5 rounded-2xl bg-gradient-to-br from-emerald-50 to-emerald-100/50 dark:from-emerald-950/30 dark:to-emerald-900/20 border border-emerald-100/60 dark:border-emerald-900/30">
-              <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-emerald-700 dark:text-emerald-400 mb-2">
+            <div className="reveal p-5 rounded-xl bg-white dark:bg-dark-surface border border-stone-200 dark:border-dark-border">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-900 dark:text-stone-100 mb-2">
                 <En translated>Suggested stay</En>
                 <Ja>おすすめの滞在期間</Ja>
                 <Zh>建议停留时间</Zh>
                 <Ko>권장 일정</Ko>
               </p>
-              <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-[14px] leading-relaxed">
                 <En translated>{d.suggestedDays.en}</En>
                 <Ja>{pickLocale("ja", d.suggestedDays)}</Ja>
                 <Zh>{pickLocale("zh", d.suggestedDays)}</Zh>
@@ -616,7 +626,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
 
         {/* Other destinations */}
         <section className="mt-16 pt-12 border-t border-stone-200/60 dark:border-dark-border">
-          <h2 className="text-[11px] font-medium uppercase tracking-[0.3em] text-stone-500 dark:text-stone-400 mb-6">
+          <h2 className="pt-6 border-t border-stone-200/70 dark:border-dark-border text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500 dark:text-stone-400 mb-6">
             <En translated>More places to explore</En>
             <Ja>もっと探せる場所</Ja>
             <Zh>更多值得探索的地方</Zh>

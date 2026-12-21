@@ -289,7 +289,7 @@ export default function Nav() {
 
         {/* Desktop nav — hover-to-open grouped dropdowns */}
         <div
-          className="hidden md:flex items-center gap-0.5 grow flex-nowrap"
+          className="hidden md:flex items-center gap-0.5 grow flex-nowrap min-w-0 ml-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>div]:shrink-0"
           onMouseLeave={scheduleClose}
         >
           {navGroups.map((group) => {
@@ -386,7 +386,7 @@ export default function Nav() {
                             role="menuitem"
                             tabIndex={isOpen ? 0 : -1}
                             style={{ transitionDelay: isOpen ? `${i * 25}ms` : "0ms" }}
-                            className={`group/item relative block px-4 py-2 text-sm transition-all duration-200 ${
+                            className={`group/item relative block px-3 py-2 text-sm transition-all duration-200 ${
                               itemActive
                                 ? "text-sunset-ink font-medium"
                                 : "text-stone-600 dark:text-stone-300 hover:text-sunset hover:pl-5"
@@ -414,7 +414,7 @@ export default function Nav() {
                           cancelClose();
                           setOpenDropdown(null);
                         }}
-                        className="group/item relative block px-4 py-2 text-sm font-medium text-sunset-ink hover:text-sunset-dark transition-all duration-200"
+                        className="group/item relative block px-3 py-2 text-sm font-medium text-sunset-ink hover:text-sunset-dark transition-all duration-200"
                       >
                         {t(group.trailing.label)} →
                       </Link>
@@ -523,7 +523,7 @@ export default function Nav() {
           <NavPill
             onClick={toggleTheme}
             ariaLabel={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
-            className="!w-11 !px-0"
+            className="!w-11 !px-0 hidden lg:flex"
           >
             <span
               className="w-4 h-4 flex items-center justify-center text-base leading-none transition-transform duration-500 ease-out hover:rotate-45"

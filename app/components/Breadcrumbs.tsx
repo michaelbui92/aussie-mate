@@ -37,7 +37,7 @@ export default function Breadcrumbs() {
   return (
     <nav
       aria-label="Breadcrumb"
-      className="max-w-5xl mx-auto px-4 sm:px-6 pt-3 text-xs text-eucalypt/80 dark:text-dark-muted/80"
+      className="max-w-5xl mx-auto px-4 sm:px-6 pt-3 text-[12.5px] text-eucalypt/80 dark:text-dark-muted/80"
     >
       {crumbs.map((c, i) => (
         <span key={c.path || "home"}>
@@ -49,7 +49,7 @@ export default function Breadcrumbs() {
               {c.name}
             </Link>
           ) : (
-            <span className="text-eucalypt dark:text-dark-muted">{c.name}</span>
+            <span className="font-medium text-eucalypt dark:text-dark-muted" aria-current="page">{c.name}</span>
           )}
         </span>
       ))}
