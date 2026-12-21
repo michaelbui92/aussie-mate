@@ -289,7 +289,7 @@ export default function Nav() {
 
         {/* Desktop nav — hover-to-open grouped dropdowns */}
         <div
-          className="hidden md:flex items-center gap-0.5 grow flex-nowrap min-w-0 ml-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>div]:shrink-0"
+          className="hidden md:flex items-center gap-0.5 grow flex-nowrap min-w-0 ml-5 max-lg:overflow-x-auto lg:overflow-visible lg:shrink-0 max-lg:[mask-image:linear-gradient(to_right,black_calc(100%-36px),transparent)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>div]:shrink-0"
           onMouseLeave={scheduleClose}
         >
           {navGroups.map((group) => {
