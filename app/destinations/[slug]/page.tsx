@@ -253,14 +253,14 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
   return (
     <div className="bg-stone-50 dark:bg-darkbg min-h-screen">
       {/* Hero */}
-      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-[linear-gradient(to_top,rgba(12,10,9,0.75),rgba(12,10,9,0.2)_45%,transparent_80%),linear-gradient(to_right,rgba(12,10,9,0.78),rgba(12,10,9,0.3)_50%,rgba(12,10,9,0.05))]">
+      <PageHero image={d.heroImg} alt={pickLocale(locale, d.name)} gradient="bg-[linear-gradient(to_top,rgba(12,10,9,0.7),rgba(12,10,9,0.15)_45%,transparent_80%),linear-gradient(to_right,rgba(12,10,9,0.68),rgba(12,10,9,0.22)_50%,transparent)]">
           <LocaleLink
             href="/destinations"
-            className="inline-flex items-center gap-2 text-white/75 hover:text-white text-[11px] uppercase tracking-[0.18em] mb-5 transition-colors"
+            className="inline-flex items-center gap-2 text-white/85 hover:text-white text-[11px] uppercase tracking-[0.18em] mb-5 transition-colors hero-text-shadow"
           >
             ← <En translated>All destinations</En><Ja>すべての目的地</Ja><Zh>全部目的地</Zh><Ko>전체 여행지</Ko>
           </LocaleLink>
-          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/70 mb-3">
+          <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/85 mb-3 hero-text-shadow">
             <En translated>{d.region}</En>
             <Ja>{regionLabel("ja", d.region)}</Ja>
             <Zh>{regionLabel("zh", d.region)}</Zh>
@@ -272,7 +272,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
             <Zh>{pickLocale("zh", d.name)}</Zh>
             <Ko>{d.name.ko}</Ko>
           </h1>
-          <p className="text-white/85 text-base md:text-lg max-w-xl leading-relaxed">
+          <p className="text-white/90 text-base md:text-lg max-w-xl leading-relaxed hero-text-shadow">
             <En translated>{d.tagline.en}</En>
             <Ja>{pickLocale("ja", d.tagline)}</Ja>
             <Zh>{pickLocale("zh", d.tagline)}</Zh>

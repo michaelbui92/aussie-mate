@@ -11,7 +11,7 @@ export const newcastle: Destination = {
   },
   // Newcastle harbour and the working port, NSW.
   // Photo: Jason Goulding, CC BY 2.0  (see public/images/CREDITS.md).
-  heroImg: "/images/newcastle_harbour.jpg",
+  heroImg: "/images/newcastle_beach.jpg",
   cardImg: "/images/newcastle_harbour.jpg",
   accentColor: "bg-blue-600",
   region: "Hunter Region, NSW",

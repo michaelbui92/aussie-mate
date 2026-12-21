@@ -23,6 +23,7 @@ from Wikimedia Commons unless noted.
 |---|---|---|---|
 | `southcoast_pebbly_beach.jpg` | Pebbly Beach, Murramarang NP, NSW | Klaus-Dieter Liss | CC BY 2.5 |
 | `centralcoast_terrigal.jpg` | Terrigal Beach, Central Coast NSW | Mumuandmimi | CC BY-SA 4.0 |
+| `newcastle_beach.jpg` | Newcastle Beach, NSW (cropped 16:9 from the original) | Rob Freijs | CC BY-SA 3.0 |
 | `snowymountains_kosciuszko.jpg` | Sunrise from the summit of Mount Kosciuszko | Dhx1 | CC0 |
 | `culture_lion_dance.jpg` | Lunar New Year lion dance, Chinatown Sydney | Kloowee | CC BY 4.0 |
 | `newcastle_harbour.jpg` | Newcastle Harbour, NSW | Jason Goulding | CC BY 2.0 |
