@@ -35,6 +35,12 @@ const nextConfig: NextConfig = {
       // and its day-one content merged into /journey/arrived. Send old links
       // to the arrived page (where the day-one content lives) and let
       // /journey/before-you-come handle pre-arrival planning from the hub.
+      // The nav parents are dropdown toggles, not links, but the breadcrumb offers them as
+      // parents, so a reader (or a crawler) following "Home > Living" got a 404. Each parent
+      // lands on its first child until a real hub exists for it.
+      { source: "/living", destination: "/cost-of-living", permanent: false },
+      { source: "/learn", destination: "/visa", permanent: false },
+      { source: "/the-journey", destination: "/journey", permanent: false },
       {
         source: "/journey/visiting",
         destination: "/journey/arrived",

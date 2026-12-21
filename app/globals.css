@@ -27,7 +27,7 @@
   --color-dark-muted: #A8C8A0;
   --color-dark-border: #3A4A3A;
   --color-dark-card: #253325;
-  --font-serif: "Fraunces", Georgia, serif;
+  --font-serif: "Fraunces", Georgia, "Noto Serif KR", "Noto Serif JP", "Noto Serif SC", serif;
 }
 
 @layer base {
@@ -36,7 +36,8 @@
     scroll-padding-top: 5rem;
   }
   body {
-    font-family: "Geist", "Geist Mono", system-ui, sans-serif;
+    font-family: "Geist", system-ui, "Noto Sans KR", "Noto Sans JP", "Noto Sans SC",
+      "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }

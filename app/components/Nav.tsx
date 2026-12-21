@@ -271,7 +271,7 @@ export default function Nav() {
       ref={headerRef}
       className="sticky top-0 z-50 bg-white/85 dark:bg-darkbg/85 backdrop-blur-md border-b border-stone-200/60 dark:border-dark-border/60"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 min-h-20 flex items-center gap-4 py-2">
+      <div className="max-w-6xl xl:max-w-[1320px] mx-auto px-4 sm:px-6 min-h-20 flex items-center gap-4 py-2">
         {/* Logo — clicking goes home; no separate Home pill. L("/") is the home page
             of the reader's own language, so the logo does not drop a /ja reader
             into the English home. */}
