@@ -9,7 +9,7 @@
 export const CONTENT_DATE_FALLBACK = "2026-12-27";
 
 export const CONTENT_DATES: Record<string, string> = {
-  "/": "2026-12-27",
+  "/": "2026-12-15",
   "/about": "2026-12-15",
   "/apartment": "2026-12-15",
   "/aussie-english": "2026-12-13",
