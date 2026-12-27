@@ -6,7 +6,7 @@
 //
 // Regenerate after content changes:  python3 scripts/build-content-dates.py
 
-export const CONTENT_DATE_FALLBACK = "2026-12-20";
+export const CONTENT_DATE_FALLBACK = "2026-12-27";
 
 export const CONTENT_DATES: Record<string, string> = {
   "/": "2026-12-15",
@@ -26,7 +26,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/destinations/jervis-bay": "2026-11-30",
   "/destinations/kiama": "2026-11-30",
   "/destinations/manly": "2026-11-30",
-  "/destinations/newcastle": "2026-11-30",
+  "/destinations/newcastle": "2026-12-21",
   "/destinations/palm-beach": "2026-11-30",
   "/destinations/port-stephens": "2026-11-30",
   "/destinations/royal-national-park": "2026-11-30",
@@ -42,7 +42,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/experiences/road-trips": "2026-11-30",
   "/experiences/wildlife": "2026-12-13",
   "/faq": "2026-12-15",
-  "/finance": "2026-12-15",
+  "/finance": "2026-12-27",
   "/journey": "2026-12-15",
   "/journey/arrived": "2026-12-15",
   "/journey/before-you-come": "2026-12-15",
