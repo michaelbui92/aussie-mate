@@ -73,7 +73,7 @@ export default function HomePage() {
           className="object-cover object-center"
         />
         {/* Scrim weighted to the left where the copy sits; the right half stays a photograph. */}
-        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/45 to-stone-950/5" />
+        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/55 to-stone-950/15" />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950/60 via-transparent to-transparent" />
         <div className="relative h-full max-w-6xl mx-auto px-6 flex items-end pb-12 md:pb-16">
           <div className="max-w-2xl">
@@ -135,10 +135,10 @@ export default function HomePage() {
                   <Ko>호주에 처음 오셨나요?</Ko>
                 </p>
                 <p className="text-sm font-medium text-stone-600 dark:text-stone-400">
-                  <En translated>Start here →</En>
-                  <Ja>ここから始める →</Ja>
-                  <Zh>从这里开始 →</Zh>
-                  <Ko>여기서 시작 →</Ko>
+                  <En translated>Start here</En>
+                  <Ja>ここから始める</Ja>
+                  <Zh>从这里开始</Zh>
+                  <Ko>여기서 시작</Ko>
                 </p>
               </div>
               <span aria-hidden="true" className="shrink-0 text-stone-400 group-hover:translate-x-0.5 transition-transform text-xl">→</span>
@@ -157,10 +157,10 @@ export default function HomePage() {
                   <Ko>호주식 영어가 안 통하나요?</Ko>
                 </p>
                 <p className="text-sm font-medium text-stone-600 dark:text-stone-400">
-                  <En translated>Check here →</En>
-                  <Ja>こちらを確認 →</Ja>
-                  <Zh>点这里查看 →</Zh>
-                  <Ko>여기 확인 →</Ko>
+                  <En translated>Check here</En>
+                  <Ja>こちらを確認</Ja>
+                  <Zh>点这里查看</Zh>
+                  <Ko>여기 확인</Ko>
                 </p>
               </div>
               <span aria-hidden="true" className="shrink-0 text-stone-400 group-hover:translate-x-0.5 transition-transform text-xl">→</span>
