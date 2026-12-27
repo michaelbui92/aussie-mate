@@ -52,7 +52,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/study": "2026-12-15",
   "/terms": "2026-10-28",
   "/tourist": "2026-12-13",
-  "/transport": "2026-12-15",
+  "/transport": "2026-12-27",
   "/visa": "2026-12-15",
   "/visa/partner-820-801": "2026-12-13",
   "/visa/skilled-189-190": "2026-12-13",
