@@ -188,35 +188,35 @@ export default function CulturePage() {
 
         <div className="mt-14">
           <SeasonalEvents
-            title={{ en: "Festival calendar", ja: "フェスティバルの暦", zh: "節慶行事曆", ko: "축제 일정" }}
+            title={{ en: "Festival calendar", ja: "フェスティバルの暦", zh: "节庆行事历", ko: "축제 일정" }}
             items={[
               {
                 when: "January",
-                title: { en: "Sydney Festival", ja: "シドニー・フェスティバル", zh: "悉尼藝術節", ko: "시드니 페스티벌" },
+                title: { en: "Sydney Festival", ja: "シドニー・フェスティバル", zh: "悉尼艺术节", ko: "시드니 페스티벌" },
                 blurb: {
                   en: "The city's broadest arts festival: theatre, dance and music, much of it free and outdoors. Programmes are announced in November.",
                   ja: "市を挙げての総合芸術祭。演劇・ダンス・音楽が中心で、多くは無料かつ屋外です。プログラムは11月に発表されます。",
-                  zh: "全市最廣泛的藝術節：戲劇、舞蹈與音樂，多數免費且戶外。節目於十一月公佈。",
+                  zh: "全市最广泛的艺术节：戏剧、舞蹈与音乐，多数免费且户外。节目于十一月公布。",
                   ko: "도시 전역의 가장 폭넓은 예술 축제로 연극·무용·음악이 중심이며 상당수가 무료 야외 행사입니다. 프로그램은 11월에 발표됩니다.",
                 },
               },
               {
                 when: "Late May to mid June",
-                title: { en: "Vivid Sydney", ja: "ビビッド・シドニー", zh: "繽紛悉尼燈光節", ko: "비비드 시드니" },
+                title: { en: "Vivid Sydney", ja: "ビビッド・シドニー", zh: "缤纷悉尼灯光节", ko: "비비드 시드니" },
                 blurb: {
                   en: "Light installations across the harbour and CBD, with a talks and music programme attached. Free to walk; heavy crowds after dark.",
                   ja: "港とCBDに光のインスタレーションが並び、トークや音楽プログラムも併催。歩いて見るのは無料ですが夜は大混雑します。",
-                  zh: "港灣與市區的燈光裝置，並有講座與音樂節目。步行免費，入夜後人潮洶湧。",
+                  zh: "港湾与市区的灯光装置，并有讲座与音乐节目。步行免费，入夜后人潮汹涌。",
                   ko: "항구와 도심에 빛 설치 작품이 설치되고 강연·음악 프로그램도 함께 열립니다. 걷기 무료이지만 해가 진 뒤에는 매우 붐빕니다.",
                 },
               },
               {
                 when: "March to June (biennial, even years)",
-                title: { en: "Biennale of Sydney", ja: "シドニー・ビエンナーレ", zh: "悉尼雙年展", ko: "시드니 비엔날레" },
+                title: { en: "Biennale of Sydney", ja: "シドニー・ビエンナーレ", zh: "悉尼双年展", ko: "시드니 비엔날레" },
                 blurb: {
                   en: "Free contemporary art across major venues including Cockatoo Island and the MCA. One of the largest in the region.",
                   ja: "コカトゥー島やMCAなど主要会場で無料の現代美術展。地域最大級です。",
-                  zh: "在鸚鵡島與MCA等主要場館的免費當代藝術展，是區域內最大規模之一。",
+                  zh: "在鹦鹉岛与MCA等主要场馆的免费当代艺术展，是区域内最大规模之一。",
                   ko: "코카투 섬과 MCA 등 주요 공간에서 열리는 무료 현대미술전으로 지역 최대 규모 중 하나입니다.",
                 },
               },

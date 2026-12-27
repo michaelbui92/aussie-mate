@@ -325,7 +325,7 @@ export default async function BeachesPage() {
 
         <div className="mt-14">
           <SeasonalEvents
-            title={{ en: "Beach season and events", ja: "ビーチの季節と催し", zh: "海灘季節與活動", ko: "해변 시즌과 행사" }}
+            title={{ en: "Beach season and events", ja: "ビーチの季節と催し", zh: "海滩季节与活动", ko: "해변 시즌과 행사" }}
             items={[
               {
                 when: "December to February",
@@ -333,17 +333,17 @@ export default async function BeachesPage() {
                 blurb: {
                   en: "Patrolled beaches are busiest and the flags move as the sand shifts. Swim between them, and expect bluebottles on the sand after a nor-easter.",
                   ja: "監視員のいるビーチは最も混雑し、砂の移動に合わせて旗の位置も変わります。旗の間で泳ぎ、北東風の後はカツオノエボシに注意。",
-                  zh: "有救生員的海灘最擁擠，旗位隨沙灘變化而移動。請在旗之間游泳，東北風後沙上會有僧帽水母。",
+                  zh: "有救生员的海滩最拥挤，旗位随沙滩变化而移动。请在旗之间游泳，东北风后沙上会有僧帽水母。",
                   ko: "안전요원이 있는 해변은 가장 붐비고 모래가 밀려 깃발 위치도 바뀝니다. 깃발 사이에서 수영하고, 북동풍 뒤에는 모래에 작은보라해파리가 있습니다.",
                 },
               },
               {
                 when: "October to November",
-                title: { en: "Sculpture by the Sea", ja: "ソフト・バイ・ザ・シー", zh: "海邊雕塑展", ko: "바이 더 씨 조각전" },
+                title: { en: "Sculpture by the Sea", ja: "ソフト・バイ・ザ・シー", zh: "海边雕塑展", ko: "바이 더 씨 조각전" },
                 blurb: {
                   en: "Free sculptures along the Bondi to Tamarama clifftop for three weeks. The walk is narrow and crowded — weekday mornings are the only civilised time.",
                   ja: "ボンダイ〜タマラマの崖沿いに3週間、無料の彫刻が並びます。道は狭く混むため、平日の朝が唯一のんびりできる時間です。",
-                  zh: "邦迪至塔瑪拉瑪崖頂三週的免費雕塑展。步道狹窄擁擠，平日早上是唯一從容的時段。",
+                  zh: "邦迪至塔玛拉玛崖顶三周的免费雕塑展。步道狭窄拥挤，平日早上是唯一从容的时段。",
                   ko: "본다이에서 타마라마 절벽 길을 따라 3주간 무료 조각이 전시됩니다. 길이 좁고 붐비니 평일 아침이 유일하게 여유로운 때입니다.",
                 },
               },

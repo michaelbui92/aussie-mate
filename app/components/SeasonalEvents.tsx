@@ -32,7 +32,7 @@ export default function SeasonalEvents({
       <p className="text-sm text-stone-500 dark:text-stone-400 mb-5">
         <En translated>Fixed annual events, 2026–27. Check the current dates and booking before you travel.</En>
         <Ja>毎年行われる催しです。最新の開催日と予約は必ずご確認ください。</Ja>
-        <Zh>每年定期举办的活動。出行前請確認當年日期與預約。</Zh>
+        <Zh>每年定期举办的活动。出行前请确认当年日期与预约。</Zh>
         <Ko>해마다 열리는 행사입니다. 방문 전에 올해 일정과 예약을 확인하세요.</Ko>
       </p>
       <dl className="space-y-5">
