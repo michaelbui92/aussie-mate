@@ -4,14 +4,14 @@ import { pickLocale } from "@/lib/locale";
 import { regionLabel } from "@/lib/region-i18n";
 import Image from "next/image";
 import {En, Ja, Ko, Zh, useLang} from "@/components/LangBlocks";
+import { useSearch } from "@/components/SearchModal";
 import { SearchModal } from "@/components/SearchModal";
 import AdSlot from "@/components/AdSlot";
 import { destinations } from "@/destinations/data";
 import { topHomepageFaqs } from "@/lib/faqs";
 import { FaqLead } from "@/components/Readable";
 import { topHomepageExperiences } from "@/experiences/data";
-import { longDate } from "@/components/FactCheckNote";
-import { CONTENT_DATES, CONTENT_DATE_FALLBACK } from "@/lib/content-dates";
+import HeroCarousel from "@/components/HeroCarousel";
 
 // Homepage restructured: persona selector moved to /journey (now a
 // dedicated page with three sub-routes). The homepage is now: hero →
@@ -20,17 +20,11 @@ import { CONTENT_DATES, CONTENT_DATE_FALLBACK } from "@/lib/content-dates";
 // visitors.
 
 export default function HomePage() {
+  const { openSearch } = useSearch();
   // The reader's locale, from the provider the root layout seeds with the URL's locale. Alt
   // text is a single string, so unlike the <En>/<Ja>/<Zh>/<Ko> blocks it cannot render all
   // languages at once and let CSS choose -- it has to be picked here.
   const { lang } = useLang();
-  // The reviewed date comes from the generated content-date map, not a typed string: the old line
-  // still said "11 September 2026" long after the copy had moved.
-  const reviewedIso = CONTENT_DATES["/"] ?? CONTENT_DATE_FALLBACK;
-  const [ry, rm, rd] = reviewedIso.split("-").map(Number);
-  const reviewedEn = longDate(reviewedIso);
-  const reviewedJaZh = `${ry}年${rm}月${rd}日`;
-  const reviewedKo = `${ry}년 ${rm}월 ${rd}일`;
 
   // Six destinations on the home row — spans day/weekend/longer to give
   // a balanced first impression of what the site covers. Sydney Harbour
@@ -52,66 +46,68 @@ export default function HomePage() {
 
   return (
     <div className="bg-stone-50 dark:bg-darkbg">
-      {/* ============================ HERO ============================
-          One photograph, type left-aligned on a left-weighted scrim, one filled action and one text
-          link. A centred block over a rotating carousel with dots is the template look; one image
-          with the words sitting on its dark side reads as a publication. */}
-      <section className="relative h-[64svh] min-h-[460px] max-h-[620px] overflow-hidden">
-        <Image
-          src="/images/unsplash-1506973035872-a4ec16b8e8d9.jpg"
-          alt={pickLocale(lang, {
-            en: "The Sydney Opera House and harbour at dusk",
-            ja: "夕暮れのシドニー・オペラハウスと港",
-            zh: "黄昏时的悉尼歌剧院与海港",
-            ko: "해질녘의 시드니 오페라 하우스와 항구",
-          })}
-          fill
-          priority
-          fetchPriority="high"
-          sizes="100vw"
-          quality={85}
-          className="object-cover object-center"
-        />
-        {/* Scrim weighted to the left where the copy sits; the right half stays a photograph. */}
-        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-950/45 to-stone-950/5" />
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-950/60 via-transparent to-transparent" />
-        <div className="relative h-full max-w-6xl mx-auto px-6 flex items-end pb-12 md:pb-16">
-          <div className="max-w-2xl">
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-white leading-[1.05] tracking-tight mb-4">
-              <En translated>A plain-English guide to living in Australia</En>
-              <Ja>オーストラリアで暮らすための、わかりやすいガイド</Ja>
-              <Zh>在澳大利亚生活的实用指南</Zh>
-              <Ko>호주 생활을 알기 쉽게 풀어 쓴 안내서</Ko>
-            </h1>
-            <p className="text-base sm:text-lg text-white/85 leading-relaxed max-w-xl mb-7">
-              <En translated>The things you need to do first — tax file number, Opal card, bank account, a room — and where to go on your days off. Written and checked in Sydney by Michael Bui.</En>
-              <Ja>最初にやるべきこと — 税番号（TFN）、Opalカード、銀行口座、部屋探し — そして休みの日の行き先。シドニー在住の Michael Bui が書き、確認しています。</Ja>
-              <Zh>首先得办好的事——税号、Opal卡、银行账户、住处——以及休假时去哪儿。由居住在悉尼的 Michael Bui 撰写并核实。</Zh>
-              <Ko>먼저 해야 할 일 — 세금 번호(TFN), 오팔 카드, 은행 계좌, 방 구하기 — 그리고 쉬는 날 떠날 곳. 시드니에 사는 Michael Bui가 쓰고 확인합니다.</Ko>
-            </p>
-            <div className="flex flex-wrap items-center gap-4 sm:gap-6">
-              <LocaleLink
-                href="/destinations"
-                className="inline-flex items-center justify-center bg-white text-stone-900 hover:bg-white/90 px-6 py-3 text-sm font-semibold rounded-lg transition-colors"
-              >
-                <En translated>Explore Destinations</En>
-                <Ja>目的地を探す</Ja>
-                <Zh>探索目的地</Zh>
-                <Ko>여행지 둘러보기</Ko>
-              </LocaleLink>
-              <LocaleLink
-                href="/tourist"
-                className="text-sm font-medium text-white underline underline-offset-4 decoration-white/40 hover:decoration-white transition-colors"
-              >
-                <En translated>Plan Your Trip</En>
-                <Ja>旅行を計画する</Ja>
-                <Zh>规划你的行程</Zh>
-                <Ko>여행 계획 세우기</Ko>
-              </LocaleLink>
-            </div>
+      {/* ============================ HERO ============================ */}
+      <HeroCarousel>
+      <div className="relative h-full flex flex-col items-center text-center px-6 pt-6 sm:pt-8 md:pt-10 pb-12 sm:pb-14 md:pb-16">
+          <h1 className="hero-text-shadow font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white leading-[0.95] tracking-tight mb-6 max-w-4xl">
+            <span className="block">
+              <En translated>Aussie Guides to Sydney and beyond</En>
+              <Ja>シドニーとその先の Aussie Guides</Ja>
+              <Zh>悉尼及更远处 Aussie Guides</Zh>
+              <Ko>시드니와 그 너머의 Aussie Guides</Ko>
+            </span>
+          </h1>
+          <p className="hero-text-shadow text-base sm:text-lg md:text-xl text-white/90 max-w-2xl mb-10 leading-relaxed font-normal">
+            <En translated>Hi, I&apos;m Michael. This is a guide to Sydney and Australia for people actually living it — visitors, students, working-holiday makers. Pick a place below, or start with the topic you need.</En>
+            <Ja>こんにちは、マイケルです。シドニーで過ごす時間を計画しているすべての方のために、このガイドを作りました — 初めて訪れる旅行者、学生、ワーキングホリデーの方、そしてオーストラリアが実際にどう動いているのか知りたいすべての方。下から行き先を選ぶか、あなたにとって最も大切なトピックに飛び込んでください。</Ja>
+            <Zh>你好，我是 Michael。我为任何计划在悉尼停留一段时间的人制作了这份指南 — 初次到访的游客、学生、打工度假者，以及任何对澳大利亚实际运作方式感到好奇的人。在下方选择一个目的地，或者直接进入对你最重要的主题。</Zh>
+            <Ko>안녕하세요, 마이클입니다. 시드니에서 가장 아름다운 곳, 최고의 경험, 그리고 가장 현명한 여행법을 알려드리는 bilingual 가이드를 직접 만들었습니다.</Ko>
+          </p>
+          {/* mt-auto pins the CTAs and the search bar to the BOTTOM of the hero,
+              leaving the middle of the frame open so the carousel scenery is
+              what the visitor sees. pb on the parent clears the carousel dots
+              (HeroCarousel places them at bottom-6). */}
+          <div className="mt-auto flex flex-col items-center w-full gap-4">
+          <div className="flex flex-col sm:flex-row gap-3">
+            <LocaleLink
+              href="/destinations"
+              className="group inline-flex items-center justify-center gap-2 bg-sunset-ink hover:bg-sunset-light text-white px-7 py-3.5 text-sm font-semibold tracking-wide transition-all rounded-full shadow-lg shadow-sunset/30 hover:shadow-xl hover:shadow-sunset/40"
+            >
+              <En translated>Explore Destinations</En>
+              <Ja>目的地を探す</Ja>
+              <Zh>探索目的地</Zh>
+              <Ko>여행지 둘러보기</Ko>
+              <span className="transition-transform group-hover:translate-x-0.5">→</span>
+            </LocaleLink>
+            <LocaleLink
+              href="/tourist"
+              className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 px-7 py-3.5 text-sm font-semibold tracking-wide transition-all rounded-full"
+            >
+              <En translated>Plan Your Trip</En>
+              <Ja>旅行を計画する</Ja>
+              <Zh>规划你的行程</Zh>
+              <Ko>여행 계획 세우기</Ko>
+            </LocaleLink>
+          </div>
+          {/* Search bar */}
+          <button
+            onClick={openSearch}
+            className="flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white/80 hover:text-white border border-white/20 px-5 py-3 rounded-full text-sm transition-all w-full max-w-md"
+          >
+            <svg className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <span className="flex-1 text-left">
+              <En translated>Search guides, destinations, topics...</En>
+              <Ja>ガイド、目的地、トピックを検索...</Ja>
+              <Zh>搜索指南、目的地、主题...</Zh>
+              <Ko>가이드, 여행지, 주제 검색...</Ko>
+            </span>
+            <kbd className="hidden sm:inline text-[10px] font-medium px-1.5 py-0.5 rounded bg-white/10 text-white/50">⌘K</kbd>
+          </button>
           </div>
         </div>
-      </section>
+      </HeroCarousel>
 
       {/* ============================ PRIMARY CTAs (Journey + Aussie English) ============================
           Two cards that surface the site's two highest-value content lanes
@@ -125,45 +121,55 @@ export default function HomePage() {
             {/* Card 1: Journey */}
             <LocaleLink
               href="/journey"
-              className="reveal reveal-delay-1 group flex items-center justify-between gap-4 p-5 md:p-6 rounded-xl border border-stone-200 dark:border-dark-border bg-white dark:bg-dark-surface hover:border-stone-400 dark:hover:border-stone-500 transition-colors"
+              className="reveal reveal-delay-1 group flex items-center gap-4 p-5 md:p-6 rounded-2xl border border-stone-200 dark:border-dark-border bg-gradient-to-br from-sunset/5 via-sunset/5 to-sunset/10 dark:from-sunset/10 dark:via-sunset/5 dark:to-transparent hover:border-sunset/40 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
             >
-              <div className="min-w-0">
+              <span className="shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-sunset/10 dark:bg-sunset/20 flex items-center justify-center text-2xl md:text-3xl">
+                ✈️
+              </span>
+              <div className="flex-1 min-w-0">
                 <p className="font-serif text-lg md:text-xl text-stone-900 dark:text-stone-100 leading-tight mb-1">
                   <En translated>New to Australia?</En>
                   <Ja>オーストラリアは初めてですか？</Ja>
                   <Zh>初来澳大利亚？</Zh>
                   <Ko>호주에 처음 오셨나요?</Ko>
                 </p>
-                <p className="text-sm font-medium text-stone-600 dark:text-stone-400">
+                <p className="text-sm font-semibold text-sunset-ink">
                   <En translated>Start here →</En>
                   <Ja>ここから始める →</Ja>
                   <Zh>从这里开始 →</Zh>
                   <Ko>여기서 시작 →</Ko>
                 </p>
               </div>
-              <span aria-hidden="true" className="shrink-0 text-stone-400 group-hover:translate-x-0.5 transition-transform text-xl">→</span>
+              <span className="shrink-0 text-stone-300 dark:text-stone-600 group-hover:text-sunset transition-colors text-2xl">
+                →
+              </span>
             </LocaleLink>
 
             {/* Card 2: Aussie English */}
             <LocaleLink
               href="/aussie-english"
-              className="reveal reveal-delay-2 group flex items-center justify-between gap-4 p-5 md:p-6 rounded-xl border border-stone-200 dark:border-dark-border bg-white dark:bg-dark-surface hover:border-stone-400 dark:hover:border-stone-500 transition-colors"
+              className="reveal reveal-delay-2 group flex items-center gap-4 p-5 md:p-6 rounded-2xl border border-stone-200 dark:border-dark-border bg-gradient-to-br from-sky-500/5 via-sky-500/5 to-sky-500/10 dark:from-sky-500/10 dark:via-sky-500/5 dark:to-transparent hover:border-sky-500/40 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
             >
-              <div className="min-w-0">
+              <span className="shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-sky-500/10 dark:bg-sky-500/20 flex items-center justify-center text-2xl md:text-3xl">
+                🗣️
+              </span>
+              <div className="flex-1 min-w-0">
                 <p className="font-serif text-lg md:text-xl text-stone-900 dark:text-stone-100 leading-tight mb-1">
                   <En translated>Stuck with English slang?</En>
                   <Ja>英語のスラングで困っていませんか？</Ja>
                   <Zh>听不懂英语俚语？</Zh>
                   <Ko>호주식 영어가 안 통하나요?</Ko>
                 </p>
-                <p className="text-sm font-medium text-stone-600 dark:text-stone-400">
+                <p className="text-sm font-semibold text-sky-700 dark:text-sky-400">
                   <En translated>Check here →</En>
                   <Ja>こちらを確認 →</Ja>
                   <Zh>点这里查看 →</Zh>
                   <Ko>여기 확인 →</Ko>
                 </p>
               </div>
-              <span aria-hidden="true" className="shrink-0 text-stone-400 group-hover:translate-x-0.5 transition-transform text-xl">→</span>
+              <span className="shrink-0 text-stone-300 dark:text-stone-600 group-hover:text-sky-500 transition-colors text-2xl">
+                →
+              </span>
             </LocaleLink>
           </div>
         </div>
@@ -423,10 +429,10 @@ export default function HomePage() {
           </span>
           <span aria-hidden="true">·</span>
           <span>
-            <En translated>{`Last reviewed: ${reviewedEn}`}</En>
-            <Ja>{`最終更新：${reviewedJaZh}`}</Ja>
-            <Zh>{`最近审核：${reviewedJaZh}`}</Zh>
-            <Ko>{`최종 검토: ${reviewedKo}`}</Ko>
+            <En translated>Last reviewed: 11 September 2026</En>
+            <Ja>最終更新：2026年9月11日</Ja>
+            <Zh>最近审核：2026年9月11日</Zh>
+            <Ko>최종 검토: 2026년 9월 11일</Ko>
           </span>
         </div>
       </section>
