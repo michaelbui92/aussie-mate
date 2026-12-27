@@ -125,7 +125,9 @@
    "last_verified": null
   },
   "app/components/Nav.tsx": {
-   "claims": [],
+   "claims": [
+    "100%"
+   ],
    "last_verified": null
   },
   "app/components/PageHero.tsx": {
@@ -216,6 +218,7 @@
    "claims": [
     "$1,000",
     "$1,300",
+    "$1,790",
     "$10",
     "$110",
     "$12",
@@ -242,6 +245,7 @@
     "$45",
     "$450",
     "$50",
+    "$500",
     "$550",
     "$6",
     "$6.20",
@@ -260,11 +264,10 @@
     "2026",
     "51%",
     "~$1",
-    "~$500",
     "~$60",
     "~$620"
    ],
-   "last_verified": "2026-12-20",
+   "last_verified": null,
    "partial": true
   },
   "app/destinations/[slug]/page.tsx": {
